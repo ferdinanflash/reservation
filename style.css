@@ -5009,12 +5009,19 @@ body.halloween-theme .svs-opening-sparks::after {
     min-width: 0;
     vertical-align: middle;
 }
-#waiting-modal .waiting-col-nick,
 #reassign-modal .waiting-col-nick,
 .table-container > table td.schedule-col-nick {
-    /* max-width:0 is the classic fixed-table trick so content cannot grow the column */
+    /* Keep clipping only on the schedule/reassign tables. Waiting List needs
+       a real nickname column on narrow screens or its name/tag gets collapsed. */
     max-width: 0;
     overflow: hidden;
+}
+
+/* Waiting List nickname column must remain measurable on mobile. */
+#waiting-modal .waiting-col-nick {
+    max-width: none;
+    min-width: 0;
+    overflow: visible;
 }
 
 /* Single-line ellipsis wrapper used by nicknameHtml() — works on iOS Safari */
