@@ -1050,17 +1050,12 @@ body.halloween-theme {
 
 .christmas-art {
     position: absolute;
-    inset: -3%;
+    inset: 0;
     z-index: 2;
     background-image: url('christmas-banner-v3.jpg');
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    animation: christmasSway 6s ease-in-out infinite;
-}
-@keyframes christmasSway {
-    0%, 100% { transform: scale(1) translateY(0); }
-    50%      { transform: scale(1.015) translateY(-4px); }
 }
 
 /* The default and Christmas banners are full pictures (with their own
@@ -1078,25 +1073,6 @@ body.halloween-theme {
         transform: none;
         border-radius: 10px;
     }
-}
-
-/* Twinkling highlights placed on the picture's real lights. They are children
-   of .christmas-art (see index.html), so they sway together with the picture;
-   left/top are set inline as % of the picture. */
-.christmas-glow-spot {
-    position: absolute;
-    width: 2.4%; height: 4.3%;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(255,240,190,0.95), rgba(255,190,70,0.22) 60%, transparent 75%);
-    mix-blend-mode: screen;
-    pointer-events: none;
-    animation: christmasTwinkle 2.2s ease-in-out infinite;
-}
-@keyframes christmasTwinkle {
-    0%, 100% { opacity: .35; transform: scale(0.85); }
-    30%      { opacity: 1;   transform: scale(1.15); }
-    55%      { opacity: .5;  transform: scale(0.9); }
-    80%      { opacity: .9;  transform: scale(1.05); }
 }
 
 /* The picture (and the twinkles inside it) only render while #fire-banner
@@ -1126,15 +1102,7 @@ body.halloween-theme {
 }
 .christmas-video { z-index: 2; }
 .christmas-poster { z-index: 1; }
-@media (prefers-reduced-motion: reduce) {
-    .christmas-art, .christmas-video { animation: none !important; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .christmas-art, .christmas-glow-spot {
-        animation: none !important;
-    }
-}
+/* The MP4 owns all Christmas banner motion; no independent CSS animation. */
 
 /* ==================== VALENTINE SEASONAL BANNER OVERLAY ====================
    Shows the illustrated valentine-banner-v1.jpg (a full festive scene with a
