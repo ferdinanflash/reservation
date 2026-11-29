@@ -195,9 +195,15 @@ function toggleNavMenu(event) {
     if (!menu || !panel) return;
 
     const willOpen = !menu.classList.contains('nav-menu-open');
+    // If already open, close through the shared cleanup path so a panel
+    // mounted under <body> is restored to the navbar as well.
+    if (!willOpen) {
+        closeNavMenu();
+        return;
+    }
     menu.classList.remove('nav-menu-bottom-open');
 
-    if (willOpen && window.matchMedia('(max-width: 768px)').matches) {
+    if (window.matchMedia('(max-width: 768px)').matches) {
         const navbar = menu.closest('.navbar');
         const navbarRect = navbar ? navbar.getBoundingClientRect() : null;
         // The bottom-nav trigger is used only after the top navbar has left
