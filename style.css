@@ -9553,3 +9553,107 @@ body.thanksgiving-theme .site-footer .footer-section .guild-name.fire-text {
         grid-column: 1 / -1;
     }
 }
+
+/* ================= WAITING LIST: DESKTOP TABLE STRUCTURE FIX =================
+   Applicant details belong in their own table row. Keeping a details <td> beside
+   the four applicant cells creates an accidental fifth cell and collapses the
+   ID / Move / Actions columns (especially when details are expanded).
+*/
+#waiting-modal.waiting-admin-view table {
+    width: 100%;
+    min-width: 0;
+    table-layout: fixed;
+}
+#waiting-modal.waiting-admin-view th,
+#waiting-modal.waiting-admin-view td {
+    box-sizing: border-box;
+    min-width: 0;
+    vertical-align: middle;
+    overflow-wrap: normal;
+    word-break: normal;
+}
+#waiting-modal.waiting-admin-view th:nth-child(1),
+#waiting-modal.waiting-admin-view td.waiting-col-nick { width: 28%; }
+#waiting-modal.waiting-admin-view th:nth-child(2),
+#waiting-modal.waiting-admin-view td.waiting-col-id { width: 17%; }
+#waiting-modal.waiting-admin-view th:nth-child(3),
+#waiting-modal.waiting-admin-view td.waiting-col-move { width: 32%; }
+#waiting-modal.waiting-admin-view th:nth-child(4),
+#waiting-modal.waiting-admin-view td.waiting-col-actions { width: 23%; }
+
+#waiting-modal.waiting-admin-view td.waiting-col-id {
+    display: table-cell;
+    text-align: left;
+}
+#waiting-modal.waiting-admin-view .waiting-id-value {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+#waiting-modal.waiting-admin-view .waiting-move-select,
+#waiting-modal.waiting-admin-view .waiting-move-btn,
+#waiting-modal.waiting-admin-view .admin-action-buttons,
+#waiting-modal.waiting-admin-view .admin-action-btn {
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+#waiting-modal.waiting-admin-view .waiting-details-row > td.waiting-details-content {
+    width: 100%;
+    padding: 10px 12px !important;
+    overflow: visible;
+    background: rgba(12, 22, 36, .55);
+}
+#waiting-modal.waiting-admin-view .waiting-details-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+#waiting-modal.waiting-admin-view .waiting-details-card > * {
+    min-width: 0;
+}
+
+@media (min-width: 701px) {
+    #waiting-modal.waiting-admin-view .modal-content {
+        width: min(92vw, 920px);
+        max-width: 920px;
+    }
+    #waiting-modal.waiting-admin-view .modal-table-container {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+    #waiting-modal.waiting-admin-view .waiting-move-select,
+    #waiting-modal.waiting-admin-view .waiting-move-btn {
+        width: 100%;
+    }
+    #waiting-modal.waiting-admin-view .admin-action-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+    }
+    #waiting-modal.waiting-admin-view .admin-action-btn {
+        width: 100%;
+        min-height: 42px;
+        padding: 9px 10px !important;
+    }
+}
+
+@media (max-width: 700px) {
+    #waiting-modal.waiting-admin-view .waiting-details-row {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    #waiting-modal.waiting-admin-view .waiting-details-row > td.waiting-details-content {
+        display: block;
+        width: 100% !important;
+        max-width: none;
+        padding: 0 !important;
+    }
+}
