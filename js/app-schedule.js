@@ -167,7 +167,8 @@ async function loadApplications() {
     if (seq !== applicationsLoadSeq) return;
 
     if (!failed && typeof loadAllianceTagsForReservations === 'function') {
-        await loadAllianceTagsForReservations(rows || []);
+        try { await loadAllianceTagsForReservations(rows || []); }
+        catch (allianceError) { console.warn('Alliance tag lookup skipped:', allianceError); }
     }
 
     if (failed) {
