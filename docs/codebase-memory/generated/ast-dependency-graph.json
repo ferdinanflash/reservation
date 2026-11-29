@@ -452,49 +452,49 @@
       "from": "js/app-applications.js#acceptApp",
       "to": "js/app-core.js#showCustomConfirm",
       "kind": "call",
-      "line": 720,
+      "line": 725,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#acceptApp",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 720,
+      "line": 725,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#addAdditionalTimeSlotRow",
       "to": "js/app-waiting.js#getAllUtcSlots",
       "kind": "call",
-      "line": 587,
+      "line": 592,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#addAdditionalTimeSlotRow",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 593,
+      "line": 598,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#addAdditionalTimeSlotRow",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 596,
+      "line": 601,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#addAdditionalTimeSlotRow",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 596,
+      "line": 601,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#addAnotherTimeSlot",
       "to": "js/app-applications.js#addAdditionalTimeSlotRow",
       "kind": "call",
-      "line": 575,
+      "line": 580,
       "confidence": "static-name-match"
     },
     {
@@ -515,35 +515,35 @@
       "from": "js/app-applications.js#applySlot",
       "to": "js/app-core.js#getPositionConfig",
       "kind": "call",
-      "line": 526,
+      "line": 531,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#applySlot",
       "to": "js/app-core.js#setFurnaceLevel",
       "kind": "call",
-      "line": 498,
+      "line": 503,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#applySlot",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 488,
+      "line": 493,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#applySlot",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 488,
+      "line": 493,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#applySlot",
       "to": "lang.js#translatePositionName",
       "kind": "call",
-      "line": 493,
+      "line": 498,
       "confidence": "static-name-match"
     },
     {
@@ -1061,126 +1061,126 @@
       "from": "js/app-applications.js#moveWaitingListApp",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 436,
+      "line": 440,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#moveWaitingListApp",
       "to": "js/app-applications.js#getApplicationTimeLog",
       "kind": "call",
-      "line": 448,
+      "line": 452,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#moveWaitingListApp",
       "to": "js/app-applications.js#openWaitingModal",
       "kind": "call",
-      "line": 465,
+      "line": 469,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#moveWaitingListApp",
       "to": "js/app-core.js#setButtonBusy",
       "kind": "call",
-      "line": 440,
+      "line": 444,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#moveWaitingListApp",
       "to": "js/app-core.js#setButtonBusy",
       "kind": "call",
-      "line": 445,
+      "line": 449,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#moveWaitingListApp",
       "to": "js/app-core.js#setButtonBusy",
       "kind": "call",
-      "line": 470,
+      "line": 474,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#moveWaitingListApp",
       "to": "js/app-core.js#showReasonModal",
       "kind": "call",
-      "line": 442,
+      "line": 446,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#moveWaitingListApp",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 422,
+      "line": 426,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#moveWaitingListApp",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 432,
+      "line": 436,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#moveWaitingListApp",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 463,
+      "line": 467,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#moveWaitingListApp",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 468,
+      "line": 472,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#moveWaitingListApp",
       "to": "js/app-schedule.js#loadApplications",
       "kind": "call",
-      "line": 464,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-applications.js#moveWaitingListApp",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 422,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-applications.js#moveWaitingListApp",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 432,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-applications.js#moveWaitingListApp",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 440,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-applications.js#moveWaitingListApp",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 442,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-applications.js#moveWaitingListApp",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 463,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-applications.js#moveWaitingListApp",
-      "to": "lang.js#t",
-      "kind": "call",
       "line": 468,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-applications.js#moveWaitingListApp",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 426,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-applications.js#moveWaitingListApp",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 436,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-applications.js#moveWaitingListApp",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 444,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-applications.js#moveWaitingListApp",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 446,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-applications.js#moveWaitingListApp",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 467,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-applications.js#moveWaitingListApp",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 472,
       "confidence": "static-name-match"
     },
     {
@@ -1390,77 +1390,70 @@
       "from": "js/app-applications.js#submitApplication",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 642,
+      "line": 647,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
       "to": "js/app-applications.js#closeApplyModal",
       "kind": "call",
-      "line": 704,
+      "line": 709,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
       "to": "js/app-applications.js#collectAdditionalTimeSlots",
       "kind": "call",
+      "line": 666,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-applications.js#submitApplication",
+      "to": "js/app-core.js#setButtonBusy",
+      "kind": "call",
+      "line": 680,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-applications.js#submitApplication",
+      "to": "js/app-core.js#setButtonBusy",
+      "kind": "call",
+      "line": 715,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-applications.js#submitApplication",
+      "to": "js/app-core.js#showToast",
+      "kind": "call",
+      "line": 643,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-applications.js#submitApplication",
+      "to": "js/app-core.js#showToast",
+      "kind": "call",
       "line": 661,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
-      "to": "js/app-core.js#setButtonBusy",
+      "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 675,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-applications.js#submitApplication",
-      "to": "js/app-core.js#setButtonBusy",
-      "kind": "call",
-      "line": 710,
+      "line": 662,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 638,
+      "line": 663,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 656,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-applications.js#submitApplication",
-      "to": "js/app-core.js#showToast",
-      "kind": "call",
-      "line": 657,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-applications.js#submitApplication",
-      "to": "js/app-core.js#showToast",
-      "kind": "call",
-      "line": 658,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-applications.js#submitApplication",
-      "to": "js/app-core.js#showToast",
-      "kind": "call",
-      "line": 659,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-applications.js#submitApplication",
-      "to": "js/app-core.js#showToast",
-      "kind": "call",
-      "line": 703,
+      "line": 664,
       "confidence": "static-name-match"
     },
     {
@@ -1468,69 +1461,69 @@
       "to": "js/app-core.js#showToast",
       "kind": "call",
       "line": 708,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-applications.js#submitApplication",
+      "to": "js/app-core.js#showToast",
+      "kind": "call",
+      "line": 713,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
       "to": "js/app-notifications.js#requestGuestNotificationPermission",
       "kind": "call",
-      "line": 668,
+      "line": 673,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
       "to": "js/app-notifications.js#setupGuestNotificationsAfterSubmission",
       "kind": "call",
-      "line": 697,
+      "line": 702,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
       "to": "js/app-schedule.js#loadApplications",
       "kind": "call",
-      "line": 705,
+      "line": 710,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 638,
+      "line": 643,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 656,
+      "line": 661,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 657,
+      "line": 662,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 658,
+      "line": 663,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-applications.js#submitApplication",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 659,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-applications.js#submitApplication",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 703,
+      "line": 664,
       "confidence": "static-name-match"
     },
     {
@@ -1541,10 +1534,17 @@
       "confidence": "static-name-match"
     },
     {
+      "from": "js/app-applications.js#submitApplication",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 713,
+      "confidence": "static-name-match"
+    },
+    {
       "from": "js/app-applications.js#toggleAdditionalTimeSlots",
       "to": "js/app-applications.js#addAdditionalTimeSlotRow",
       "kind": "call",
-      "line": 563,
+      "line": 568,
       "confidence": "static-name-match"
     },
     {
@@ -10239,21 +10239,21 @@
       "id": "js/app-applications.js#acceptApp",
       "name": "acceptApp",
       "file": "js/app-applications.js",
-      "line": 714,
+      "line": 719,
       "kind": "function"
     },
     {
       "id": "js/app-applications.js#addAdditionalTimeSlotRow",
       "name": "addAdditionalTimeSlotRow",
       "file": "js/app-applications.js",
-      "line": 579,
+      "line": 584,
       "kind": "function"
     },
     {
       "id": "js/app-applications.js#addAnotherTimeSlot",
       "name": "addAnotherTimeSlot",
       "file": "js/app-applications.js",
-      "line": 574,
+      "line": 579,
       "kind": "function"
     },
     {
@@ -10267,7 +10267,7 @@
       "id": "js/app-applications.js#applySlot",
       "name": "applySlot",
       "file": "js/app-applications.js",
-      "line": 486,
+      "line": 491,
       "kind": "function"
     },
     {
@@ -10309,7 +10309,7 @@
       "id": "js/app-applications.js#closeApplyModal",
       "name": "closeApplyModal",
       "file": "js/app-applications.js",
-      "line": 545,
+      "line": 550,
       "kind": "function"
     },
     {
@@ -10323,14 +10323,14 @@
       "id": "js/app-applications.js#closeModal",
       "name": "closeModal",
       "file": "js/app-applications.js",
-      "line": 481,
+      "line": 486,
       "kind": "function"
     },
     {
       "id": "js/app-applications.js#collectAdditionalTimeSlots",
       "name": "collectAdditionalTimeSlots",
       "file": "js/app-applications.js",
-      "line": 618,
+      "line": 623,
       "kind": "function"
     },
     {
@@ -10344,7 +10344,7 @@
       "id": "js/app-applications.js#getAdditionalTimeSlots",
       "name": "getAdditionalTimeSlots",
       "file": "js/app-applications.js",
-      "line": 627,
+      "line": 632,
       "kind": "function"
     },
     {
@@ -10358,7 +10358,7 @@
       "id": "js/app-applications.js#moveWaitingListApp",
       "name": "moveWaitingListApp",
       "file": "js/app-applications.js",
-      "line": 419,
+      "line": 423,
       "kind": "function"
     },
     {
@@ -10379,7 +10379,7 @@
       "id": "js/app-applications.js#removeAdditionalTimeSlot",
       "name": "removeAdditionalTimeSlot",
       "file": "js/app-applications.js",
-      "line": 605,
+      "line": 610,
       "kind": "function"
     },
     {
@@ -10400,21 +10400,21 @@
       "id": "js/app-applications.js#submitApplication",
       "name": "submitApplication",
       "file": "js/app-applications.js",
-      "line": 636,
+      "line": 641,
       "kind": "function"
     },
     {
       "id": "js/app-applications.js#toggleAdditionalTimeSlots",
       "name": "toggleAdditionalTimeSlots",
       "file": "js/app-applications.js",
-      "line": 555,
+      "line": 560,
       "kind": "function"
     },
     {
       "id": "js/app-applications.js#toggleDetails",
       "name": "toggleDetails",
       "file": "js/app-applications.js",
-      "line": 474,
+      "line": 478,
       "kind": "function"
     },
     {
@@ -13491,7 +13491,7 @@
       "kind": "supabase-table",
       "value": "reservation_slots",
       "function": "js/app-applications.js#moveWaitingListApp",
-      "line": 457
+      "line": 461
     },
     {
       "kind": "supabase-table",
@@ -13503,7 +13503,7 @@
       "kind": "supabase-table",
       "value": "reservation_slots",
       "function": "js/app-applications.js#submitApplication",
-      "line": 678
+      "line": 683
     },
     {
       "kind": "supabase-table",
@@ -13591,5 +13591,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "35568a5056dd7318129a8d718d67807a51f5ca940d63e23a57ce04cc84afb010"
+  "source_digest": "7fea19e3566ddd97c7252c929b2678c514a9c2c3b241ba2d3b5ee747575176f3"
 }
