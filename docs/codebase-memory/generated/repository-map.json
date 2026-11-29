@@ -207,7 +207,7 @@
     "generator_version": 1,
     "file_count": 127,
     "digest_algorithm": "sha256",
-    "content_digest": "60674cd134dc8f7482697831ff9f12b07cad458432ada674385971506f8c96e4",
+    "content_digest": "8bfd15ded4b681686c5a703fd1fab1dc4efadf1e6957bccb9eb946c53f2e3f71",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -355,7 +355,7 @@
       },
       {
         "path": "fire-banner.js",
-        "sha256": "7e8ea7a64a17e16685dda1746b1e5370e4d9451e7c75283caedb6d7ca80510a9"
+        "sha256": "7f055deabd4fbf7b374661a5452199e1086350af47000ed8433d0c714c5dfe02"
       },
       {
         "path": "fonts/Creepster-OFL.txt",
