@@ -288,15 +288,26 @@
 		document.body.classList.toggle('midautumn-theme', theme === 'midautumn');
 		document.body.classList.toggle('bluefire-theme', theme === 'bluefire');
 		document.body.classList.toggle('thanksgiving-theme', theme === 'thanksgiving');
-		// Video banners play only while their matching seasonal theme is active.
+		// Seasonal MP4s are deliberately source-less in the initial HTML.
+		// Load only the currently active theme, and only after the opening
+		// overlay has completed. Inactive themes keep showing their lightweight
+		// poster and never request their large video files.
 		const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+		const introComplete = document.body.classList.contains('intro-complete');
 		[['bluefire', '.bluefire-video'], ['thanksgiving', '.thanksgiving-video'], ['halloween', '.halloween-video'], ['christmas', '.christmas-video']].forEach(([name, selector]) => {
 			const video = container.querySelector(selector);
 			if (!video) return;
 			video.muted = true;
 			video.loop = true;
 			video.playsInline = true;
-			if (theme === name && !reducedMotion) {
+			if (theme === name && introComplete && !reducedMotion) {
+				const source = video.querySelector('source[data-src]');
+				if (source) {
+					source.src = source.dataset.src;
+					source.removeAttribute('data-src');
+					video.preload = 'metadata';
+					video.load();
+				}
 				const playPromise = video.play();
 				if (playPromise && typeof playPromise.catch === 'function') playPromise.catch(() => {});
 			} else {
@@ -327,6 +338,11 @@
 
 		// Set class SEBELUM membaca tema, supaya CSS & partikel sinkron.
 		let theme = applySeasonalTheme(container);
+		// The intro owns the 2.5s opening delay. Re-apply once it is gone so
+		// only the selected seasonal MP4 begins loading after that exact event.
+		document.addEventListener('svs-intro-complete', function () {
+			theme = applySeasonalTheme(container);
+		});
 
 		const ctx = canvas.getContext('2d');
 		let particles = [];
