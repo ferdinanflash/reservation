@@ -18,7 +18,7 @@
 // stale-while-revalidate fetch handler below self-heals that), but it's what
 // throws away old cache namespaces on activate() and gives every user a
 // clean slate immediately instead of waiting for a background revalidation.
-const CACHE_VERSION = '2026-11-29-01-svs-history-dual-dataset';
+const CACHE_VERSION = '2026-11-30-01-christmas-video-sync';
 const CACHE_NAME = `svs-${CACHE_VERSION}`;
 
 // Icons/images/manifest whose version lives in the FILENAME (e.g. "-v8.png"),
@@ -28,6 +28,7 @@ const PRECACHE_STATIC = [
     './',
     './index.html',
     './christmas-banner-v3.jpg',
+    './christmas-banner-v4.mp4',
     './valentine-banner-v1.jpg',
     './cny-banner-v1.jpg',
     './eid-banner-v1.jpg',
