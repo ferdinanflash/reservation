@@ -11,49 +11,49 @@
       "from": "common.js#<top-level>",
       "to": "common.js#detectInstalledPwa",
       "kind": "call",
-      "line": 378,
+      "line": 393,
       "confidence": "static-name-match"
     },
     {
       "from": "common.js#detectInstalledPwa",
       "to": "common.js#hideInstallAppButton",
       "kind": "call",
-      "line": 282,
+      "line": 297,
       "confidence": "static-name-match"
     },
     {
       "from": "common.js#detectInstalledPwa",
       "to": "common.js#hideInstallAppButton",
       "kind": "call",
-      "line": 311,
+      "line": 326,
       "confidence": "static-name-match"
     },
     {
       "from": "common.js#detectInstalledPwa",
       "to": "common.js#isRunningAsInstalledApp",
       "kind": "call",
-      "line": 281,
+      "line": 296,
       "confidence": "static-name-match"
     },
     {
       "from": "common.js#detectInstalledPwa",
       "to": "common.js#showInstallAppButton",
       "kind": "call",
-      "line": 309,
+      "line": 324,
       "confidence": "static-name-match"
     },
     {
       "from": "common.js#detectInstalledPwa",
       "to": "common.js#showOpenAppButton",
       "kind": "call",
-      "line": 289,
+      "line": 304,
       "confidence": "static-name-match"
     },
     {
       "from": "common.js#detectInstalledPwa",
       "to": "common.js#showOpenAppButton",
       "kind": "call",
-      "line": 300,
+      "line": 315,
       "confidence": "static-name-match"
     },
     {
@@ -67,28 +67,28 @@
       "from": "common.js#installWebApp",
       "to": "common.js#closeNavMenu",
       "kind": "call",
-      "line": 347,
+      "line": 362,
       "confidence": "static-name-match"
     },
     {
       "from": "common.js#installWebApp",
       "to": "common.js#hideInstallAppButton",
       "kind": "call",
-      "line": 366,
+      "line": 381,
       "confidence": "static-name-match"
     },
     {
       "from": "common.js#installWebApp",
       "to": "common.js#showOpenAppButton",
       "kind": "call",
-      "line": 356,
+      "line": 371,
       "confidence": "static-name-match"
     },
     {
       "from": "common.js#installWebApp",
       "to": "common.js#showOpenAppButton",
       "kind": "call",
-      "line": 364,
+      "line": 379,
       "confidence": "static-name-match"
     },
     {
@@ -123,28 +123,28 @@
       "from": "common.js#setInstallAppButton",
       "to": "common.js#hideInstallAppButton",
       "kind": "call",
-      "line": 256,
+      "line": 271,
       "confidence": "static-name-match"
     },
     {
       "from": "common.js#setInstallAppButton",
       "to": "common.js#isRunningAsInstalledApp",
       "kind": "call",
-      "line": 255,
+      "line": 270,
       "confidence": "static-name-match"
     },
     {
       "from": "common.js#showInstallAppButton",
       "to": "common.js#setInstallAppButton",
       "kind": "call",
-      "line": 274,
+      "line": 289,
       "confidence": "static-name-match"
     },
     {
       "from": "common.js#showOpenAppButton",
       "to": "common.js#setInstallAppButton",
       "kind": "call",
-      "line": 275,
+      "line": 290,
       "confidence": "static-name-match"
     },
     {
@@ -9959,7 +9959,7 @@
       "id": "common.js#closeNavMenu",
       "name": "closeNavMenu",
       "file": "common.js",
-      "line": 212,
+      "line": 222,
       "kind": "function"
     },
     {
@@ -9973,7 +9973,7 @@
       "id": "common.js#detectInstalledPwa",
       "name": "detectInstalledPwa",
       "file": "common.js",
-      "line": 277,
+      "line": 292,
       "kind": "function"
     },
     {
@@ -10001,14 +10001,14 @@
       "id": "common.js#hideInstallAppButton",
       "name": "hideInstallAppButton",
       "file": "common.js",
-      "line": 250,
+      "line": 265,
       "kind": "function"
     },
     {
       "id": "common.js#installWebApp",
       "name": "installWebApp",
       "file": "common.js",
-      "line": 346,
+      "line": 361,
       "kind": "function"
     },
     {
@@ -10022,7 +10022,7 @@
       "id": "common.js#isRunningAsInstalledApp",
       "name": "isRunningAsInstalledApp",
       "file": "common.js",
-      "line": 238,
+      "line": 253,
       "kind": "function"
     },
     {
@@ -10043,21 +10043,21 @@
       "id": "common.js#setInstallAppButton",
       "name": "setInstallAppButton",
       "file": "common.js",
-      "line": 254,
+      "line": 269,
       "kind": "function"
     },
     {
       "id": "common.js#showInstallAppButton",
       "name": "showInstallAppButton",
       "file": "common.js",
-      "line": 274,
+      "line": 289,
       "kind": "function"
     },
     {
       "id": "common.js#showOpenAppButton",
       "name": "showOpenAppButton",
       "file": "common.js",
-      "line": 275,
+      "line": 290,
       "kind": "function"
     },
     {
@@ -13612,5 +13612,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "55011083b31d0a60c2d22b1b578bbe7b9ea7362ed6172c5048b6dc01b733d2c4"
+  "source_digest": "11721d89dd2a6306dac19a193b6686e6c47397be64fb59f9a1af2c8e6d40fa34"
 }
