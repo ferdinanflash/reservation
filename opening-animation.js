@@ -12,7 +12,11 @@
 
     function initOpening() {
         var intro = document.getElementById('svs-opening');
-        if (!intro) return;
+        if (!intro) {
+            document.body.classList.add('intro-complete');
+            document.dispatchEvent(new CustomEvent('svs-intro-complete'));
+            return;
+        }
 
         // Failsafe: sama seperti tema-tema lain, intro hanya memakai
         // overlay/CSS animation. Asset video Blue Fire hanya dipakai
