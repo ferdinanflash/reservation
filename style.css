@@ -5,7 +5,7 @@
  */
 
 /* Guild President display font (Cinzel 700 bold). */
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Orbitron:wght@500;600;700;800&display=swap');
 
 /* ==================== LANGUAGE TOGGLE ==================== */
 .navbar-actions {
@@ -9808,8 +9808,40 @@ body.thanksgiving-theme .site-footer .footer-section .guild-name.fire-text {
 }
 
 
-/* Compact alliance emblems beside accepted reservation nicknames. */
-.alliance-emblem-tag{display:inline-block;width:25px;height:25px;object-fit:contain;vertical-align:-6px;flex:0 0 25px;margin-right:5px;filter:drop-shadow(0 1px 3px rgba(0,0,0,.42))}
-#recent-log-container .rar-name{display:flex;align-items:center;flex-wrap:nowrap;min-width:0;gap:3px}
-#recent-log-container .rar-name .alliance-emblem-tag{width:26px;height:26px;flex-basis:26px;margin-right:2px}
-@media(max-width:600px){.alliance-emblem-tag,#recent-log-container .rar-name .alliance-emblem-tag{width:22px;height:22px;flex-basis:22px;vertical-align:-5px}}
+/* Animated text-only alliance labels, placed immediately before nicknames. */
+.alliance-text-tag {
+    display: inline-block;
+    flex: 0 0 auto;
+    margin-right: 5px;
+    font-family: 'Orbitron', 'Segoe UI', sans-serif;
+    font-size: 0.66rem;
+    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: 0.075em;
+    white-space: nowrap;
+    vertical-align: 1px;
+    animation: allianceTagArrive 560ms cubic-bezier(.2,.8,.2,1) both,
+               allianceTagGlow 3.8s ease-in-out 560ms infinite;
+}
+.alliance-tag-arx { color: #ff747b; text-shadow: 0 0 5px rgba(255, 72, 82, .8), 0 0 12px rgba(255, 72, 82, .42); }
+.alliance-tag-idn { color: #8bdfff; text-shadow: 0 0 5px rgba(77, 196, 255, .8), 0 0 12px rgba(77, 196, 255, .42); }
+.alliance-tag-zxc { color: #c5a0ff; text-shadow: 0 0 5px rgba(166, 112, 255, .8), 0 0 12px rgba(166, 112, 255, .42); }
+.alliance-tag-vnx { color: #8ee6aa; text-shadow: 0 0 5px rgba(72, 218, 132, .8), 0 0 12px rgba(72, 218, 132, .42); }
+.alliance-tag-cat { color: #ffbd70; text-shadow: 0 0 5px rgba(255, 157, 63, .8), 0 0 12px rgba(255, 157, 63, .42); }
+#recent-log-container .rar-name { display:flex; align-items:center; flex-wrap:nowrap; min-width:0; gap:3px; }
+#recent-log-container .rar-name .alliance-text-tag { margin-right:2px; }
+.accepted-player-name .alliance-text-tag { margin-right:5px; }
+@keyframes allianceTagArrive {
+    from { opacity: 0; transform: translateX(-5px); filter: blur(2px); }
+    to   { opacity: 1; transform: translateX(0); filter: blur(0); }
+}
+@keyframes allianceTagGlow {
+    0%, 100% { opacity: .92; }
+    50% { opacity: 1; }
+}
+@media (max-width:600px) {
+    .alliance-text-tag { font-size: .59rem; letter-spacing: .055em; margin-right:4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .alliance-text-tag { animation: none !important; }
+}
