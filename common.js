@@ -191,19 +191,29 @@ function copyToClipboard(text) {
 function toggleNavMenu(event) {
     if (event) event.stopPropagation();
     const menu = document.getElementById('nav-menu');
-    if (!menu) return;
+    const panel = document.getElementById('nav-menu-panel');
+    if (!menu || !panel) return;
 
     const willOpen = !menu.classList.contains('nav-menu-open');
     menu.classList.remove('nav-menu-bottom-open');
+
     if (willOpen && window.matchMedia('(max-width: 768px)').matches) {
         const navbar = menu.closest('.navbar');
         const navbarRect = navbar ? navbar.getBoundingClientRect() : null;
-        // When the top navbar has scrolled out of view, anchor the same menu
-        // above the persistent bottom navigation instead of off-screen above.
-        if (!navbarRect || navbarRect.bottom <= 0 || navbarRect.top >= window.innerHeight) {
+        // The bottom-nav trigger is used only after the top navbar has left
+        // the viewport. Move the panel to body to escape navbar stacking/overflow.
+        const openedFromBottom = event && event.currentTarget &&
+            event.currentTarget.closest('.mobile-bottom-nav');
+        const navbarOutOfView = !navbarRect ||
+            navbarRect.bottom <= 0 || navbarRect.top >= window.innerHeight;
+
+        if (openedFromBottom || navbarOutOfView) {
             menu.classList.add('nav-menu-bottom-open');
+            panel.classList.add('nav-menu-panel-bottom-fixed');
+            document.body.appendChild(panel);
         }
     }
+
     menu.classList.toggle('nav-menu-open', willOpen);
     const trigger = menu.querySelector('.nav-menu-trigger');
     if (trigger) trigger.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
@@ -211,8 +221,11 @@ function toggleNavMenu(event) {
 
 function closeNavMenu() {
     const menu = document.getElementById('nav-menu');
-    if (!menu) return;
+    const panel = document.getElementById('nav-menu-panel');
+    if (!menu || !panel) return;
     menu.classList.remove('nav-menu-open', 'nav-menu-bottom-open');
+    panel.classList.remove('nav-menu-panel-bottom-fixed');
+    menu.appendChild(panel);
     const trigger = menu.querySelector('.nav-menu-trigger');
     if (trigger) trigger.setAttribute('aria-expanded', 'false');
 }
@@ -220,8 +233,10 @@ function closeNavMenu() {
 // Close after picking an item, on outside click, or on Escape.
 document.addEventListener('click', function (e) {
     const menu = document.getElementById('nav-menu');
-    if (!menu) return;
-    if (!menu.contains(e.target) || e.target.closest('.nav-menu-item')) closeNavMenu();
+    const panel = document.getElementById('nav-menu-panel');
+    if (!menu || !panel) return;
+    if ((!menu.contains(e.target) && !panel.contains(e.target)) ||
+        e.target.closest('.nav-menu-item')) closeNavMenu();
 });
 document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') closeNavMenu();
