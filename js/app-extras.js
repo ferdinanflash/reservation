@@ -821,3 +821,35 @@ function closeWhatsNewModal() {
         pressStartedOnBackdrop = false;
     });
 })();
+
+
+// Keep the small account counter in sync with manual entry and alliance quick-load.
+(function initRedeemAccountCounter() {
+    const fidInput = document.getElementById('redeem-fid-input');
+    const count = document.getElementById('redeem-fid-count');
+    if (!fidInput || !count) return;
+    const update = () => {
+        const parsed = typeof parseRedeemFidList === 'function'
+            ? parseRedeemFidList(fidInput.value)
+            : [...new Set(fidInput.value.split(/[\\s,;]+/).map(v => v.trim()).filter(Boolean))];
+        count.textContent = String(parsed.length);
+    };
+    fidInput.addEventListener('input', update);
+    const originalLoad = window.loadAllianceFidsForRedeem;
+    if (typeof originalLoad === 'function') {
+        window.loadAllianceFidsForRedeem = async function (...args) {
+            const result = await originalLoad.apply(this, args);
+            update();
+            return result;
+        };
+    }
+    const originalReset = window.resetRedeemForm;
+    if (typeof originalReset === 'function') {
+        window.resetRedeemForm = function (...args) {
+            const result = originalReset.apply(this, args);
+            update();
+            return result;
+        };
+    }
+    update();
+})();
