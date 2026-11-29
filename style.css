@@ -9657,3 +9657,87 @@ body.thanksgiving-theme .site-footer .footer-section .guild-name.fire-text {
         padding: 0 !important;
     }
 }
+
+
+/* ================= MOVE WAITING: INLINE APPLICANT DETAILS =================
+   Expand the full applicant profile inside the reassignment modal. The details
+   use their own full-width table row so the Move / Reject controls stay intact.
+*/
+#reassign-modal .reassign-nickname-trigger {
+    display: inline-block;
+    max-width: 100%;
+    padding: 2px 0;
+    border: 0;
+    background: transparent;
+    color: var(--t-link, #d6a56f);
+    font: inherit;
+    text-align: left;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+#reassign-modal .reassign-nickname-trigger:hover {
+    color: var(--t-primary, #fff);
+}
+#reassign-modal .reassign-details-row > .reassign-details-content {
+    width: 100%;
+    padding: 14px !important;
+    box-sizing: border-box;
+    background: rgba(10, 18, 30, .62);
+    border-top: 1px solid var(--border-color, rgba(148, 163, 184, .2));
+}
+#reassign-modal .reassign-details-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+#reassign-modal .reassign-details-inner > * {
+    min-width: 0;
+}
+#reassign-modal .reassign-details-inner .detail-card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+#reassign-modal .reassign-details-inner .speedup-rings-row {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 12px;
+}
+#reassign-modal .reassign-details-inner .application-time-log {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+@media screen and (min-width: 701px) {
+    #reassign-modal .modal-content {
+        width: min(92vw, 760px);
+        max-width: 760px;
+    }
+    #reassign-modal .modal-table-container {
+        max-height: 68vh;
+        overflow-x: auto;
+        overflow-y: auto;
+    }
+    #reassign-modal table {
+        width: 100%;
+        min-width: 560px;
+        table-layout: fixed;
+    }
+    #reassign-modal .reassign-col-nick { width: 28%; }
+    #reassign-modal td:nth-child(2) { width: 22%; }
+    #reassign-modal td:nth-child(3) { width: 24%; }
+    #reassign-modal td:nth-child(4) { width: 26%; }
+}
+@media screen and (max-width: 700px) {
+    #reassign-modal .reassign-details-row > .reassign-details-content {
+        padding: 10px 8px !important;
+    }
+    #reassign-modal .reassign-details-inner .speedup-rings-row {
+        gap: 8px;
+    }
+}
