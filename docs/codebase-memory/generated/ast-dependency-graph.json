@@ -3,7 +3,7 @@
   "generated_mode": "typescript-compiler-ast-static-analysis",
   "note": "Static analysis only. Dynamic dispatch, computed names, runtime injection, framework behavior and indirect API URLs may not be resolved. Cross-file classic-script matches are candidates unless the symbol is unique.",
   "source_files": 33,
-  "function_count": 496,
+  "function_count": 497,
   "import_count": 13,
   "call_edge_count": 1404,
   "edges": [
@@ -7711,28 +7711,28 @@
       "from": "js/app-waiting.js#exportToCSV",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 179,
+      "line": 208,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#exportToCSV",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 204,
+      "line": 233,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#exportToCSV",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 179,
+      "line": 208,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#exportToCSV",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 204,
+      "line": 233,
       "confidence": "static-name-match"
     },
     {
@@ -7746,105 +7746,105 @@
       "from": "js/app-waiting.js#handleFinishSVS",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 209,
+      "line": 238,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#handleFinishSVS",
       "to": "js/app-core.js#showCustomConfirm",
       "kind": "call",
-      "line": 212,
+      "line": 241,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#handleFinishSVS",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 212,
+      "line": 241,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#moveAppToSlot",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 111,
+      "line": 140,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#moveAppToSlot",
       "to": "js/app-applications.js#getApplicationTimeLog",
       "kind": "call",
-      "line": 121,
+      "line": 150,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#moveAppToSlot",
       "to": "js/app-core.js#showReasonModal",
       "kind": "call",
-      "line": 118,
+      "line": 147,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#moveAppToSlot",
       "to": "js/app-core.js#showToast",
-      "kind": "call",
-      "line": 107,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-waiting.js#moveAppToSlot",
-      "to": "js/app-core.js#showToast",
-      "kind": "call",
-      "line": 135,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-waiting.js#moveAppToSlot",
-      "to": "js/app-core.js#showToast",
-      "kind": "call",
-      "line": 140,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-waiting.js#moveAppToSlot",
-      "to": "js/app-schedule.js#loadApplications",
       "kind": "call",
       "line": 136,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#moveAppToSlot",
+      "to": "js/app-core.js#showToast",
+      "kind": "call",
+      "line": 164,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-waiting.js#moveAppToSlot",
+      "to": "js/app-core.js#showToast",
+      "kind": "call",
+      "line": 169,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-waiting.js#moveAppToSlot",
+      "to": "js/app-schedule.js#loadApplications",
+      "kind": "call",
+      "line": 165,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-waiting.js#moveAppToSlot",
       "to": "js/app-waiting.js#renderReassignRows",
       "kind": "call",
-      "line": 137,
+      "line": 166,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#moveAppToSlot",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 107,
+      "line": 136,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#moveAppToSlot",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 118,
+      "line": 147,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#moveAppToSlot",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 135,
+      "line": 164,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#moveAppToSlot",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 140,
+      "line": 169,
       "confidence": "static-name-match"
     },
     {
@@ -7865,14 +7865,14 @@
       "from": "js/app-waiting.js#removeApp",
       "to": "js/app-core.js#showCustomConfirm",
       "kind": "call",
-      "line": 145,
+      "line": 174,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-waiting.js#removeApp",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 145,
+      "line": 174,
       "confidence": "static-name-match"
     },
     {
@@ -12269,7 +12269,7 @@
       "id": "js/app-waiting.js#exportToCSV",
       "name": "exportToCSV",
       "file": "js/app-waiting.js",
-      "line": 177,
+      "line": 206,
       "kind": "function"
     },
     {
@@ -12297,14 +12297,14 @@
       "id": "js/app-waiting.js#handleFinishSVS",
       "name": "handleFinishSVS",
       "file": "js/app-waiting.js",
-      "line": 207,
+      "line": 236,
       "kind": "function"
     },
     {
       "id": "js/app-waiting.js#moveAppToSlot",
       "name": "moveAppToSlot",
       "file": "js/app-waiting.js",
-      "line": 104,
+      "line": 133,
       "kind": "function"
     },
     {
@@ -12318,7 +12318,7 @@
       "id": "js/app-waiting.js#removeApp",
       "name": "removeApp",
       "file": "js/app-waiting.js",
-      "line": 144,
+      "line": 173,
       "kind": "function"
     },
     {
@@ -12326,6 +12326,13 @@
       "name": "renderReassignRows",
       "file": "js/app-waiting.js",
       "line": 65,
+      "kind": "function"
+    },
+    {
+      "id": "js/app-waiting.js#toggleReassignDetails",
+      "name": "toggleReassignDetails",
+      "file": "js/app-waiting.js",
+      "line": 121,
       "kind": "function"
     },
     {
@@ -13539,7 +13546,7 @@
       "kind": "supabase-table",
       "value": "reservation_slots",
       "function": "js/app-waiting.js#moveAppToSlot",
-      "line": 130
+      "line": 159
     },
     {
       "kind": "supabase-table",
@@ -13591,5 +13598,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "7fea19e3566ddd97c7252c929b2678c514a9c2c3b241ba2d3b5ee747575176f3"
+  "source_digest": "0e8b118d966118d1f5d47a17c132786c70933d7d2a63efeada0510dff24d5f69"
 }
