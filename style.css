@@ -1088,8 +1088,7 @@ body.halloween-theme {
     overflow: hidden;
     background: #180b13 url('christmas-banner-v3.jpg') center / cover no-repeat;
 }
-.christmas-video,
-.christmas-poster {
+.christmas-video {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -1098,9 +1097,8 @@ body.halloween-theme {
     object-position: center;
     display: block;
     backface-visibility: hidden;
+    z-index: 2;
 }
-.christmas-video { z-index: 2; }
-.christmas-poster { z-index: 1; }
 /* The MP4 owns all Christmas banner motion; no independent CSS animation. */
 
 /* ==================== VALENTINE SEASONAL BANNER OVERLAY ====================
