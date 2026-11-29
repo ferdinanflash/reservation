@@ -18,7 +18,7 @@
 // stale-while-revalidate fetch handler below self-heals that), but it's what
 // throws away old cache namespaces on activate() and gives every user a
 // clean slate immediately instead of waiting for a background revalidation.
-const CACHE_VERSION = '2026-11-30-07-redeem-i18n';
+const CACHE_VERSION = '2026-11-30-08-alliance-emblems';
 const CACHE_NAME = `svs-${CACHE_VERSION}`;
 
 // Icons/images/manifest whose version lives in the FILENAME (e.g. "-v8.png"),
@@ -49,6 +49,11 @@ const PRECACHE_STATIC = [
     './images/furnace/fc-6.webp',
     './images/furnace/fc-7.webp',
     './images/check.svg',
+    './images/alliances/arx.svg',
+    './images/alliances/idn.svg',
+    './images/alliances/zxc.svg',
+    './images/alliances/vnx.svg',
+    './images/alliances/cat.svg',
     './images/furnace/fc-8.webp',
     './images/furnace/fc-9.webp',
     './images/furnace/fc-10.webp',
