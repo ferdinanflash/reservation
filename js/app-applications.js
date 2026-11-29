@@ -394,11 +394,14 @@ function openWaitingModal(timeStr) {
         `;
         modalTbody.appendChild(mainRow);
 
+        const detailsRow = document.createElement('tr');
+        detailsRow.className = 'waiting-details-row';
+        detailsRow.style.display = 'none';
+
         const detailsCell = document.createElement('td');
         detailsCell.id = `details-${app.id}`;
         detailsCell.className = 'waiting-details-content';
         detailsCell.colSpan = isAdmin ? 4 : 2;
-        detailsCell.style.display = 'none';
         detailsCell.innerHTML = `
             <div class="waiting-details-card">
                 ${buildStatDetailsHtml(app, true)}
@@ -408,7 +411,8 @@ function openWaitingModal(timeStr) {
                 </div>
             </div>
         `;
-        mainRow.appendChild(detailsCell);
+        detailsRow.appendChild(detailsCell);
+        modalTbody.appendChild(detailsRow);
     });
     
     modal.classList.toggle('waiting-admin-view', !!isAdmin);
@@ -473,8 +477,9 @@ async function moveWaitingListApp(id, newTimeSlot, originTime) {
 
 function toggleDetails(id) {
     const detailsCell = document.getElementById(`details-${id}`);
-    if (detailsCell) {
-        detailsCell.style.display = detailsCell.style.display === 'none' ? 'block' : 'none';
+    const detailsRow = detailsCell?.closest('.waiting-details-row');
+    if (detailsRow) {
+        detailsRow.style.display = detailsRow.style.display === 'none' ? 'table-row' : 'none';
     }
 }
 
