@@ -205,9 +205,9 @@
   ],
   "generated_inventory": {
     "generator_version": 1,
-    "file_count": 122,
+    "file_count": 127,
     "digest_algorithm": "sha256",
-    "content_digest": "aaaad424f917ebac6abe913870d21cdbc2e49f3d9c9d0dd9ca2546dfeb9b71ec",
+    "content_digest": "5fa326b8ec58ddf57594b03a16d108dd2218a6651775b6429b68d5787f347ab6",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -366,12 +366,32 @@
         "sha256": "3632d9b2ca91c811eb977306d7e9b0ac7b99f0b11206b88ea7c0b049224e55ab"
       },
       {
+        "path": "images/alliances/arx.svg",
+        "sha256": "3c01713e5b06ef48c5bca214aeb065e8315f2a7092a67a5e849fdba840153dba"
+      },
+      {
+        "path": "images/alliances/cat.svg",
+        "sha256": "e59329f0af7628e38dfa3671b1fee2e28fab63c7a636ebf85db954ecc82f241e"
+      },
+      {
+        "path": "images/alliances/idn.svg",
+        "sha256": "2afb01046ba21d9153778527634d23eb0cb3a82d2ac6780061f1dc8dc72e3b63"
+      },
+      {
+        "path": "images/alliances/vnx.svg",
+        "sha256": "b96c13508adda6676a751e0599aa2efca9afa6cbda57609d408b82f483357625"
+      },
+      {
+        "path": "images/alliances/zxc.svg",
+        "sha256": "81adb795de39521ca0e2e7274e3b392dde112540f32f7ffa6965507f8aa21f60"
+      },
+      {
         "path": "images/check.svg",
         "sha256": "0007230030a98a28bf5cd8dcfb68f189c432774f70382b5df0504ab52d2b5480"
       },
       {
         "path": "index.html",
-        "sha256": "9c22bfe834a61453f4ff206a806afa583b8b9ea689fcf494b0abf117cb00bf3c"
+        "sha256": "cac7fd988eb11af0631f56a5a82e8174a22d0197a361fb579534ffafa14cb235"
       },
       {
         "path": "js/app-applications.js",
@@ -395,7 +415,7 @@
       },
       {
         "path": "js/app-extras.js",
-        "sha256": "a097d359a276519c4c55f58292fcaa563b92dc478324b13bc7825a67c3728711"
+        "sha256": "04fef6c30439b192784d97ec8c1422ff81d6a1faa478657ebd678d2c9eeb059d"
       },
       {
         "path": "js/app-notes.js",
@@ -407,7 +427,7 @@
       },
       {
         "path": "js/app-schedule.js",
-        "sha256": "71e940f881a71872b8cc6e22a6beb0146e5e78b9e87f70a2365260aceef5a877"
+        "sha256": "d4a98f9626cdab6b54c7d3397f1ad9e02fc4a3aa9880ddaf23a53774a81bc0a8"
       },
       {
         "path": "js/app-svs-enemies.js",
@@ -455,7 +475,7 @@
       },
       {
         "path": "style.css",
-        "sha256": "1727a672c250b76a192541877cff8b838416cc984377f16677431131871b83cb"
+        "sha256": "f64f633a5cf2349b2cd043e9dcf7600cca7f012ebc46d6a1021124b4c5dada83"
       },
       {
         "path": "supabase/functions/_shared/discord-permissions.test.ts",
