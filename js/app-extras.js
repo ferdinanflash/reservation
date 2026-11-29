@@ -73,14 +73,15 @@ function startLiveClock() {
     }, 1000);
 }
 
-// ================= ALLIANCE EMBLEM TAGS =================
+// ================= ALLIANCE TEXT TAGS =================
 // Resolve alliance from the authoritative troops_power roster by Player ID.
-const ALLIANCE_EMBLEMS = {
-    ARX: { name: 'ARX', file: 'images/alliances/arx.svg' },
-    IDN: { name: 'IDN', file: 'images/alliances/idn.svg' },
-    ZXC: { name: 'ZXC', file: 'images/alliances/zxc.svg' },
-    VNX: { name: 'VNX', file: 'images/alliances/vnx.svg' },
-    CAT: { name: 'CAT', file: 'images/alliances/cat.svg' }
+// Text-only labels keep the alliance immediately to the LEFT of each nickname.
+const ALLIANCE_TEXT_TAGS = {
+    ARX: { label: 'ARX', className: 'alliance-tag-arx' },
+    IDN: { label: 'IDN', className: 'alliance-tag-idn' },
+    ZXC: { label: 'ZXC', className: 'alliance-tag-zxc' },
+    VNX: { label: 'VNX', className: 'alliance-tag-vnx' },
+    CAT: { label: 'CAT', className: 'alliance-tag-cat' }
 };
 let allianceByGameId = new Map();
 async function loadAllianceTagsForReservations(reservations) {
@@ -100,11 +101,11 @@ async function loadAllianceTagsForReservations(reservations) {
     allianceByGameId = result;
     return result;
 }
-function allianceEmblemTagHtml(gameId, allianceMap = allianceByGameId) {
+function allianceTextTagHtml(gameId, allianceMap = allianceByGameId) {
     const alliance = allianceMap && allianceMap.get(String(gameId || '').trim());
-    const emblem = alliance && ALLIANCE_EMBLEMS[alliance];
-    if (!emblem) return '';
-    return '<img class="alliance-emblem-tag" src="' + emblem.file + '" alt="' + emblem.name + '" title="' + emblem.name + '" width="26" height="26" loading="lazy" decoding="async" draggable="false">';
+    const tag = alliance && ALLIANCE_TEXT_TAGS[alliance];
+    if (!tag) return '';
+    return '<span class="alliance-text-tag ' + tag.className + '" title="Alliance ' + tag.label + '" aria-label="Alliance ' + tag.label + '">' + tag.label + '</span>';
 }
 // ================= "RECENTLY ACCEPTED RESERVATION" BANNER =================
 // Each accepted reservation can carry up to 8 different stat fields, but
@@ -241,7 +242,7 @@ async function loadRecentAccepts() {
             card.className = 'rar-card';
             card.innerHTML = `
                 <div class="rar-info">
-                    <div class="rar-name">${allianceEmblemTagHtml(item.game_id)}${typeof nicknameHtml === 'function' ? nicknameHtml(item.nickname, 24) : escapeHtml(capZalgo(item.nickname))} ${buildRarFurnaceLabel(item)}</div>
+                    <div class="rar-name">${allianceTextTagHtml(item.game_id)}${typeof nicknameHtml === 'function' ? nicknameHtml(item.nickname, 24) : escapeHtml(capZalgo(item.nickname))} ${buildRarFurnaceLabel(item)}</div>
                     ${recentAcceptedPositionTag(item.position)}
                 </div>
                 <div class="rar-right">
