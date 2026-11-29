@@ -352,10 +352,28 @@
 
 		// Set class SEBELUM membaca tema, supaya CSS & partikel sinkron.
 		let theme = applySeasonalTheme(container);
-		// The intro owns the 2.5s opening delay. Re-apply once it is gone so
-		// only the selected seasonal MP4 begins loading after that exact event.
-		document.addEventListener('svs-intro-complete', function () {
+		// Start the active seasonal MP4 after the opening overlay. The event is
+		// the primary signal, but a timeout fallback is required because an event
+		// dispatched before this listener is attached would otherwise leave the
+		// banner poster-only (or blank) until the user switches themes.
+		let introVideoActivationDone = false;
+		function activateSeasonalVideo() {
+			if (introVideoActivationDone) return;
+			introVideoActivationDone = true;
+			document.body.classList.add('intro-complete');
 			theme = applySeasonalTheme(container);
+		}
+		document.addEventListener('svs-intro-complete', activateSeasonalVideo, { once: true });
+		// Failsafe: the intro lasts 2.5 seconds. Reconcile independently of the
+		// custom event so a refresh can never strand the active video in data-src.
+		window.setTimeout(activateSeasonalVideo, 3200);
+		// BFCache restores may skip normal initialization events; re-check the
+		// selected video when the page is restored from the back/forward cache.
+		window.addEventListener('pageshow', function (event) {
+			if (event.persisted) {
+				introVideoActivationDone = false;
+				activateSeasonalVideo();
+			}
 		});
 
 		const ctx = canvas.getContext('2d');
