@@ -3,9 +3,9 @@
   "generated_mode": "typescript-compiler-ast-static-analysis",
   "note": "Static analysis only. Dynamic dispatch, computed names, runtime injection, framework behavior and indirect API URLs may not be resolved. Cross-file classic-script matches are candidates unless the symbol is unique.",
   "source_files": 33,
-  "function_count": 497,
+  "function_count": 498,
   "import_count": 13,
-  "call_edge_count": 1404,
+  "call_edge_count": 1405,
   "edges": [
     {
       "from": "common.js#<top-level>",
@@ -151,49 +151,56 @@
       "from": "fire-banner.js#applyRemoteValue",
       "to": "fire-banner.js#getOverride",
       "kind": "call",
-      "line": 679,
+      "line": 703,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#applyRemoteValue",
       "to": "fire-banner.js#getOverride",
       "kind": "call",
-      "line": 681,
+      "line": 705,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#applyRemoteValue",
       "to": "fire-banner.js#reapplyTheme",
       "kind": "call",
-      "line": 681,
+      "line": 705,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#applyRemoteValue",
       "to": "fire-banner.js#setOverride",
       "kind": "call",
-      "line": 680,
+      "line": 704,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#applySeasonalTheme",
       "to": "fire-banner.js#checkArt",
       "kind": "call",
-      "line": 283,
+      "line": 307,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#applySeasonalTheme",
       "to": "fire-banner.js#computeActiveTheme",
       "kind": "call",
-      "line": 247,
+      "line": 271,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#applySeasonalTheme",
       "to": "fire-banner.js#renderSeasonalDecorations",
       "kind": "call",
-      "line": 282,
+      "line": 306,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "fire-banner.js#checkArt",
+      "to": "fire-banner.js#markVideoReady",
+      "kind": "call",
+      "line": 248,
       "confidence": "static-name-match"
     },
     {
@@ -277,119 +284,119 @@
       "from": "fire-banner.js#draw",
       "to": "fire-banner.js#spawnParticle",
       "kind": "call",
-      "line": 447,
+      "line": 471,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#draw",
       "to": "fire-banner.js#spawnParticle",
       "kind": "call",
-      "line": 449,
+      "line": 473,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#draw",
       "to": "fire-banner.js#spawnParticle",
       "kind": "call",
-      "line": 451,
+      "line": 475,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#draw",
       "to": "fire-banner.js#spawnParticle",
       "kind": "call",
-      "line": 453,
+      "line": 477,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#draw",
       "to": "fire-banner.js#spawnParticle",
       "kind": "call",
-      "line": 455,
+      "line": 479,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#draw",
       "to": "fire-banner.js#spawnParticle",
       "kind": "call",
-      "line": 457,
+      "line": 481,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#draw",
       "to": "fire-banner.js#spawnParticle",
       "kind": "call",
-      "line": 459,
+      "line": 483,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#draw",
       "to": "fire-banner.js#spawnParticle",
       "kind": "call",
-      "line": 461,
+      "line": 485,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#draw",
       "to": "fire-banner.js#spawnParticle",
       "kind": "call",
-      "line": 463,
+      "line": 487,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#draw",
       "to": "fire-banner.js#spawnParticle",
       "kind": "call",
-      "line": 464,
+      "line": 488,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#fetchRemoteTheme",
       "to": "fire-banner.js#applyRemoteValue",
       "kind": "call",
-      "line": 694,
+      "line": 718,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#fetchRemoteTheme",
       "to": "fire-banner.js#getClient",
       "kind": "call",
-      "line": 685,
+      "line": 709,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#getActiveTheme",
       "to": "fire-banner.js#computeActiveTheme",
       "kind": "call",
-      "line": 759,
+      "line": 783,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#getClient",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 660,
+      "line": 684,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#initFireBanner",
       "to": "fire-banner.js#applySeasonalTheme",
       "kind": "call",
-      "line": 305,
+      "line": 329,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#initFireBanner",
       "to": "fire-banner.js#draw",
       "kind": "call",
-      "line": 605,
+      "line": 629,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#initFireBanner",
       "to": "fire-banner.js#resize",
       "kind": "call",
-      "line": 596,
+      "line": 620,
       "confidence": "static-name-match"
     },
     {
@@ -403,49 +410,49 @@
       "from": "fire-banner.js#reapplyTheme",
       "to": "fire-banner.js#applySeasonalTheme",
       "kind": "call",
-      "line": 673,
+      "line": 697,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#reapplyTheme",
       "to": "fire-banner.js#notifyThemeChanged",
       "kind": "call",
-      "line": 673,
+      "line": 697,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#setTheme",
       "to": "fire-banner.js#applyRemoteValue",
       "kind": "call",
-      "line": 752,
+      "line": 776,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#setTheme",
       "to": "fire-banner.js#getClient",
       "kind": "call",
-      "line": 741,
+      "line": 765,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#startRemoteThemeSync",
       "to": "fire-banner.js#fetchRemoteTheme",
       "kind": "call",
-      "line": 718,
+      "line": 742,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#startRemoteThemeSync",
       "to": "fire-banner.js#subscribeRemoteTheme",
       "kind": "call",
-      "line": 719,
+      "line": 743,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#subscribeRemoteTheme",
       "to": "fire-banner.js#getClient",
       "kind": "call",
-      "line": 702,
+      "line": 726,
       "confidence": "static-name-match"
     },
     {
@@ -10078,14 +10085,14 @@
       "id": "fire-banner.js#applyRemoteValue",
       "name": "applyRemoteValue",
       "file": "fire-banner.js",
-      "line": 678,
+      "line": 702,
       "kind": "function"
     },
     {
       "id": "fire-banner.js#applySeasonalTheme",
       "name": "applySeasonalTheme",
       "file": "fire-banner.js",
-      "line": 246,
+      "line": 270,
       "kind": "function"
     },
     {
@@ -10106,28 +10113,28 @@
       "id": "fire-banner.js#draw",
       "name": "draw",
       "file": "fire-banner.js",
-      "line": 443,
+      "line": 467,
       "kind": "function"
     },
     {
       "id": "fire-banner.js#fetchRemoteTheme",
       "name": "fetchRemoteTheme",
       "file": "fire-banner.js",
-      "line": 684,
+      "line": 708,
       "kind": "function"
     },
     {
       "id": "fire-banner.js#getActiveTheme",
       "name": "getActiveTheme",
       "file": "fire-banner.js",
-      "line": 758,
+      "line": 782,
       "kind": "function-expression"
     },
     {
       "id": "fire-banner.js#getClient",
       "name": "getClient",
       "file": "fire-banner.js",
-      "line": 659,
+      "line": 683,
       "kind": "function"
     },
     {
@@ -10141,7 +10148,7 @@
       "id": "fire-banner.js#initFireBanner",
       "name": "initFireBanner",
       "file": "fire-banner.js",
-      "line": 287,
+      "line": 311,
       "kind": "function"
     },
     {
@@ -10166,24 +10173,31 @@
       "kind": "function"
     },
     {
+      "id": "fire-banner.js#markVideoReady",
+      "name": "markVideoReady",
+      "file": "fire-banner.js",
+      "line": 237,
+      "kind": "function-expression"
+    },
+    {
       "id": "fire-banner.js#notifyThemeChanged",
       "name": "notifyThemeChanged",
       "file": "fire-banner.js",
-      "line": 664,
+      "line": 688,
       "kind": "function"
     },
     {
       "id": "fire-banner.js#onChange",
       "name": "onChange",
       "file": "fire-banner.js",
-      "line": 763,
+      "line": 787,
       "kind": "function-expression"
     },
     {
       "id": "fire-banner.js#reapplyTheme",
       "name": "reapplyTheme",
       "file": "fire-banner.js",
-      "line": 671,
+      "line": 695,
       "kind": "function"
     },
     {
@@ -10197,7 +10211,7 @@
       "id": "fire-banner.js#resize",
       "name": "resize",
       "file": "fire-banner.js",
-      "line": 311,
+      "line": 335,
       "kind": "function"
     },
     {
@@ -10211,28 +10225,28 @@
       "id": "fire-banner.js#setTheme",
       "name": "setTheme",
       "file": "fire-banner.js",
-      "line": 738,
+      "line": 762,
       "kind": "function-expression"
     },
     {
       "id": "fire-banner.js#spawnParticle",
       "name": "spawnParticle",
       "file": "fire-banner.js",
-      "line": 317,
+      "line": 341,
       "kind": "function"
     },
     {
       "id": "fire-banner.js#startRemoteThemeSync",
       "name": "startRemoteThemeSync",
       "file": "fire-banner.js",
-      "line": 717,
+      "line": 741,
       "kind": "function"
     },
     {
       "id": "fire-banner.js#subscribeRemoteTheme",
       "name": "subscribeRemoteTheme",
       "file": "fire-banner.js",
-      "line": 701,
+      "line": 725,
       "kind": "function"
     },
     {
@@ -13598,5 +13612,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "608e774a4776013c9ed6759a26fccadb1b53ff47e04dd1824457175c805a6853"
+  "source_digest": "a08351d91d4a933c47020314aca334eb78de749c360a4d7c04f3f2ab0e4fb32d"
 }
