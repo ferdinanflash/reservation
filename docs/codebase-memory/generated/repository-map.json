@@ -207,7 +207,7 @@
     "generator_version": 1,
     "file_count": 127,
     "digest_algorithm": "sha256",
-    "content_digest": "ded3d5880970af27d8235163afd168352441f317e2c28e54760aa3b5adefb403",
+    "content_digest": "f6b0ec24844299528ac593954cdc684eda67c5f908f8eb9c1c35521d74fa0bb5",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -651,7 +651,7 @@
       },
       {
         "path": "sw.js",
-        "sha256": "59b445084c11a76b99e812476ce678b23ed4d2cc50457f9a38c21177d1f14da6"
+        "sha256": "60c9a0e71843534b6f38eebad57f98aea6d3ce7712e25f1ef506d9eafd850b27"
       },
       {
         "path": "tools/codebase-memory-mcp/README.md",
