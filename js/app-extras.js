@@ -831,7 +831,7 @@ function closeWhatsNewModal() {
     const update = () => {
         const parsed = typeof parseRedeemFidList === 'function'
             ? parseRedeemFidList(fidInput.value)
-            : [...new Set(fidInput.value.split(/[\\s,;]+/).map(v => v.trim()).filter(Boolean))];
+            : [...new Set(fidInput.value.split(/[\s,;]+/).map(v => v.trim()).filter(Boolean))];
         count.textContent = String(parsed.length);
     };
     fidInput.addEventListener('input', update);
