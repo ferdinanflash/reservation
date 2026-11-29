@@ -207,7 +207,7 @@
     "generator_version": 1,
     "file_count": 127,
     "digest_algorithm": "sha256",
-    "content_digest": "5fa326b8ec58ddf57594b03a16d108dd2218a6651775b6429b68d5787f347ab6",
+    "content_digest": "d4637d0e0714ca5d9de4de5906282e8e926d50c490991de2739df91e4934e3a0",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -391,7 +391,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "cac7fd988eb11af0631f56a5a82e8174a22d0197a361fb579534ffafa14cb235"
+        "sha256": "04c050c42b5e4ada552ba50907b2d3cd04201233a69de2bd9736756695f246b9"
       },
       {
         "path": "js/app-applications.js",
@@ -415,7 +415,7 @@
       },
       {
         "path": "js/app-extras.js",
-        "sha256": "04fef6c30439b192784d97ec8c1422ff81d6a1faa478657ebd678d2c9eeb059d"
+        "sha256": "237848002955ee8e389a4d4fb68ab46e081dcf6f7ecfa9619849b20ebe01ddd4"
       },
       {
         "path": "js/app-notes.js",
@@ -427,7 +427,7 @@
       },
       {
         "path": "js/app-schedule.js",
-        "sha256": "d4a98f9626cdab6b54c7d3397f1ad9e02fc4a3aa9880ddaf23a53774a81bc0a8"
+        "sha256": "a68af45fbefc982b50ab0062c38ad725e8a51fbf2e30dbf220b6fc54ddf69eaf"
       },
       {
         "path": "js/app-svs-enemies.js",
@@ -651,7 +651,7 @@
       },
       {
         "path": "sw.js",
-        "sha256": "805a9f6c38345ca9794d12824e9efdbc64c68bd92632af87e2791eaeecb0dd19"
+        "sha256": "5012dc656eabf94ee06bdd19ead886fa7100321ee7e332d9fb917c558b06698a"
       },
       {
         "path": "tools/codebase-memory-mcp/README.md",
