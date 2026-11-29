@@ -1078,8 +1078,14 @@ body.halloween-theme {
    carries the "christmas-theme" class. That class is added/removed
    automatically by fire-banner.js based on the current date (or the
    President's Theme Switcher) — outside the season it stays hidden. */
-.christmas-art {
+ .christmas-art {
     display: none;
+}
+/* The early body theme flag is set before deferred scripts run. Show the
+   still artwork immediately instead of waiting for fire-banner.js to toggle
+   the banner-level theme class. */
+body.christmas-theme .christmas-art {
+    display: block;
 }
 .fire-banner.christmas-theme .christmas-art {
     display: block;
