@@ -48,7 +48,7 @@
         retryBaseMs: 800,
         retryMaxMs: 8000,
         // SvS match history (wosnerds open data, states 3001–3500)
-        historyUrl: 'https://data.wosnerds.com/data/svs-history/svs-history-3001-3500.json',
+        historyUrl: 'https://data.wosnerds.com/data/svs-history/svs-history-3501-4000.json',
         historyCacheMs: 30 * 60 * 1000
     };
 
