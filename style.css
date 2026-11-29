@@ -4,8 +4,7 @@
  * Proprietary source code. All rights reserved. Unauthorized reuse is prohibited.
  */
 
-/* Guild President display font (Cinzel 700 bold). */
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Orbitron:wght@500;600;700;800&display=swap');
+/* Guild President display font (Cinzel 700 bold). Loaded in parallel from index.html. */
 
 /* ==================== LANGUAGE TOGGLE ==================== */
 .navbar-actions {
