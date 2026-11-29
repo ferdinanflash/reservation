@@ -9657,3 +9657,52 @@ body.thanksgiving-theme .site-footer .footer-section .guild-name.fire-text {
         padding: 0 !important;
     }
 }
+
+
+/* Move Waiting Applicants: clickable nickname and inline profile details */
+#reassign-modal .reassign-nickname-trigger {
+    display: inline-block;
+    max-width: 100%;
+    padding: 2px 0;
+    border: 0;
+    background: transparent;
+    color: var(--t-link, #d6a56f);
+    font: inherit;
+    text-align: left;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+#reassign-modal .reassign-nickname-trigger:hover {
+    color: var(--t-primary, #fff);
+}
+#reassign-modal .reassign-details-row > .reassign-details-content {
+    width: 100%;
+    padding: 14px !important;
+    box-sizing: border-box;
+    background: rgba(10, 18, 30, .62);
+    border-top: 1px solid var(--border-color, rgba(148, 163, 184, .2));
+}
+#reassign-modal .reassign-details-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+#reassign-modal .reassign-details-inner > * {
+    min-width: 0;
+}
+#reassign-modal .reassign-details-inner .speedup-rings-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 12px;
+}
+#reassign-modal .reassign-details-inner .application-time-log {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
