@@ -207,7 +207,7 @@
     "generator_version": 1,
     "file_count": 127,
     "digest_algorithm": "sha256",
-    "content_digest": "a3eaee854fed79091210d584f14da96bb36a951d8863774e0b5ee35558852be6",
+    "content_digest": "3e50628e696e7288de34681fae1b6b1c2792a2ef2734d70a9f02abca9455eada",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -455,7 +455,7 @@
       },
       {
         "path": "opening-animation.js",
-        "sha256": "c84d6b804b59414a421b181d443cd514c58b9a9179f3aea57c2dfdde7019c21e"
+        "sha256": "1b4951094d92e5da9a7584250bb41571acbb395bd4bdc9314f8f4bcc0d7cd15e"
       },
       {
         "path": "robots.txt",
