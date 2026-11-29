@@ -83,7 +83,9 @@ function renderReassignRows(originTime) {
             : `<option value="">${t("no_free_slots")}</option>`;
 
         row.innerHTML = `
-            <td class="waiting-col-nick" style="padding: 5px 10px; text-align: left;">${typeof nicknameHtml === 'function' ? nicknameHtml(app.nickname) : escapeHtml(capZalgo(app.nickname))}</td>
+            <td class="waiting-col-nick reassign-col-nick" style="padding: 5px 10px; text-align: left;">
+                <button type="button" class="reassign-nickname-trigger" onclick="toggleReassignDetails(${app.id})" aria-expanded="false" aria-controls="reassign-details-${app.id}" title="View applicant details">${typeof nicknameHtml === 'function' ? nicknameHtml(app.nickname) : escapeHtml(capZalgo(app.nickname))}</button>
+            </td>
             <td style="padding: 5px 10px; text-align: left; white-space: nowrap;">
                 <span style="cursor:pointer; color:var(--t-link, #3b82f6); text-decoration:underline;" onclick="copyToClipboard('${escapeHtml(app.game_id)}')">${escapeHtml(app.game_id)}</span>
             </td>
@@ -96,7 +98,34 @@ function renderReassignRows(originTime) {
             </td>
         `;
         tbody.appendChild(row);
+
+        // Inline applicant details stay inside this modal and do not affect the action row.
+        const detailsRow = document.createElement('tr');
+        detailsRow.className = 'reassign-details-row';
+        detailsRow.style.display = 'none';
+        detailsRow.innerHTML = `
+            <td id="reassign-details-${app.id}" class="reassign-details-content" colspan="4">
+                <div class="reassign-details-inner">
+                    ${buildStatDetailsHtml(app, false)}
+                    <div class="application-time-log">
+                        <div class="application-time-log-title">${t("time_log_title")}</div>
+                        <div class="application-time-log-list">${buildApplicationTimeLogHtml(app)}</div>
+                    </div>
+                </div>
+            </td>
+        `;
+        tbody.appendChild(detailsRow);
     });
+}
+
+function toggleReassignDetails(id) {
+    const detailsCell = document.getElementById(`reassign-details-${id}`);
+    const detailsRow = detailsCell?.closest('.reassign-details-row');
+    const trigger = document.querySelector(`.reassign-nickname-trigger[aria-controls="reassign-details-${id}"]`);
+    if (!detailsRow) return;
+    const opening = detailsRow.style.display === 'none';
+    detailsRow.style.display = opening ? 'table-row' : 'none';
+    if (trigger) trigger.setAttribute('aria-expanded', String(opening));
 }
 
 // Relocates one leftover applicant to a different (still free) slot. Status
