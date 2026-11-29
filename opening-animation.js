@@ -22,8 +22,9 @@
             intro.style.opacity = '0';
             intro.style.visibility = 'hidden';
             intro.style.pointerEvents = 'none';
-            // Mulai animasi tombol hanya setelah intro selesai.
+            // Mulai animasi tombol dan pemuatan video tema aktif setelah intro selesai.
             document.body.classList.add('intro-complete');
+            document.dispatchEvent(new CustomEvent('svs-intro-complete'));
         }, 2500);
     }
 
