@@ -339,45 +339,45 @@ function closeDetailsModal() {
     document.getElementById('details-modal').classList.add('hidden');
 }
 
-async function openWaitingModal(timeStr) {
+function openWaitingModal(timeStr) {
     const modal = document.getElementById('waiting-modal');
     if (!modal) return;
-    
+
     currentWaitingModalTime = timeStr;
-    document.getElementById('modal-title').innerText = t("waiting_list_title", { time: timeStr });
+    const title = document.getElementById('modal-title');
+    if (title) title.innerText = t("waiting_list_title", { time: timeStr });
     const waitingHint = document.getElementById('waiting-list-hint');
     if (waitingHint) waitingHint.textContent = 'Click Nickname for Details & ID for copy';
     const modalTbody = document.getElementById('modal-table-body');
+    if (!modalTbody) return;
     modalTbody.innerHTML = "";
 
     const thead = modal.querySelector('thead tr');
-    thead.innerHTML = `
-        <th style="padding: 5px 10px; text-align: left;">${t("modal_nickname_short")}</th>
-        <th style="padding: 5px 10px; text-align: left;">${t("modal_id_short")}</th>
-        ${isAdmin ? `<th style="padding: 5px 10px; text-align: left;">${t("th_move_to")}</th>` : ''}
-        ${isAdmin ? `<th style="padding: 5px 10px; text-align: left;">${t("th_actions")}</th>` : ''}
-    `;
-
-    let appsInSlot = savedApplications.filter(a => String(a.time_slot).trim() === timeStr && a.status === 'Waiting');
-
-    // Resolve alliance tags for this exact Waiting List subset before rendering.
-    // Do not rely only on the schedule's previously loaded alliance map.
-    if (typeof loadAllianceTagsForReservations === 'function') {
-        try { await loadAllianceTagsForReservations(appsInSlot); }
-        catch (allianceError) { console.warn('Waiting List alliance lookup skipped:', allianceError); }
+    if (thead) {
+        thead.innerHTML = `
+            <th style="padding: 5px 10px; text-align: left;">${t("modal_nickname_short")}</th>
+            <th style="padding: 5px 10px; text-align: left;">${t("modal_id_short")}</th>
+            ${isAdmin ? `<th style="padding: 5px 10px; text-align: left;">${t("th_move_to")}</th>` : ''}
+            ${isAdmin ? `<th style="padding: 5px 10px; text-align: left;">${t("th_actions")}</th>` : ''}
+        `;
     }
+
+    const appsInSlot = savedApplications.filter(a => String(a.time_slot).trim() === timeStr && a.status === 'Waiting');
 
     appsInSlot.forEach(app => {
         const mainRow = document.createElement('tr');
-        let adminButtons = isAdmin ? `
+        const safeGameId = escapeHtml(app.game_id || '');
+        const safeNickname = escapeHtml(app.nickname || '');
+        const nicknameContent = typeof nicknameHtml === 'function'
+            ? nicknameHtml(app.nickname)
+            : safeNickname || '—';
+        const adminButtons = isAdmin ? `
             <div class="admin-action-buttons" role="group" aria-label="${t("application_actions")}">
                 <button type="button" class="btn-apply btn-compact admin-action-btn admin-accept-btn action-button" onclick="acceptApp(${app.id})">${actionIconHtml("accept")}<span>${t("btn_accept")}</span></button>
                 <button type="button" class="btn-apply btn-danger btn-compact admin-action-btn admin-reject-btn action-button" onclick="removeApp(${app.id})">${actionIconHtml("reject")}<span>${t("btn_drop")}</span></button>
             </div>
         ` : '';
 
-        // President/Admin can move ANY Waiting application directly from the Waiting List.
-        // The status remains Waiting; only time_slot and the time log are changed.
         const availableWaitingSlots = isAdmin ? getAvailableTimeSlots(timeStr) : [];
         const moveSelectId = `waiting-move-select-${app.id}`;
         const moveOptions = availableWaitingSlots.length > 0
@@ -390,11 +390,13 @@ async function openWaitingModal(timeStr) {
 
         mainRow.innerHTML = `
             <td class="waiting-col-nick" style="padding: 5px 10px; text-align: left; font-weight: 500;">
-                <button type="button" class="waiting-nickname-trigger" onclick="toggleDetails(${app.id})" aria-label="Show details for ${escapeHtml(app.nickname || '')}"><span class="waiting-nickname-content">${allianceTextTagHtml(app.game_id)}${typeof nicknameHtml === 'function' ? nicknameHtml(app.nickname) : escapeHtml(capZalgo(app.nickname))}</span></button>
+                <button type="button" class="waiting-nickname-trigger" onclick="toggleDetails(${app.id})" aria-label="Show details for ${safeNickname}">
+                    <span class="waiting-nickname-content"><span class="waiting-alliance-tag-slot" data-game-id="${safeGameId}"></span>${nicknameContent}</span>
+                </button>
             </td>
             <td class="waiting-col-id" style="padding: 5px 10px; text-align: left;">
                 <span class="waiting-id-label">ID</span>
-                <span class="waiting-id-value" role="button" tabindex="0" onclick="copyToClipboard('${escapeHtml(app.game_id)}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();copyToClipboard('${escapeHtml(app.game_id)}')}">${escapeHtml(app.game_id)}</span>
+                <span class="waiting-id-value" role="button" tabindex="0" onclick="copyToClipboard('${safeGameId}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();copyToClipboard('${safeGameId}')}">${safeGameId}</span>
             </td>
             ${isAdmin ? `<td class="waiting-col-move" style="padding: 5px 10px; text-align: left;">${moveControls}</td>` : ''}
             ${isAdmin ? `<td class="waiting-col-actions" style="padding: 5px 10px; text-align: left;">${adminButtons}</td>` : ''}
@@ -404,7 +406,6 @@ async function openWaitingModal(timeStr) {
         const detailsRow = document.createElement('tr');
         detailsRow.className = 'waiting-details-row';
         detailsRow.style.display = 'none';
-
         const detailsCell = document.createElement('td');
         detailsCell.id = `details-${app.id}`;
         detailsCell.className = 'waiting-details-content';
@@ -421,12 +422,25 @@ async function openWaitingModal(timeStr) {
         detailsRow.appendChild(detailsCell);
         modalTbody.appendChild(detailsRow);
     });
-    
+
     modal.classList.toggle('waiting-admin-view', !!isAdmin);
     modal.classList.remove('hidden');
-}
 
-// Move directly from the Waiting List. This intentionally preserves the Waiting status.
+    // Alliance lookup is deliberately non-blocking: the nickname and Waiting
+    // List must appear immediately even if the roster query is slow or fails.
+    if (appsInSlot.length && typeof loadAllianceTagsForReservations === 'function') {
+        loadAllianceTagsForReservations(appsInSlot)
+            .then(() => {
+                modalTbody.querySelectorAll('.waiting-alliance-tag-slot').forEach(slot => {
+                    const gameId = slot.getAttribute('data-game-id') || '';
+                    slot.innerHTML = typeof allianceTextTagHtml === 'function'
+                        ? allianceTextTagHtml(gameId)
+                        : '';
+                });
+            })
+            .catch(allianceError => console.warn('Waiting List alliance lookup skipped:', allianceError));
+    }
+}
 async function moveWaitingListApp(id, newTimeSlot, originTime) {
     if (!isAdmin) return;
     if (!newTimeSlot) {
