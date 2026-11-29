@@ -230,7 +230,8 @@ async function loadRecentAccepts() {
             .limit(20);
 
         if (error) throw error;
-        await loadAllianceTagsForReservations(data || []);
+        try { await loadAllianceTagsForReservations(data || []); }
+        catch (allianceError) { console.warn('Alliance tag lookup skipped:', allianceError); }
         if (!data || data.length === 0) {
             logListEl.innerHTML = `<div class="log-item-empty">${t("log_empty")}</div>`;
             return;
