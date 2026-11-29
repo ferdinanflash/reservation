@@ -288,17 +288,42 @@
 		document.body.classList.toggle('midautumn-theme', theme === 'midautumn');
 		document.body.classList.toggle('bluefire-theme', theme === 'bluefire');
 		document.body.classList.toggle('thanksgiving-theme', theme === 'thanksgiving');
-		// Video banners play only while their matching seasonal theme is active.
+		// Seasonal MP4s are deliberately source-less in the initial HTML.
+		// Load only the currently active theme, and only after the opening
+		// overlay has completed. Inactive themes keep both their poster and
+		// video sources unloaded, so neither asset is requested.
 		const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+		const introComplete = document.body.classList.contains('intro-complete');
 		[['bluefire', '.bluefire-video'], ['thanksgiving', '.thanksgiving-video'], ['halloween', '.halloween-video'], ['christmas', '.christmas-video']].forEach(([name, selector]) => {
 			const video = container.querySelector(selector);
 			if (!video) return;
 			video.muted = true;
 			video.loop = true;
 			video.playsInline = true;
-			if (theme === name && !reducedMotion) {
-				const playPromise = video.play();
-				if (playPromise && typeof playPromise.catch === 'function') playPromise.catch(() => {});
+			if (theme === name) {
+				// Fetch only the active theme's poster up front so the banner has
+				// its visual immediately. The large MP4 itself waits until intro
+				// completion; inactive themes request neither poster nor video.
+				const posterUrl = video.dataset.poster;
+				if (posterUrl && !video.hasAttribute('poster')) video.setAttribute('poster', posterUrl);
+				const posterImage = video.parentElement && video.parentElement.querySelector('img[data-src]');
+				if (posterImage) {
+					posterImage.src = posterImage.dataset.src;
+					posterImage.removeAttribute('data-src');
+				}
+				if (introComplete && !reducedMotion) {
+					const source = video.querySelector('source[data-src]');
+					if (source) {
+						source.src = source.dataset.src;
+						source.removeAttribute('data-src');
+						video.preload = 'metadata';
+						video.load();
+					}
+					const playPromise = video.play();
+					if (playPromise && typeof playPromise.catch === 'function') playPromise.catch(() => {});
+				} else {
+					video.pause();
+				}
 			} else {
 				video.pause();
 			}
@@ -327,6 +352,11 @@
 
 		// Set class SEBELUM membaca tema, supaya CSS & partikel sinkron.
 		let theme = applySeasonalTheme(container);
+		// The intro owns the 2.5s opening delay. Re-apply once it is gone so
+		// only the selected seasonal MP4 begins loading after that exact event.
+		document.addEventListener('svs-intro-complete', function () {
+			theme = applySeasonalTheme(container);
+		});
 
 		const ctx = canvas.getContext('2d');
 		let particles = [];
