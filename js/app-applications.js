@@ -339,7 +339,7 @@ function closeDetailsModal() {
     document.getElementById('details-modal').classList.add('hidden');
 }
 
-function openWaitingModal(timeStr) {
+async function openWaitingModal(timeStr) {
     const modal = document.getElementById('waiting-modal');
     if (!modal) return;
     
@@ -359,6 +359,13 @@ function openWaitingModal(timeStr) {
     `;
 
     let appsInSlot = savedApplications.filter(a => String(a.time_slot).trim() === timeStr && a.status === 'Waiting');
+
+    // Resolve alliance tags for this exact Waiting List subset before rendering.
+    // Do not rely only on the schedule's previously loaded alliance map.
+    if (typeof loadAllianceTagsForReservations === 'function') {
+        try { await loadAllianceTagsForReservations(appsInSlot); }
+        catch (allianceError) { console.warn('Waiting List alliance lookup skipped:', allianceError); }
+    }
 
     appsInSlot.forEach(app => {
         const mainRow = document.createElement('tr');
@@ -383,7 +390,7 @@ function openWaitingModal(timeStr) {
 
         mainRow.innerHTML = `
             <td class="waiting-col-nick" style="padding: 5px 10px; text-align: left; font-weight: 500;">
-                <button type="button" class="waiting-nickname-trigger" onclick="toggleDetails(${app.id})" aria-label="Show details for ${escapeHtml(app.nickname)}">${typeof nicknameHtml === 'function' ? nicknameHtml(app.nickname) : escapeHtml(capZalgo(app.nickname))}</button>
+                <button type="button" class="waiting-nickname-trigger" onclick="toggleDetails(${app.id})" aria-label="Show details for ${escapeHtml(app.nickname || '')}"><span class="waiting-nickname-content">${allianceTextTagHtml(app.game_id)}${typeof nicknameHtml === 'function' ? nicknameHtml(app.nickname) : escapeHtml(capZalgo(app.nickname))}</span></button>
             </td>
             <td class="waiting-col-id" style="padding: 5px 10px; text-align: left;">
                 <span class="waiting-id-label">ID</span>
