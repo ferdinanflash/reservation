@@ -22,7 +22,7 @@
 			//
 			// >>> Bump APP_BUILD every time you deploy a fix. <<<
 			// ============================================================
-			var APP_BUILD = '2026-11-30-15';
+			var APP_BUILD = '2026-11-30-16';
 
 			var isAppleSafari = /^((?!chrome|android|crios|fxios|edg).)*safari/i.test(navigator.userAgent);
 			if (!isAppleSafari) return; // Chrome/Android already pick up ?v= fine
@@ -217,7 +217,7 @@
 					<script src="js/app-notifications.js?v=8" defer=""></script>
 					<script src="js/app-svs-enemies.js?v=23" defer=""></script>
 					<script src="js/app-svs-record.js?v=4" defer=""></script>
-					<script src="fire-banner.js?v=22" defer=""></script>
+					<script src="fire-banner.js?v=23" defer=""></script>
 					<script src="js/home-scrollcraft.js?v=1" defer=""></script>
 					<script src="opening-animation.js" defer=""></script>
 
@@ -358,8 +358,8 @@
 						     Uses the supplied animated video as the primary artwork and the
 						     supplied still image as poster/fallback. Manual-only theme. -->
 						<div class="bluefire-art" aria-hidden="true">
-							<video class="bluefire-video" muted playsinline loop preload="metadata" poster="bluefire-banner-v1.png">
-								<source src="bluefire-banner-v1.mp4" type="video/mp4">
+							<video class="bluefire-video" muted playsinline loop preload="none" poster="bluefire-banner-v1.png">
+								<source data-src="bluefire-banner-v1.mp4" type="video/mp4">
 							</video>
 							<img class="bluefire-poster" src="bluefire-banner-v1.png" alt="">
 							<div class="bluefire-vignette"></div>
@@ -372,8 +372,8 @@
 						     poster/fallback. Same structure as the Blue Fire banner.
 						     Automatic 3 - 30 November, or via the President's Theme Switcher. -->
 						<div class="thanksgiving-art" aria-hidden="true">
-							<video class="thanksgiving-video" muted playsinline loop preload="metadata" poster="thanksgiving-banner-v1.jpg">
-								<source src="thanksgiving-banner-v1.mp4" type="video/mp4">
+							<video class="thanksgiving-video" muted playsinline loop preload="none" poster="thanksgiving-banner-v1.jpg">
+								<source data-src="thanksgiving-banner-v1.mp4" type="video/mp4">
 							</video>
 							<img class="thanksgiving-poster" src="thanksgiving-banner-v1.jpg" alt="">
 							<div class="thanksgiving-vignette"></div>
@@ -386,8 +386,8 @@
 						     structure as the Blue Fire banner. Still follows the Halloween
 						     calendar (1 Oct - 2 Nov) or the President's Theme Switcher. -->
 						<div class="halloween-art" aria-hidden="true">
-							<video class="halloween-video" muted playsinline loop preload="metadata" poster="halloween-banner-v2.jpg">
-								<source src="halloween-banner-v2.mp4" type="video/mp4">
+							<video class="halloween-video" muted playsinline loop preload="none" poster="halloween-banner-v2.jpg">
+								<source data-src="halloween-banner-v2.mp4" type="video/mp4">
 							</video>
 							<img class="halloween-poster" src="halloween-banner-v2.jpg" alt="">
 						</div>
@@ -396,8 +396,8 @@
 						     The supplied Christmas video is the single source of banner artwork and motion.
 						     The still image is only a poster/fallback. -->
 						<div class="christmas-art" aria-hidden="true">
-							<video class="christmas-video" muted playsinline loop preload="metadata" poster="christmas-banner-v3.jpg">
-								<source src="christmas-banner-v4.mp4" type="video/mp4">
+							<video class="christmas-video" muted playsinline loop preload="none" poster="christmas-banner-v3.jpg">
+								<source data-src="christmas-banner-v4.mp4" type="video/mp4">
 							</video>
 							<img class="christmas-poster" src="christmas-banner-v3.jpg" alt="">
 						</div>
