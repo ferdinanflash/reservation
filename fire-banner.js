@@ -290,8 +290,8 @@
 		document.body.classList.toggle('thanksgiving-theme', theme === 'thanksgiving');
 		// Seasonal MP4s are deliberately source-less in the initial HTML.
 		// Load only the currently active theme, and only after the opening
-		// overlay has completed. Inactive themes keep showing their lightweight
-		// poster and never request their large video files.
+		// overlay has completed. Inactive themes keep both their poster and
+		// video sources unloaded, so neither asset is requested.
 		const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 		const introComplete = document.body.classList.contains('intro-complete');
 		[['bluefire', '.bluefire-video'], ['thanksgiving', '.thanksgiving-video'], ['halloween', '.halloween-video'], ['christmas', '.christmas-video']].forEach(([name, selector]) => {
