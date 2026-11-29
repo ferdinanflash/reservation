@@ -300,10 +300,10 @@
 			video.muted = true;
 			video.loop = true;
 			video.playsInline = true;
-			if (theme === name && introComplete) {
-				// Attach the active theme's poster only now; even the larger Blue
-				// Fire PNG must not be fetched for an inactive theme. This poster
-				// also remains available when reduced motion is enabled.
+			if (theme === name) {
+				// Fetch only the active theme's poster up front so the banner has
+				// its visual immediately. The large MP4 itself waits until intro
+				// completion; inactive themes request neither poster nor video.
 				const posterUrl = video.dataset.poster;
 				if (posterUrl && !video.hasAttribute('poster')) video.setAttribute('poster', posterUrl);
 				const posterImage = video.parentElement && video.parentElement.querySelector('img[data-src]');
@@ -311,7 +311,7 @@
 					posterImage.src = posterImage.dataset.src;
 					posterImage.removeAttribute('data-src');
 				}
-				if (!reducedMotion) {
+				if (introComplete && !reducedMotion) {
 					const source = video.querySelector('source[data-src]');
 					if (source) {
 						source.src = source.dataset.src;
