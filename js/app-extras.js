@@ -95,7 +95,7 @@ async function loadAllianceTagsForReservations(reservations) {
         (data || []).forEach(row => {
             const id = String(row.game_id || '').trim();
             const alliance = String(row.alliance || '').trim().toUpperCase();
-            if (id && ALLIANCE_EMBLEMS[alliance]) result.set(id, alliance);
+            if (id && ALLIANCE_TEXT_TAGS[alliance]) result.set(id, alliance);
         });
     }
     allianceByGameId = result;
