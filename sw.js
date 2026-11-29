@@ -127,7 +127,7 @@ self.addEventListener('fetch', (event) => {
     // which would re-fetch large MP4 banners on every page refresh. Range
     // requests must also bypass Cache Storage: partial (206) responses cannot
     // be stored with Cache.put and should be handled by the browser normally.
-    if (request.headers.has('range') || /\\.(mp4|webm|ogg)$/i.test(url.pathname)) return;
+    if (request.headers.has('range') || /\.(mp4|webm|ogg)$/i.test(url.pathname)) return;
 
     if (request.mode === 'navigate') {
         event.respondWith(
