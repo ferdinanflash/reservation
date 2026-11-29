@@ -301,6 +301,15 @@
 			video.loop = true;
 			video.playsInline = true;
 			if (theme === name && introComplete && !reducedMotion) {
+				// Attach the active theme's lightweight poster only now; even the
+				// larger Blue Fire PNG must not be fetched for an inactive theme.
+				const posterUrl = video.dataset.poster;
+				if (posterUrl && !video.hasAttribute('poster')) video.setAttribute('poster', posterUrl);
+				const posterImage = video.parentElement && video.parentElement.querySelector('img[data-src]');
+				if (posterImage) {
+					posterImage.src = posterImage.dataset.src;
+					posterImage.removeAttribute('data-src');
+				}
 				const source = video.querySelector('source[data-src]');
 				if (source) {
 					source.src = source.dataset.src;
