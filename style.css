@@ -9722,3 +9722,25 @@ body.thanksgiving-theme .site-footer .footer-section .guild-name.fire-text {
         will-change: auto;
     }
 }
+
+
+/* Bottom-nav dropdown: render at document level so navbar stacking/overflow cannot hide it. */
+@media (max-width: 768px) {
+    #nav-menu-panel.nav-menu-panel-bottom-fixed {
+        position: fixed !important;
+        top: auto !important;
+        right: 14px !important;
+        bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
+        left: auto !important;
+        width: min(260px, calc(100vw - 28px));
+        max-height: calc(100dvh - 112px - env(safe-area-inset-bottom, 0px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: translateY(0) scale(1) !important;
+        transform-origin: bottom right;
+        pointer-events: auto !important;
+        z-index: 20000 !important;
+    }
+}
