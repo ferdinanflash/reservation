@@ -207,7 +207,7 @@
     "generator_version": 1,
     "file_count": 127,
     "digest_algorithm": "sha256",
-    "content_digest": "084ade6761901bd699bb39d5f186ab890580b70cebb2cdb8ddefba3b061580ad",
+    "content_digest": "f40a24a60032976790ac2f73e65a2bf6f62f71ab7772091e161bbbff0090595a",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -355,7 +355,7 @@
       },
       {
         "path": "fire-banner.js",
-        "sha256": "a8160c70ccd9de1816c3be73f9c3c6acaffbaf5e73bb5f237938abfaf8b3166d"
+        "sha256": "d6b0d635539649ecf127c2dd45b41740acf9fc38374ed928aa59e0328b3db5a6"
       },
       {
         "path": "fonts/Creepster-OFL.txt",
@@ -391,7 +391,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "6e555dd19e2ce4eb28e94ecf2e2a226bbec6e3764051d5fee96ea3acdb43ade4"
+        "sha256": "1e38b381238717b4a23531fa40ee22440ce962ed28ce30403f8299b3a56e5eb0"
       },
       {
         "path": "js/app-applications.js",
@@ -475,7 +475,7 @@
       },
       {
         "path": "style.css",
-        "sha256": "0018c60f8d866c1bfb233d45ead02db92be0a82816774ca44be41ddffd9685f7"
+        "sha256": "11406724a53ac2c4f0ac752c9e3171f0c58fac861335707416076f6f9c07a7a7"
       },
       {
         "path": "supabase/functions/_shared/discord-permissions.test.ts",

@@ -144,7 +144,7 @@
 	// supaya banner tidak kosong. Gambar tiap tema hanya dicek saat tema itu aktif.
 	const ART_FILES = {
 		none: 'default-banner-v2.jpg',
-		christmas: 'christmas-banner-v3.jpg',
+		christmas: '1794859218311.jpg',
 		valentine: 'valentine-banner-v1.jpg',
 		cny: 'cny-banner-v1.jpg',
 		eid: 'eid-banner-v1.jpg',
