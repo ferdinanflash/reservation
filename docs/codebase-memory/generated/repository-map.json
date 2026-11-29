@@ -207,7 +207,7 @@
     "generator_version": 1,
     "file_count": 127,
     "digest_algorithm": "sha256",
-    "content_digest": "243fdddf3092ee75deddcea857a61659ec430c40eb14a7a45ae0d92d9bb100f1",
+    "content_digest": "56983d47b8504087a1c5818515ef7ea7a5cd93f5892527f675dcc6108190cbe5",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -355,7 +355,7 @@
       },
       {
         "path": "fire-banner.js",
-        "sha256": "0e22973ab3880026ad4f32f8f4bbda571311323cc6ddb282166cd30af9c24992"
+        "sha256": "a8160c70ccd9de1816c3be73f9c3c6acaffbaf5e73bb5f237938abfaf8b3166d"
       },
       {
         "path": "fonts/Creepster-OFL.txt",
@@ -391,7 +391,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "59403fc0fa68668567ef73cbef34c52baf935fbffd91267f9aac338db5f11475"
+        "sha256": "52169288fb064ddddfa09f0f8c5bbcb157a163d303c2d7648ef667660f766c0d"
       },
       {
         "path": "js/app-applications.js",
@@ -651,7 +651,7 @@
       },
       {
         "path": "sw.js",
-        "sha256": "a884d60de40dd91024f3a470771a97c2ecaa3236045f6666e3ef5ef5694b7a28"
+        "sha256": "e97e8fe40993421bc29356622bce1f6ab026bf021c3c4e3ec1588e0a3c4373d0"
       },
       {
         "path": "tools/codebase-memory-mcp/README.md",
