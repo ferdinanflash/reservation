@@ -9845,3 +9845,26 @@ body.thanksgiving-theme .site-footer .footer-section .guild-name.fire-text {
 @media (prefers-reduced-motion: reduce) {
     .alliance-text-tag { animation: none !important; }
 }
+
+
+/* Waiting List nickname visibility + alliance tag alignment */
+#waiting-modal .waiting-nickname-trigger {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    min-width: 0;
+    color: #f1f5f9 !important;
+    -webkit-text-fill-color: #f1f5f9;
+    visibility: visible;
+    opacity: 1;
+}
+#waiting-modal .waiting-nickname-content {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3px;
+    min-width: 0;
+    max-width: 100%;
+    color: inherit;
+    -webkit-text-fill-color: inherit;
+}
