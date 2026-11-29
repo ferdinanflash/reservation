@@ -192,15 +192,27 @@ function toggleNavMenu(event) {
     if (event) event.stopPropagation();
     const menu = document.getElementById('nav-menu');
     if (!menu) return;
-    const isOpen = menu.classList.toggle('nav-menu-open');
+
+    const willOpen = !menu.classList.contains('nav-menu-open');
+    menu.classList.remove('nav-menu-bottom-open');
+    if (willOpen && window.matchMedia('(max-width: 768px)').matches) {
+        const navbar = menu.closest('.navbar');
+        const navbarRect = navbar ? navbar.getBoundingClientRect() : null;
+        // When the top navbar has scrolled out of view, anchor the same menu
+        // above the persistent bottom navigation instead of off-screen above.
+        if (!navbarRect || navbarRect.bottom <= 0 || navbarRect.top >= window.innerHeight) {
+            menu.classList.add('nav-menu-bottom-open');
+        }
+    }
+    menu.classList.toggle('nav-menu-open', willOpen);
     const trigger = menu.querySelector('.nav-menu-trigger');
-    if (trigger) trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    if (trigger) trigger.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
 }
 
 function closeNavMenu() {
     const menu = document.getElementById('nav-menu');
     if (!menu) return;
-    menu.classList.remove('nav-menu-open');
+    menu.classList.remove('nav-menu-open', 'nav-menu-bottom-open');
     const trigger = menu.querySelector('.nav-menu-trigger');
     if (trigger) trigger.setAttribute('aria-expanded', 'false');
 }
