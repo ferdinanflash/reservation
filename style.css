@@ -1029,7 +1029,7 @@ body.halloween-theme {
 }
 
 /* ==================== CHRISTMAS SEASONAL BANNER OVERLAY ====================
-   Shows the illustrated christmas-banner-v3.jpg (a full festive scene with a
+   Shows the illustrated 1794859218311.jpg (a full festive scene with a
    "3475" built from ornaments, a candy cane, a stocking, holly and a gold
    "Merry Christmas" ribbon) in the #fire-banner container, with twinkling
    lights on top and the embers canvas switched to falling gold/red/green
@@ -1051,7 +1051,7 @@ body.halloween-theme {
     position: absolute;
     inset: 0;
     z-index: 2;
-    background-image: url('christmas-banner-v3.jpg');
+    background-image: url('1794859218311.jpg');
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -1092,7 +1092,7 @@ body.christmas-theme .christmas-art {
 }
 .christmas-art {
     overflow: hidden;
-    background: #180b13 url('christmas-banner-v3.jpg') center / cover no-repeat;
+    background: #180b13 url('1794859218311.jpg') center / cover no-repeat;
 }
 .christmas-video {
     position: absolute;
