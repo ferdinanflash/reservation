@@ -9706,3 +9706,31 @@ body.thanksgiving-theme .site-footer .footer-section .guild-name.fire-text {
     box-sizing: border-box;
     overflow-wrap: anywhere;
 }
+
+
+/* Animated glow for the Recently Accepted Reservation heading. */
+#recent-log-container > .log-title {
+    animation: rarTitleGlowPulse 2.4s ease-in-out infinite;
+    will-change: text-shadow, filter;
+}
+@keyframes rarTitleGlowPulse {
+    0%, 100% {
+        text-shadow:
+            0 0 5px rgba(var(--t-glow, 34, 211, 238), 0.35),
+            0 0 12px rgba(var(--t-glow, 34, 211, 238), 0.22);
+        filter: brightness(0.95);
+    }
+    50% {
+        text-shadow:
+            0 0 8px rgba(var(--t-glow, 34, 211, 238), 0.8),
+            0 0 18px rgba(var(--t-glow, 34, 211, 238), 0.6),
+            0 0 30px rgba(var(--t-glow, 34, 211, 238), 0.3);
+        filter: brightness(1.2);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    #recent-log-container > .log-title {
+        animation: none;
+        will-change: auto;
+    }
+}
