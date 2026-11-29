@@ -18,7 +18,7 @@
 // stale-while-revalidate fetch handler below self-heals that), but it's what
 // throws away old cache namespaces on activate() and gives every user a
 // clean slate immediately instead of waiting for a background revalidation.
-const CACHE_VERSION = '2026-18-christmas-poster-fallback';
+const CACHE_VERSION = '2026-19-native-video-http-cache';
 const CACHE_NAME = `svs-${CACHE_VERSION}`;
 
 // Compact offline essentials whose version lives in the filename. Large seasonal
@@ -121,6 +121,13 @@ self.addEventListener('fetch', (event) => {
 
     const url = new URL(request.url);
     if (url.origin !== self.location.origin) return; // Supabase / CDN: untouched
+
+    // Let the browser's native HTTP cache handle media files. The generic
+    // stale-while-revalidate strategy below always starts a network request,
+    // which would re-fetch large MP4 banners on every page refresh. Range
+    // requests must also bypass Cache Storage: partial (206) responses cannot
+    // be stored with Cache.put and should be handled by the browser normally.
+    if (request.headers.has('range') || /\\.(mp4|webm|ogg)$/i.test(url.pathname)) return;
 
     if (request.mode === 'navigate') {
         event.respondWith(
