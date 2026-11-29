@@ -1041,7 +1041,7 @@ body.halloween-theme {
 
 .fire-banner.christmas-theme .fire-glow-back,
 .fire-banner.christmas-theme .fire-numbers {
-    display: none;
+    display: none !important;
 }
 
 .fire-banner.christmas-theme {
