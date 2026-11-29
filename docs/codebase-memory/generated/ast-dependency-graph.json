@@ -3,9 +3,9 @@
   "generated_mode": "typescript-compiler-ast-static-analysis",
   "note": "Static analysis only. Dynamic dispatch, computed names, runtime injection, framework behavior and indirect API URLs may not be resolved. Cross-file classic-script matches are candidates unless the symbol is unique.",
   "source_files": 33,
-  "function_count": 498,
+  "function_count": 499,
   "import_count": 13,
-  "call_edge_count": 1406,
+  "call_edge_count": 1407,
   "edges": [
     {
       "from": "common.js#<top-level>",
@@ -3925,6 +3925,13 @@
       "to": "lang.js#t",
       "kind": "call",
       "line": 568,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#update",
+      "to": "js/app-extras.js#parseRedeemFidList",
+      "kind": "call",
+      "line": 833,
       "confidence": "static-name-match"
     },
     {
@@ -11279,6 +11286,13 @@
       "kind": "function-expression"
     },
     {
+      "id": "js/app-extras.js#update",
+      "name": "update",
+      "file": "js/app-extras.js",
+      "line": 831,
+      "kind": "function-expression"
+    },
+    {
       "id": "js/app-notes.js#closeHowToUseModal",
       "name": "closeHowToUseModal",
       "file": "js/app-notes.js",
@@ -13619,5 +13633,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "9065a34149e4517a3beee8e0f8767472045959296ac213988c5ce713b8bb43bd"
+  "source_digest": "93fa3c9430a260be8e756e953411f12a794dd76d3fe3c0bb03be712a022d9cf7"
 }
