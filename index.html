@@ -83,7 +83,7 @@
 				else if (d.getFullYear() === 2027 && m === 1 && day >= 6 && day <= 13) theme = 'cny';
 				else if (m === 1 && day <= 14) theme = 'valentine';
 			}
-			var images = { halloween:'halloween-banner-v2.jpg', christmas:'christmas-banner-v3.jpg', valentine:'valentine-banner-v1.jpg', cny:'cny-banner-v1.jpg', eid:'eid-banner-v1.jpg', midautumn:'midautumn-banner-v1.jpg', bluefire:'bluefire-banner-v1.png', thanksgiving:'thanksgiving-banner-v1.jpg', none:'default-banner-v2.jpg' };
+			var images = { halloween:'halloween-banner-v2.jpg', christmas:'1794859218311.jpg', valentine:'valentine-banner-v1.jpg', cny:'cny-banner-v1.jpg', eid:'eid-banner-v1.jpg', midautumn:'midautumn-banner-v1.jpg', bluefire:'bluefire-banner-v1.png', thanksgiving:'thanksgiving-banner-v1.jpg', none:'default-banner-v2.jpg' };
 			var href = images[theme] || images.none;
 			var link = document.createElement('link');
 			link.rel = 'preload'; link.as = 'image'; link.href = href; link.fetchPriority = 'high';
@@ -200,7 +200,7 @@
 		}
 		</script>
 
-		<link rel="stylesheet" href="style.css?v=180">
+		<link rel="stylesheet" href="style.css?v=181">
 
 					<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0" defer=""></script>
 		<script src="common.js?v=20" defer=""></script>
@@ -217,7 +217,7 @@
 					<script src="js/app-notifications.js?v=8" defer=""></script>
 					<script src="js/app-svs-enemies.js?v=23" defer=""></script>
 					<script src="js/app-svs-record.js?v=4" defer=""></script>
-					<script src="fire-banner.js?v=24" defer=""></script>
+					<script src="fire-banner.js?v=25" defer=""></script>
 					<script src="js/home-scrollcraft.js?v=1" defer=""></script>
 					<script src="opening-animation.js" defer=""></script>
 
@@ -396,7 +396,7 @@
 						     The supplied Christmas video is the single source of banner artwork and motion.
 						     The still image is only a poster/fallback. -->
 						<div class="christmas-art" aria-hidden="true">
-							<video class="christmas-video" muted playsinline loop preload="none" poster="christmas-banner-v3.jpg" data-poster="christmas-banner-v3.jpg">
+							<video class="christmas-video" muted playsinline loop preload="none" poster="1794859218311.jpg" data-poster="1794859218311.jpg">
 								<source data-src="christmas-banner-v4.mp4" type="video/mp4">
 							</video>
 							<!-- The video poster attribute and CSS background provide the still fallback; no duplicate img element. -->
