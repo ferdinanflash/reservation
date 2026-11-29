@@ -207,7 +207,7 @@
     "generator_version": 1,
     "file_count": 127,
     "digest_algorithm": "sha256",
-    "content_digest": "474b0bec9216f2171d898062eb1f76f71705d0dc4fb84da2ab28adeaa5c3959d",
+    "content_digest": "5c2fc352d75d6e024e2d38bbc5b370b8ad90cda89ca167fb368f846e9bf2f39d",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -391,11 +391,11 @@
       },
       {
         "path": "index.html",
-        "sha256": "bebd85302ee853c1396e2875a5a31e2e4746950b0a61e402cf7e835d97960849"
+        "sha256": "c494e49c5911190d6cf3d99196b7d1e70cf0207ccfd78971fa3f86c902e5f745"
       },
       {
         "path": "js/app-applications.js",
-        "sha256": "2b9d07b9cf5eca170cd9a5b622ab39deebb45ad62a9defe4fa3065bbe8acd601"
+        "sha256": "a55fe53f4d7dbc26cfb6263485f0c1221fc1af0971d816955ac84d2a1cd29b7b"
       },
       {
         "path": "js/app-auth.js",
@@ -475,7 +475,7 @@
       },
       {
         "path": "style.css",
-        "sha256": "d6c52ffdb46fe6f796ceb1bb503f7e7d982814a6c7562ea28520c3d4fadb1d8e"
+        "sha256": "87ea5138139078ffff95c5a4dc29fa32d915399fbebbb3579116fb2f5a439e1b"
       },
       {
         "path": "supabase/functions/_shared/discord-permissions.test.ts",
@@ -651,7 +651,7 @@
       },
       {
         "path": "sw.js",
-        "sha256": "c135fe5612df2cd7ecffc4e5e7cb1fc7b1dd7f50d3f9e6fc3937705c81ac7930"
+        "sha256": "3931b89bebabd2e8f43ae2939c5a97a8dbfb97422465aa88ae6ae31ae22cb381"
       },
       {
         "path": "tools/codebase-memory-mcp/README.md",
