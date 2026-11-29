@@ -207,7 +207,7 @@
     "generator_version": 1,
     "file_count": 122,
     "digest_algorithm": "sha256",
-    "content_digest": "1c2f84e7f5890989ba8e8e90a62ead4484db3538a335c7cc7f006f1319777268",
+    "content_digest": "aaaad424f917ebac6abe913870d21cdbc2e49f3d9c9d0dd9ca2546dfeb9b71ec",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -371,7 +371,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "ed03c4fba098a2cff789215d2171fabe5429098b2dd11f5285d41d0b4c76f3a7"
+        "sha256": "9c22bfe834a61453f4ff206a806afa583b8b9ea689fcf494b0abf117cb00bf3c"
       },
       {
         "path": "js/app-applications.js",
@@ -395,7 +395,7 @@
       },
       {
         "path": "js/app-extras.js",
-        "sha256": "6b4a585fd1987a24033b713f74dbcdd8c6ebc9c078632af04214b2821f4bf1e8"
+        "sha256": "a097d359a276519c4c55f58292fcaa563b92dc478324b13bc7825a67c3728711"
       },
       {
         "path": "js/app-notes.js",
@@ -407,7 +407,7 @@
       },
       {
         "path": "js/app-schedule.js",
-        "sha256": "9126339697ce027f6ee42fa18fb85d60120367f040e49b7e1ce654071eeed04d"
+        "sha256": "71e940f881a71872b8cc6e22a6beb0146e5e78b9e87f70a2365260aceef5a877"
       },
       {
         "path": "js/app-svs-enemies.js",
@@ -455,7 +455,7 @@
       },
       {
         "path": "style.css",
-        "sha256": "295fcafae259f4edf26d4b8f2f76a0adbe78a921a516ed3950208f9f4cd8085b"
+        "sha256": "1727a672c250b76a192541877cff8b838416cc984377f16677431131871b83cb"
       },
       {
         "path": "supabase/functions/_shared/discord-permissions.test.ts",
@@ -631,7 +631,7 @@
       },
       {
         "path": "sw.js",
-        "sha256": "0df2839e42d85adc008b88e3fdc445970313fab5119291c3af3bbb88cf5f59ca"
+        "sha256": "805a9f6c38345ca9794d12824e9efdbc64c68bd92632af87e2791eaeecb0dd19"
       },
       {
         "path": "tools/codebase-memory-mcp/README.md",

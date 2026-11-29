@@ -3,9 +3,9 @@
   "generated_mode": "typescript-compiler-ast-static-analysis",
   "note": "Static analysis only. Dynamic dispatch, computed names, runtime injection, framework behavior and indirect API URLs may not be resolved. Cross-file classic-script matches are candidates unless the symbol is unique.",
   "source_files": 33,
-  "function_count": 499,
+  "function_count": 501,
   "import_count": 13,
-  "call_edge_count": 1407,
+  "call_edge_count": 1411,
   "edges": [
     {
       "from": "common.js#<top-level>",
@@ -3259,112 +3259,91 @@
       "from": "js/app-extras.js#buildRarFurnaceLabel",
       "to": "js/app-core.js#furnaceIconHtml",
       "kind": "call",
-      "line": 102,
+      "line": 135,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#buildRarStatHtml",
       "to": "js/app-core.js#statIconHtml",
       "kind": "call",
-      "line": 117,
+      "line": 150,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#buildRarStatHtml",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 117,
+      "line": 150,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#copyDiscordUsername",
       "to": "js/app-extras.js#copyTextToClipboard",
       "kind": "call",
-      "line": 771,
+      "line": 805,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#copyDiscordUsername",
       "to": "js/app-extras.js#showCopyHint",
       "kind": "call",
-      "line": 771,
+      "line": 805,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#copyDonateId",
       "to": "js/app-extras.js#copyTextToClipboard",
       "kind": "call",
-      "line": 767,
+      "line": 801,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#copyDonateId",
       "to": "js/app-extras.js#showCopyHint",
       "kind": "call",
-      "line": 767,
+      "line": 801,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#getRarVisibleStats",
       "to": "js/app-core.js#getPositionConfig",
       "kind": "call",
-      "line": 108,
+      "line": 141,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#invokeGiftCodeApi",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 288,
+      "line": 322,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#loadAllianceFidsForRedeem",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 615,
+      "line": 649,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#loadAllianceFidsForRedeem",
       "to": "js/app-extras.js#setActiveAllianceLoadButton",
-      "kind": "call",
-      "line": 622,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#loadAllianceFidsForRedeem",
-      "to": "js/app-extras.js#setAllianceLoadButtonsBusy",
-      "kind": "call",
-      "line": 621,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#loadAllianceFidsForRedeem",
-      "to": "js/app-extras.js#setAllianceLoadButtonsBusy",
       "kind": "call",
       "line": 656,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#loadAllianceFidsForRedeem",
-      "to": "js/app-extras.js#setRedeemAllianceStatus",
+      "to": "js/app-extras.js#setAllianceLoadButtonsBusy",
       "kind": "call",
-      "line": 617,
+      "line": 655,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#loadAllianceFidsForRedeem",
-      "to": "js/app-extras.js#setRedeemAllianceStatus",
+      "to": "js/app-extras.js#setAllianceLoadButtonsBusy",
       "kind": "call",
-      "line": 623,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#loadAllianceFidsForRedeem",
-      "to": "js/app-extras.js#setRedeemAllianceStatus",
-      "kind": "call",
-      "line": 646,
+      "line": 690,
       "confidence": "static-name-match"
     },
     {
@@ -3378,28 +3357,28 @@
       "from": "js/app-extras.js#loadAllianceFidsForRedeem",
       "to": "js/app-extras.js#setRedeemAllianceStatus",
       "kind": "call",
-      "line": 654,
+      "line": 657,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#loadAllianceFidsForRedeem",
-      "to": "lang.js#t",
+      "to": "js/app-extras.js#setRedeemAllianceStatus",
       "kind": "call",
-      "line": 617,
+      "line": 680,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#loadAllianceFidsForRedeem",
-      "to": "lang.js#t",
+      "to": "js/app-extras.js#setRedeemAllianceStatus",
       "kind": "call",
-      "line": 623,
+      "line": 685,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#loadAllianceFidsForRedeem",
-      "to": "lang.js#t",
+      "to": "js/app-extras.js#setRedeemAllianceStatus",
       "kind": "call",
-      "line": 646,
+      "line": 688,
       "confidence": "static-name-match"
     },
     {
@@ -3413,168 +3392,203 @@
       "from": "js/app-extras.js#loadAllianceFidsForRedeem",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 654,
+      "line": 657,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#loadAllianceFidsForRedeem",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 680,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#loadAllianceFidsForRedeem",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 685,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#loadAllianceFidsForRedeem",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 688,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#loadAllianceTagsForReservations",
+      "to": "common.js#getSupabase",
+      "kind": "call",
+      "line": 89,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#loadRecentAccepts",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 180,
+      "line": 213,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#loadRecentAccepts",
+      "to": "js/app-extras.js#loadAllianceTagsForReservations",
+      "kind": "call",
+      "line": 232,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#loadRecentAccepts",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 200,
+      "line": 234,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#loadRedeemNames",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 402,
+      "line": 436,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#loadRedeemNames",
       "to": "js/app-extras.js#pickRedeemName",
       "kind": "call",
-      "line": 411,
+      "line": 445,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#openDonateModal",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 724,
+      "line": 758,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#openDonateModal",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 726,
+      "line": 760,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#openRedeemModal",
       "to": "js/app-extras.js#resetRedeemForm",
       "kind": "call",
-      "line": 665,
+      "line": 699,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#pickRedeemName",
       "to": "common.js#capZalgo",
       "kind": "call",
-      "line": 394,
+      "line": 428,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#recentAcceptedPositionTag",
       "to": "common.js#escapeHtml",
       "kind": "call",
-      "line": 173,
+      "line": 206,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#recentAcceptedPositionTag",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 173,
+      "line": 206,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#redeemIsRateLimited",
       "to": "js/app-extras.js#redeemUpstreamMessage",
       "kind": "call",
-      "line": 325,
+      "line": 359,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#redeemUpstreamIsTimeout",
       "to": "js/app-extras.js#redeemUpstreamMessage",
       "kind": "call",
-      "line": 317,
+      "line": 351,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#redeemWithTimeoutRetry",
       "to": "js/app-extras.js#invokeGiftCodeApi",
       "kind": "call",
-      "line": 448,
+      "line": 482,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#redeemWithTimeoutRetry",
       "to": "js/app-extras.js#redeemIsRateLimited",
       "kind": "call",
-      "line": 455,
+      "line": 489,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#redeemWithTimeoutRetry",
       "to": "js/app-extras.js#redeemUpstreamIsTimeout",
       "kind": "call",
-      "line": 450,
+      "line": 484,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#redeemWithTimeoutRetry",
       "to": "js/app-extras.js#sleep",
       "kind": "call",
-      "line": 452,
+      "line": 486,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#redeemWithTimeoutRetry",
       "to": "js/app-extras.js#sleep",
       "kind": "call",
-      "line": 459,
+      "line": 493,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#renderRarStats",
       "to": "js/app-extras.js#renderGroup",
       "kind": "call",
-      "line": 146,
+      "line": 179,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#renderRarStats",
       "to": "js/app-extras.js#scheduleNext",
       "kind": "call",
-      "line": 161,
+      "line": 194,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#resetRedeemForm",
       "to": "js/app-extras.js#renderRedeemResultList",
       "kind": "call",
-      "line": 578,
+      "line": 612,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#resetRedeemForm",
       "to": "js/app-extras.js#setActiveAllianceLoadButton",
       "kind": "call",
-      "line": 580,
+      "line": 614,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#resetRedeemForm",
       "to": "js/app-extras.js#setRedeemAllianceStatus",
       "kind": "call",
-      "line": 579,
+      "line": 613,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#resetRedeemForm",
       "to": "js/app-extras.js#setRedeemStatus",
       "kind": "call",
-      "line": 577,
+      "line": 611,
       "confidence": "static-name-match"
     },
     {
@@ -3588,14 +3602,14 @@
       "from": "js/app-extras.js#showCopyHint",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 762,
+      "line": 796,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#showCopyHint",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 762,
+      "line": 796,
       "confidence": "static-name-match"
     },
     {
@@ -3609,75 +3623,82 @@
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "common.js#escapeHtml",
       "kind": "call",
-      "line": 541,
+      "line": 575,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-core.js#setButtonBusy",
-      "kind": "call",
-      "line": 482,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "js/app-core.js#setButtonBusy",
-      "kind": "call",
-      "line": 528,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "js/app-core.js#setButtonBusy",
-      "kind": "call",
-      "line": 555,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "js/app-core.js#setButtonBusy",
-      "kind": "call",
-      "line": 569,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "js/app-extras.js#loadRedeemNames",
-      "kind": "call",
-      "line": 483,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "js/app-extras.js#parseRedeemFidList",
-      "kind": "call",
-      "line": 468,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "js/app-extras.js#redeemCodeIsFatalForBatch",
-      "kind": "call",
-      "line": 549,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "js/app-extras.js#redeemIsRateLimited",
       "kind": "call",
       "line": 516,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
-      "to": "js/app-extras.js#redeemMessageKeyFor",
+      "to": "js/app-core.js#setButtonBusy",
       "kind": "call",
-      "line": 531,
+      "line": 562,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "js/app-core.js#setButtonBusy",
+      "kind": "call",
+      "line": 589,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "js/app-core.js#setButtonBusy",
+      "kind": "call",
+      "line": 603,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "js/app-extras.js#loadRedeemNames",
+      "kind": "call",
+      "line": 517,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "js/app-extras.js#parseRedeemFidList",
+      "kind": "call",
+      "line": 502,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "js/app-extras.js#redeemCodeIsFatalForBatch",
+      "kind": "call",
+      "line": 583,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "js/app-extras.js#redeemIsRateLimited",
+      "kind": "call",
+      "line": 550,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#redeemMessageKeyFor",
+      "kind": "call",
+      "line": 565,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "js/app-extras.js#redeemMessageKeyFor",
+      "kind": "call",
+      "line": 574,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "js/app-extras.js#redeemUpstreamIsSuccess",
       "kind": "call",
       "line": 540,
       "confidence": "static-name-match"
@@ -3686,105 +3707,91 @@
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#redeemUpstreamIsSuccess",
       "kind": "call",
-      "line": 506,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "js/app-extras.js#redeemUpstreamIsSuccess",
-      "kind": "call",
-      "line": 531,
+      "line": 565,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#redeemUpstreamIsUserInfoError",
       "kind": "call",
-      "line": 531,
+      "line": 565,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#redeemUpstreamIsUserInfoError",
       "kind": "call",
-      "line": 533,
+      "line": 567,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#redeemUpstreamMessage",
       "kind": "call",
-      "line": 513,
+      "line": 547,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#redeemWithTimeoutRetry",
       "kind": "call",
-      "line": 495,
+      "line": 529,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#renderRedeemResultList",
       "kind": "call",
-      "line": 471,
+      "line": 505,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#renderRedeemResultList",
       "kind": "call",
-      "line": 485,
+      "line": 519,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#renderRedeemResultList",
       "kind": "call",
-      "line": 522,
+      "line": 556,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#renderRedeemResultList",
       "kind": "call",
-      "line": 553,
+      "line": 587,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#renderRedeemResultList",
       "kind": "call",
-      "line": 563,
+      "line": 597,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#setRedeemStatus",
       "kind": "call",
-      "line": 470,
+      "line": 504,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#setRedeemStatus",
       "kind": "call",
-      "line": 474,
+      "line": 508,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#setRedeemStatus",
       "kind": "call",
-      "line": 478,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "js/app-extras.js#setRedeemStatus",
-      "kind": "call",
-      "line": 489,
+      "line": 512,
       "confidence": "static-name-match"
     },
     {
@@ -3798,105 +3805,56 @@
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#setRedeemStatus",
       "kind": "call",
-      "line": 554,
+      "line": 557,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#setRedeemStatus",
       "kind": "call",
-      "line": 568,
+      "line": 588,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "js/app-extras.js#setRedeemStatus",
+      "kind": "call",
+      "line": 602,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "js/app-extras.js#sleep",
       "kind": "call",
-      "line": 564,
+      "line": 598,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 474,
+      "line": 508,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 478,
+      "line": 512,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 482,
+      "line": 516,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 491,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 517,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 523,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 532,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 537,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 537,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 541,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 541,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-extras.js#submitRedeemCode",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 541,
+      "line": 525,
       "confidence": "static-name-match"
     },
     {
@@ -3910,28 +3868,84 @@
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 554,
+      "line": 557,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 561,
+      "line": 566,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#submitRedeemCode",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 568,
+      "line": 571,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 571,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 575,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 575,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 575,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 585,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 588,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 595,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-extras.js#submitRedeemCode",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 602,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-extras.js#update",
       "to": "js/app-extras.js#parseRedeemFidList",
       "kind": "call",
-      "line": 833,
+      "line": 867,
       "confidence": "static-name-match"
     },
     {
@@ -4715,7 +4729,14 @@
       "from": "js/app-schedule.js#loadApplications",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 172,
+      "line": 176,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#loadApplications",
+      "to": "js/app-extras.js#loadAllianceTagsForReservations",
+      "kind": "call",
+      "line": 170,
       "confidence": "static-name-match"
     },
     {
@@ -4729,168 +4750,168 @@
       "from": "js/app-schedule.js#loadApplications",
       "to": "js/app-schedule.js#renderTimeSlots",
       "kind": "call",
-      "line": 180,
+      "line": 184,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#loadApplications",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 172,
+      "line": 176,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderLoadingState",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 188,
+      "line": 192,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "common.js#capZalgo",
       "kind": "call",
-      "line": 252,
+      "line": 256,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "common.js#escapeHtml",
       "kind": "call",
-      "line": 252,
+      "line": 256,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "common.js#escapeHtml",
-      "kind": "call",
-      "line": 253,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "common.js#escapeHtml",
-      "kind": "call",
-      "line": 253,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "common.js#nicknameHtml",
-      "kind": "call",
-      "line": 252,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "js/app-core.js#actionIconHtml",
-      "kind": "call",
-      "line": 235,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "js/app-core.js#actionIconHtml",
-      "kind": "call",
-      "line": 256,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "js/app-core.js#actionLabelClass",
-      "kind": "call",
-      "line": 235,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "js/app-core.js#actionLabelClass",
-      "kind": "call",
-      "line": 256,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "js/app-core.js#furnaceIconHtml",
-      "kind": "call",
-      "line": 252,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 217,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 235,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 235,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 245,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 250,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 251,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 252,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 256,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 256,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "lang.js#t",
       "kind": "call",
       "line": 257,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "common.js#escapeHtml",
+      "kind": "call",
+      "line": 257,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "common.js#nicknameHtml",
+      "kind": "call",
+      "line": 256,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "js/app-core.js#actionIconHtml",
+      "kind": "call",
+      "line": 239,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "js/app-core.js#actionIconHtml",
+      "kind": "call",
+      "line": 260,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "js/app-core.js#actionLabelClass",
+      "kind": "call",
+      "line": 239,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "js/app-core.js#actionLabelClass",
+      "kind": "call",
+      "line": 260,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "js/app-core.js#furnaceIconHtml",
+      "kind": "call",
+      "line": 256,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "js/app-extras.js#allianceEmblemTagHtml",
+      "kind": "call",
+      "line": 256,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 259,
+      "line": 221,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 239,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 239,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 249,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 254,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 255,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 256,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 260,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 260,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 261,
       "confidence": "static-name-match"
     },
     {
@@ -4898,6 +4919,13 @@
       "to": "lang.js#t",
       "kind": "call",
       "line": 263,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 267,
       "confidence": "static-name-match"
     },
     {
@@ -10985,262 +11013,276 @@
       "kind": "function"
     },
     {
+      "id": "js/app-extras.js#allianceEmblemTagHtml",
+      "name": "allianceEmblemTagHtml",
+      "file": "js/app-extras.js",
+      "line": 103,
+      "kind": "function"
+    },
+    {
       "id": "js/app-extras.js#buildRarFurnaceLabel",
       "name": "buildRarFurnaceLabel",
       "file": "js/app-extras.js",
-      "line": 100,
+      "line": 133,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#buildRarStatHtml",
       "name": "buildRarStatHtml",
       "file": "js/app-extras.js",
-      "line": 115,
+      "line": 148,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#closeDonateModal",
       "name": "closeDonateModal",
       "file": "js/app-extras.js",
-      "line": 731,
+      "line": 765,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#closeRedeemModal",
       "name": "closeRedeemModal",
       "file": "js/app-extras.js",
-      "line": 674,
+      "line": 708,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#closeWhatsNewModal",
       "name": "closeWhatsNewModal",
       "file": "js/app-extras.js",
-      "line": 802,
+      "line": 836,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#copyDiscordUsername",
       "name": "copyDiscordUsername",
       "file": "js/app-extras.js",
-      "line": 770,
+      "line": 804,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#copyDonateId",
       "name": "copyDonateId",
       "file": "js/app-extras.js",
-      "line": 766,
+      "line": 800,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#copyTextToClipboard",
       "name": "copyTextToClipboard",
       "file": "js/app-extras.js",
-      "line": 740,
+      "line": 774,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#createChristmasOrnamentEffect",
       "name": "createChristmasOrnamentEffect",
       "file": "js/app-extras.js",
-      "line": 227,
+      "line": 261,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#getRarVisibleStats",
       "name": "getRarVisibleStats",
       "file": "js/app-extras.js",
-      "line": 107,
+      "line": 140,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#invokeGiftCodeApi",
       "name": "invokeGiftCodeApi",
       "file": "js/app-extras.js",
-      "line": 287,
+      "line": 321,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#loadAllianceFidsForRedeem",
       "name": "loadAllianceFidsForRedeem",
       "file": "js/app-extras.js",
-      "line": 611,
+      "line": 645,
+      "kind": "function"
+    },
+    {
+      "id": "js/app-extras.js#loadAllianceTagsForReservations",
+      "name": "loadAllianceTagsForReservations",
+      "file": "js/app-extras.js",
+      "line": 86,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#loadRecentAccepts",
       "name": "loadRecentAccepts",
       "file": "js/app-extras.js",
-      "line": 177,
+      "line": 210,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#loadRedeemNames",
       "name": "loadRedeemNames",
       "file": "js/app-extras.js",
-      "line": 400,
+      "line": 434,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#openDonateModal",
       "name": "openDonateModal",
       "file": "js/app-extras.js",
-      "line": 719,
+      "line": 753,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#openRedeemModal",
       "name": "openRedeemModal",
       "file": "js/app-extras.js",
-      "line": 660,
+      "line": 694,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#openWhatsNewModal",
       "name": "openWhatsNewModal",
       "file": "js/app-extras.js",
-      "line": 794,
+      "line": 828,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#parseRedeemFidList",
       "name": "parseRedeemFidList",
       "file": "js/app-extras.js",
-      "line": 369,
+      "line": 403,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#pickRedeemName",
       "name": "pickRedeemName",
       "file": "js/app-extras.js",
-      "line": 389,
+      "line": 423,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#recentAcceptedPositionTag",
       "name": "recentAcceptedPositionTag",
       "file": "js/app-extras.js",
-      "line": 165,
+      "line": 198,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#redeemCodeIsFatalForBatch",
       "name": "redeemCodeIsFatalForBatch",
       "file": "js/app-extras.js",
-      "line": 362,
+      "line": 396,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#redeemIsRateLimited",
       "name": "redeemIsRateLimited",
       "file": "js/app-extras.js",
-      "line": 323,
+      "line": 357,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#redeemMessageKeyFor",
       "name": "redeemMessageKeyFor",
       "file": "js/app-extras.js",
-      "line": 338,
+      "line": 372,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#redeemUpstreamIsSuccess",
       "name": "redeemUpstreamIsSuccess",
       "file": "js/app-extras.js",
-      "line": 298,
+      "line": 332,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#redeemUpstreamIsTimeout",
       "name": "redeemUpstreamIsTimeout",
       "file": "js/app-extras.js",
-      "line": 316,
+      "line": 350,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#redeemUpstreamIsUserInfoError",
       "name": "redeemUpstreamIsUserInfoError",
       "file": "js/app-extras.js",
-      "line": 333,
+      "line": 367,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#redeemUpstreamMessage",
       "name": "redeemUpstreamMessage",
       "file": "js/app-extras.js",
-      "line": 310,
+      "line": 344,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#redeemWithTimeoutRetry",
       "name": "redeemWithTimeoutRetry",
       "file": "js/app-extras.js",
-      "line": 445,
+      "line": 479,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#renderGroup",
       "name": "renderGroup",
       "file": "js/app-extras.js",
-      "line": 145,
+      "line": 178,
       "kind": "function-expression"
     },
     {
       "id": "js/app-extras.js#renderRarStats",
       "name": "renderRarStats",
       "file": "js/app-extras.js",
-      "line": 130,
+      "line": 163,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#renderRedeemResultList",
       "name": "renderRedeemResultList",
       "file": "js/app-extras.js",
-      "line": 420,
+      "line": 454,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#resetRedeemForm",
       "name": "resetRedeemForm",
       "file": "js/app-extras.js",
-      "line": 572,
+      "line": 606,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#scheduleNext",
       "name": "scheduleNext",
       "file": "js/app-extras.js",
-      "line": 148,
+      "line": 181,
       "kind": "function-expression"
     },
     {
       "id": "js/app-extras.js#setActiveAllianceLoadButton",
       "name": "setActiveAllianceLoadButton",
       "file": "js/app-extras.js",
-      "line": 599,
+      "line": 633,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#setAllianceLoadButtonsBusy",
       "name": "setAllianceLoadButtonsBusy",
       "file": "js/app-extras.js",
-      "line": 605,
+      "line": 639,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#setRedeemAllianceStatus",
       "name": "setRedeemAllianceStatus",
       "file": "js/app-extras.js",
-      "line": 591,
+      "line": 625,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#setRedeemStatus",
       "name": "setRedeemStatus",
       "file": "js/app-extras.js",
-      "line": 276,
+      "line": 310,
       "kind": "function"
     },
     {
@@ -11254,14 +11296,14 @@
       "id": "js/app-extras.js#showCopyHint",
       "name": "showCopyHint",
       "file": "js/app-extras.js",
-      "line": 759,
+      "line": 793,
       "kind": "function"
     },
     {
       "id": "js/app-extras.js#sleep",
       "name": "sleep",
       "file": "js/app-extras.js",
-      "line": 439,
+      "line": 473,
       "kind": "function-expression"
     },
     {
@@ -11275,7 +11317,7 @@
       "id": "js/app-extras.js#submitRedeemCode",
       "name": "submitRedeemCode",
       "file": "js/app-extras.js",
-      "line": 463,
+      "line": 497,
       "kind": "function"
     },
     {
@@ -11289,7 +11331,7 @@
       "id": "js/app-extras.js#update",
       "name": "update",
       "file": "js/app-extras.js",
-      "line": 831,
+      "line": 865,
       "kind": "function-expression"
     },
     {
@@ -11583,14 +11625,14 @@
       "id": "js/app-schedule.js#renderLoadingState",
       "name": "renderLoadingState",
       "file": "js/app-schedule.js",
-      "line": 185,
+      "line": 189,
       "kind": "function"
     },
     {
       "id": "js/app-schedule.js#renderTimeSlots",
       "name": "renderTimeSlots",
       "file": "js/app-schedule.js",
-      "line": 191,
+      "line": 195,
       "kind": "function"
     },
     {
@@ -13452,7 +13494,7 @@
       "id": "sw.js#getVersionedAssetUrls",
       "name": "getVersionedAssetUrls",
       "file": "sw.js",
-      "line": 78,
+      "line": 83,
       "kind": "function"
     }
   ],
@@ -13473,7 +13515,7 @@
       "kind": "edge-function",
       "value": "redeem-giftcode",
       "function": "js/app-extras.js#invokeGiftCodeApi",
-      "line": 290
+      "line": 324
     },
     {
       "kind": "edge-function",
@@ -13557,7 +13599,7 @@
       "kind": "supabase-table",
       "value": "reservation_slots",
       "function": "js/app-extras.js#loadRecentAccepts",
-      "line": 189
+      "line": 222
     },
     {
       "kind": "supabase-table",
@@ -13617,13 +13659,19 @@
       "kind": "supabase-table",
       "value": "troops_power",
       "function": "js/app-extras.js#loadAllianceFidsForRedeem",
-      "line": 626
+      "line": 660
+    },
+    {
+      "kind": "supabase-table",
+      "value": "troops_power",
+      "function": "js/app-extras.js#loadAllianceTagsForReservations",
+      "line": 92
     },
     {
       "kind": "supabase-table",
       "value": "troops_power",
       "function": "js/app-extras.js#loadRedeemNames",
-      "line": 407
+      "line": 441
     },
     {
       "kind": "supabase-table",
@@ -13633,5 +13681,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "c770c09e921ea1e9a2bc9c2047c2ec7ab09194bd0411e7b0adffdead3f8282dc"
+  "source_digest": "13384f40792c74aadcce01f8022fce96f16f37328b2d1fb9989f923a72d7c57e"
 }
