@@ -13501,7 +13501,7 @@
       "id": "sw.js#getVersionedAssetUrls",
       "name": "getVersionedAssetUrls",
       "file": "sw.js",
-      "line": 83,
+      "line": 79,
       "kind": "function"
     }
   ],
@@ -13688,5 +13688,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "08863f5748f8f4a58d3646af42b63004a5b3dcb01aa7ed0d6a1aa6bea6752130"
+  "source_digest": "e2ab6d4c9fe8723fea31591d7c0f5346bcca944d53fbdce549ca53e33eab6b98"
 }
