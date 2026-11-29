@@ -18,7 +18,7 @@
 // stale-while-revalidate fetch handler below self-heals that), but it's what
 // throws away old cache namespaces on activate() and gives every user a
 // clean slate immediately instead of waiting for a background revalidation.
-const CACHE_VERSION = '2026-19-native-video-http-cache';
+const CACHE_VERSION = '2026-20-christmas-poster-first-frame';
 const CACHE_NAME = `svs-${CACHE_VERSION}`;
 
 // Compact offline essentials whose version lives in the filename. Large seasonal
