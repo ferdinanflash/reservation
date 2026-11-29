@@ -227,6 +227,30 @@
 	}
 
 	function checkArt(container, theme) {
+		// Christmas uses an MP4 as its actual artwork. Do not validate the
+		// unrelated JPG poster here: if that optional poster is missing, the
+		// old CSS fire digits must NOT be restored over the playing video.
+		if (theme === 'christmas') {
+			const video = container.querySelector('.christmas-video');
+			if (video && !video.dataset.artCheckReady) {
+				video.dataset.artCheckReady = '1';
+				const markVideoReady = function () {
+					artState.christmas = 'ok';
+					container.classList.remove('art-failed');
+				};
+				video.addEventListener('loadeddata', markVideoReady, { once: true });
+				video.addEventListener('error', function () {
+					// Keep the poster/fallback visible, but never put the legacy
+					// animated 3475 fire digits on top of Christmas artwork.
+					artState.christmas = 'failed';
+					container.classList.remove('art-failed');
+				}, { once: true });
+				if (video.readyState >= 2) markVideoReady();
+			}
+			container.classList.remove('art-failed');
+			return;
+		}
+
 		const file = ART_FILES[theme];
 		if (file && !artState[theme]) {
 			artState[theme] = 'loading';
