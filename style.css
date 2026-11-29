@@ -9744,3 +9744,65 @@ body.thanksgiving-theme .site-footer .footer-section .guild-name.fire-text {
         z-index: 20000 !important;
     }
 }
+
+
+/* ================= REDEEM REWARDS CENTER — 2026-11-30 ================= */
+.redeem-modal-content {
+    width: min(520px, calc(100% - 24px));
+    max-width: 520px;
+    padding: 22px;
+    border: 1px solid rgba(245, 197, 107, .28);
+    border-radius: 20px;
+    background: radial-gradient(ellipse at 8% 0%, rgba(180, 126, 38, .15), transparent 42%), linear-gradient(160deg, #151a27 0%, #0b101b 72%);
+    box-shadow: 0 24px 80px rgba(0,0,0,.62), 0 0 28px rgba(214,165,78,.10);
+}
+.redeem-hero { display:flex; align-items:center; gap:13px; padding:3px 34px 17px 0; }
+.redeem-hero-icon { width:48px; height:48px; flex:0 0 48px; display:grid; place-items:center; border:1px solid rgba(245,197,107,.38); border-radius:15px; background:linear-gradient(145deg,rgba(245,197,107,.2),rgba(245,158,11,.04)); font-size:25px; box-shadow:inset 0 0 18px rgba(245,197,107,.08); }
+.redeem-hero-copy { min-width:0; flex:1; }
+.redeem-eyebrow { margin:0 0 3px; color:#d7ad65; font-size:.62rem; font-weight:800; letter-spacing:.16em; }
+.redeem-hero h2 { margin:0; color:#fff1d2; font-size:1.25rem; line-height:1.2; letter-spacing:.025em; }
+.redeem-hero-subtitle { margin:5px 0 0; color:#9da8ba; font-size:.78rem; }
+.redeem-state-chip { padding:6px 9px; border:1px solid rgba(245,197,107,.35); border-radius:8px; color:#f5d79d; background:rgba(245,197,107,.08); font-size:.73rem; font-weight:800; letter-spacing:.08em; }
+.redeem-discord-row { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:9px 11px; margin-bottom:16px; border:1px solid rgba(129,140,248,.17); border-radius:10px; background:rgba(99,102,241,.07); }
+.redeem-discord-note { color:#aab3c5; font-size:.72rem; }
+.redeem-discord-row a { flex:0 0 auto; color:#b9c1ff; font-size:.72rem; font-weight:800; text-decoration:none; }
+.redeem-discord-row a:hover { color:#fff; text-decoration:underline; }
+.redeem-section { padding:13px 0; border-bottom:1px solid rgba(255,255,255,.075); }
+.redeem-section-heading { display:flex; align-items:center; gap:10px; margin-bottom:10px; }
+.redeem-section-heading > div { flex:1; min-width:0; }
+.redeem-step { width:28px; height:28px; flex:0 0 28px; display:grid; place-items:center; border:1px solid rgba(245,197,107,.28); border-radius:9px; color:#e8c17e; background:rgba(245,197,107,.07); font-size:.68rem; font-weight:900; }
+.redeem-section-heading h3 { margin:0; color:#f0e6d3; font-size:.86rem; font-weight:800; }
+.redeem-section-heading p { margin:3px 0 0; color:#8793a7; font-size:.7rem; line-height:1.35; }
+.redeem-alliance-quickload { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:7px; }
+.btn-alliance-load { min-width:0; padding:9px 5px; border-radius:9px; border-color:rgba(245,197,107,.24); background:linear-gradient(180deg,rgba(37,39,47,.95),rgba(19,22,31,.98)); color:#d9bd8b; font-size:.76rem; }
+.btn-alliance-load.is-active { color:#fff0c9; background:linear-gradient(180deg,rgba(153,106,36,.35),rgba(72,53,27,.3)); border-color:#d9ad5c; box-shadow:0 0 14px rgba(245,197,107,.18),inset 0 0 10px rgba(245,197,107,.08); }
+.redeem-alliance-status { min-height:0; margin:7px 0 0; text-align:left; font-size:.72rem; }
+.redeem-count { display:flex; align-items:baseline; gap:4px; padding:4px 8px; border-radius:8px; color:#c9d2e1; background:rgba(255,255,255,.06); font-size:.65rem; }
+.redeem-count strong { color:#f2d18f; font-size:.9rem; font-variant-numeric:tabular-nums; }
+#redeem-fid-input, #redeem-code-input { box-sizing:border-box; width:100%; border:1px solid rgba(164,176,196,.2); border-radius:11px; background:rgba(5,10,19,.72); color:#f3f6fb; outline:none; transition:border-color .18s,box-shadow .18s; }
+#redeem-fid-input { min-height:94px; padding:11px 13px; resize:vertical; font-size:.82rem; line-height:1.5; }
+#redeem-code-input { padding:13px 14px; font-size:.95rem; font-weight:800; letter-spacing:.06em; }
+#redeem-fid-input:focus, #redeem-code-input:focus { border-color:rgba(232,185,103,.75); box-shadow:0 0 0 3px rgba(232,185,103,.1); }
+#redeem-code-input::placeholder, #redeem-fid-input::placeholder { color:#657186; font-weight:400; letter-spacing:0; }
+.redeem-field-hint { margin:6px 0 0; text-align:left; font-size:.68rem; }
+.redeem-results-panel { margin-top:14px; padding:11px; border:1px solid rgba(148,163,184,.13); border-radius:12px; background:rgba(3,8,16,.42); }
+.redeem-results-heading { display:flex; align-items:center; justify-content:space-between; color:#8f9db2; font-size:.61rem; font-weight:900; letter-spacing:.13em; }
+.redeem-results-live { padding:3px 6px; border:1px solid rgba(74,222,128,.22); border-radius:5px; color:#86dca7; background:rgba(34,197,94,.07); font-size:.55rem; letter-spacing:.08em; }
+.redeem-results-empty { padding:13px 4px 5px; color:#667389; text-align:center; font-size:.72rem; }
+.redeem-results-panel:has(.redeem-result-list:not(:empty)) .redeem-results-empty { display:none; }
+.redeem-result-status { margin:8px 0 6px; }
+.redeem-result-list { max-height:150px; margin:7px 0 0; }
+.redeem-result-row { border:1px solid rgba(255,255,255,.045); border-radius:8px; }
+.redeem-actions { display:grid; grid-template-columns:.75fr 1.25fr; gap:9px; margin-top:15px; }
+.redeem-actions button { min-width:0; margin:0; }
+.redeem-actions #redeem-submit-btn { border:1px solid rgba(245,197,107,.62); background:linear-gradient(135deg,#d8a64e,#a96d22); color:#1a160e; box-shadow:0 5px 16px rgba(169,109,34,.2); font-weight:900; }
+.redeem-actions #redeem-submit-btn:hover:not(:disabled) { filter:brightness(1.08); transform:translateY(-1px); }
+@media (max-width:480px) {
+    .redeem-modal-content { width:calc(100% - 18px); max-height:92dvh; padding:17px 14px; border-radius:17px; }
+    .redeem-hero { gap:10px; }
+    .redeem-hero-icon { width:42px; height:42px; flex-basis:42px; font-size:22px; }
+    .redeem-hero h2 { font-size:1.12rem; }
+    .redeem-discord-row { align-items:flex-start; flex-direction:column; gap:4px; }
+    .redeem-alliance-quickload { gap:5px; }
+    .btn-alliance-load { padding:9px 2px; font-size:.7rem; }
+}
