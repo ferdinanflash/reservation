@@ -73,6 +73,39 @@ function startLiveClock() {
     }, 1000);
 }
 
+// ================= ALLIANCE EMBLEM TAGS =================
+// Resolve alliance from the authoritative troops_power roster by Player ID.
+const ALLIANCE_EMBLEMS = {
+    ARX: { name: 'ARX', file: 'images/alliances/arx.svg' },
+    IDN: { name: 'IDN', file: 'images/alliances/idn.svg' },
+    ZXC: { name: 'ZXC', file: 'images/alliances/zxc.svg' },
+    VNX: { name: 'VNX', file: 'images/alliances/vnx.svg' },
+    CAT: { name: 'CAT', file: 'images/alliances/cat.svg' }
+};
+let allianceByGameId = new Map();
+async function loadAllianceTagsForReservations(reservations) {
+    const ids = [...new Set((reservations || []).map(row => String(row && row.game_id || '').trim()).filter(id => /^[0-9]{4,20}$/.test(id)))];
+    const result = new Map();
+    const client = getSupabase();
+    if (!client || !ids.length) { allianceByGameId = result; return result; }
+    for (let i = 0; i < ids.length; i += 100) {
+        const { data, error } = await client.from('troops_power').select('game_id, alliance').in('game_id', ids.slice(i, i + 100));
+        if (error) { console.warn('Could not resolve reservation alliances:', error); continue; }
+        (data || []).forEach(row => {
+            const id = String(row.game_id || '').trim();
+            const alliance = String(row.alliance || '').trim().toUpperCase();
+            if (id && ALLIANCE_EMBLEMS[alliance]) result.set(id, alliance);
+        });
+    }
+    allianceByGameId = result;
+    return result;
+}
+function allianceEmblemTagHtml(gameId, allianceMap = allianceByGameId) {
+    const alliance = allianceMap && allianceMap.get(String(gameId || '').trim());
+    const emblem = alliance && ALLIANCE_EMBLEMS[alliance];
+    if (!emblem) return '';
+    return '<img class="alliance-emblem-tag" src="' + emblem.file + '" alt="' + emblem.name + '" title="' + emblem.name + '" width="26" height="26" loading="lazy" decoding="async" draggable="false">';
+}
 // ================= "RECENTLY ACCEPTED RESERVATION" BANNER =================
 // Each accepted reservation can carry up to 8 different stat fields, but
 // only some are relevant to a given position (see POSITION_CONFIG's
@@ -188,7 +221,7 @@ async function loadRecentAccepts() {
     try {
         const { data, error } = await client
             .from('reservation_slots')
-            .select('nickname, position, time_slot, updated_at, furnace_level, fire_crystal, refined_fire_crystal, fire_crystal_shard, general_speedup, construction_speedup, research_speedup, training_speedup')
+            .select('game_id, nickname, position, time_slot, updated_at, furnace_level, fire_crystal, refined_fire_crystal, fire_crystal_shard, general_speedup, construction_speedup, research_speedup, training_speedup')
             .eq('status', 'Accepted')
             .not('nickname', 'is', null)
             .neq('nickname', '')
@@ -196,6 +229,7 @@ async function loadRecentAccepts() {
             .limit(20);
 
         if (error) throw error;
+        await loadAllianceTagsForReservations(data || []);
         if (!data || data.length === 0) {
             logListEl.innerHTML = `<div class="log-item-empty">${t("log_empty")}</div>`;
             return;
@@ -207,7 +241,7 @@ async function loadRecentAccepts() {
             card.className = 'rar-card';
             card.innerHTML = `
                 <div class="rar-info">
-                    <div class="rar-name">${typeof nicknameHtml === 'function' ? nicknameHtml(item.nickname, 24) : escapeHtml(capZalgo(item.nickname))} ${buildRarFurnaceLabel(item)}</div>
+                    <div class="rar-name">${allianceEmblemTagHtml(item.game_id)}${typeof nicknameHtml === 'function' ? nicknameHtml(item.nickname, 24) : escapeHtml(capZalgo(item.nickname))} ${buildRarFurnaceLabel(item)}</div>
                     ${recentAcceptedPositionTag(item.position)}
                 </div>
                 <div class="rar-right">
