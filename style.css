@@ -1051,10 +1051,8 @@ body.halloween-theme {
     position: absolute;
     inset: 0;
     z-index: 2;
-    background-image: url('1794859218311.jpg');
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center;
+    overflow: hidden;
+    background: #180b13;
 }
 
 /* The default and Christmas banners are full pictures (with their own
@@ -1090,10 +1088,7 @@ body.christmas-theme .christmas-art {
 .fire-banner.christmas-theme .christmas-art {
     display: block;
 }
-.christmas-art {
-    overflow: hidden;
-    background: #180b13 url('1794859218311.jpg') center / cover no-repeat;
-}
+.christmas-poster,
 .christmas-video {
     position: absolute;
     inset: 0;
@@ -1102,6 +1097,11 @@ body.christmas-theme .christmas-art {
     object-fit: cover;
     object-position: center;
     display: block;
+}
+.christmas-poster {
+    z-index: 1;
+}
+.christmas-video {
     backface-visibility: hidden;
     z-index: 2;
 }
