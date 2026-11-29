@@ -7864,6 +7864,26 @@ body.christmas-theme {
     }
     #main-menu-links > .menu-card .menu-card-label { font-size: .79rem; }
     .dashboard-whatsnew { margin-top: 13px; }
+    /* When the page is scrolled and the bottom-nav Menu is used,
+       raise the navbar stacking context and pin its dropdown above the bar. */
+    .navbar:has(#nav-menu.nav-menu-bottom-open) {
+        z-index: 1200;
+    }
+    #nav-menu.nav-menu-bottom-open .nav-menu-panel {
+        position: fixed;
+        top: auto;
+        right: 14px;
+        bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+        max-height: calc(100dvh - 112px - env(safe-area-inset-bottom, 0px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        transform: translateY(8px) scale(.98);
+        transform-origin: bottom right;
+        z-index: 1201;
+    }
+    #nav-menu.nav-menu-bottom-open.nav-menu-open .nav-menu-panel {
+        transform: translateY(0) scale(1);
+    }
     .mobile-bottom-nav {
         position: fixed;
         z-index: 900;
