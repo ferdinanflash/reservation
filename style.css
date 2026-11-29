@@ -9868,3 +9868,13 @@ body.thanksgiving-theme .site-footer .footer-section .guild-name.fire-text {
     color: inherit;
     -webkit-text-fill-color: inherit;
 }
+
+#waiting-modal .waiting-nickname-content .nick-display {
+    display: inline-block;
+    width: auto;
+    max-width: 100%;
+    min-width: 0;
+    vertical-align: middle;
+}
+#waiting-modal .waiting-alliance-tag-slot:empty { display: none; }
+#waiting-modal .waiting-alliance-tag-slot { display: inline-flex; align-items: center; flex: 0 0 auto; }
