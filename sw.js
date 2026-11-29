@@ -18,26 +18,23 @@
 // stale-while-revalidate fetch handler below self-heals that), but it's what
 // throws away old cache namespaces on activate() and gives every user a
 // clean slate immediately instead of waiting for a background revalidation.
-const CACHE_VERSION = '2026-11-30-14-pagespeed-lcp-priority';
+const CACHE_VERSION = '2026-11-30-15-trim-pwa-precache';
 const CACHE_NAME = `svs-${CACHE_VERSION}`;
 
-// Icons/images/manifest whose version lives in the FILENAME (e.g. "-v8.png"),
-// not a "?v=" query string. These rarely change, so listing them once here is
-// fine — when their filename changes, this list simply needs a matching edit.
+// Compact offline essentials whose version lives in the filename. Large seasonal
+// motion videos and the 2.2 MB Blue Fire PNG are deliberately NOT precached:
+// they are fetched only when that theme is actually used, then the fetch handler
+// caches them for later/offline visits. This avoids downloading every season's
+// media on first install or after a cache-version bump.
 const PRECACHE_STATIC = [
     './',
     './index.html',
     './christmas-banner-v3.jpg',
-    './christmas-banner-v4.mp4',
     './valentine-banner-v1.jpg',
     './cny-banner-v1.jpg',
     './eid-banner-v1.jpg',
     './midautumn-banner-v1.jpg',
-    './bluefire-banner-v1.mp4',
-    './bluefire-banner-v1.png',
-    './thanksgiving-banner-v1.mp4',
     './thanksgiving-banner-v1.jpg',
-    './halloween-banner-v2.mp4',
     './halloween-banner-v2.jpg',
     './fonts/creepster-halloween.woff2',
     './default-banner-v2.jpg',
@@ -65,7 +62,6 @@ const PRECACHE_STATIC = [
     './images/speedups/research.webp',
     './images/speedups/troop-training.webp',
     './pwa-icon-192-v8.png',
-    './pwa-icon-512-v8.png',
     './apple-touch-icon-v8.png',
     './favicon-32-v8.png',
     './favicon-16-v8.png',
