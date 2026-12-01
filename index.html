@@ -200,11 +200,11 @@
 		}
 		</script>
 
-		<link rel="stylesheet" href="style.css?v=182">
+		<link rel="stylesheet" href="style.css?v=183">
 
 					<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0" defer=""></script>
 		<script src="common.js?v=20" defer=""></script>
-		<script src="lang.js?v=79" defer=""></script>
+		<script src="lang.js?v=80" defer=""></script>
 					<script src="js/app-core.js?v=57" defer=""></script>
 					<script src="js/app-auth.js?v=56" defer=""></script>
 					<script src="js/app-discord.js?v=7" defer=""></script>
@@ -477,34 +477,37 @@
 					</div>
 					<section class="home-seo-overview" aria-labelledby="home-seo-title">
 						<div class="home-seo-intro">
-							<span class="dashboard-section-kicker">STATE 3475 COMMUNITY PORTAL</span>
-							<h2 id="home-seo-title">Whiteout Survival tools and records for State 3475</h2>
-							<p>State 3475 brings together practical tools for SvS coordination, ministry reservations, enemy-State research, and community records.</p>
+							<span class="dashboard-section-kicker" data-i18n="home_seo_kicker">STATE 3475 COMMUNITY PORTAL</span>
+							<h2 id="home-seo-title" data-i18n="home_seo_title">Whiteout Survival tools and records for State 3475</h2>
+							<p data-i18n="home_seo_intro">Tools for SvS coordination, ministry reservations, enemy-State research, and community records.</p>
 						</div>
-						<div class="home-seo-grid">
-							<article class="home-seo-item">
-								<h3>Minister Reservation</h3>
-								<p>Check available ministry time slots, submit a reservation request, and follow your application status for State 3475.</p>
-							</article>
-							<article class="home-seo-item">
-								<h3>SvS Enemies</h3>
-								<p>Explore enemy States configured for SvS, with State information and available player, alliance, and power statistics.</p>
-							</article>
-							<article class="home-seo-item">
-								<h3>SvS Record</h3>
-								<p>Review recorded SvS match history and results for the enemy States tracked by State 3475.</p>
-							</article>
-							<article class="home-seo-item">
-								<h3>Transfer Portal</h3>
-								<p>Open the dedicated State 3475 Transfer Portal for transfer-related information and tools.</p>
-								<a href="https://transfer.3475.web.id" target="_blank" rel="noopener noreferrer">Visit Transfer Portal <span aria-hidden="true">↗</span></a>
-							</article>
-							<article class="home-seo-item">
-								<h3>Events Record</h3>
-								<p>Visit the separate Events Record portal for State 3475 event records.</p>
-								<a href="https://events.3475.web.id" target="_blank" rel="noopener noreferrer">Visit Events Record <span aria-hidden="true">↗</span></a>
-							</article>
-						</div>
+						<details class="home-seo-details">
+							<summary><span data-i18n="home_seo_see_more">See more</span><span data-i18n="home_seo_see_less">See less</span></summary>
+							<div class="home-seo-grid">
+								<article class="home-seo-item">
+									<h3 data-i18n="home_seo_minister_title">Minister Reservation</h3>
+									<p data-i18n="home_seo_minister_desc">Check available ministry time slots, submit a reservation request, and follow your application status.</p>
+								</article>
+								<article class="home-seo-item">
+									<h3 data-i18n="home_seo_enemies_title">SvS Enemies</h3>
+									<p data-i18n="home_seo_enemies_desc">Explore enemy States configured for SvS, with State information and available player, alliance, and power statistics.</p>
+								</article>
+								<article class="home-seo-item">
+									<h3 data-i18n="home_seo_record_title">SvS Record</h3>
+									<p data-i18n="home_seo_record_desc">Review recorded SvS match history and results for the enemy States tracked by State 3475.</p>
+								</article>
+								<article class="home-seo-item">
+									<h3 data-i18n="home_seo_transfer_title">Transfer Portal</h3>
+									<p data-i18n="home_seo_transfer_desc">Open the dedicated State 3475 Transfer Portal for transfer-related information and tools.</p>
+									<a href="https://transfer.3475.web.id" target="_blank" rel="noopener noreferrer" data-i18n="home_seo_visit_transfer">Visit Transfer Portal <span aria-hidden="true">↗</span></a>
+								</article>
+								<article class="home-seo-item">
+									<h3 data-i18n="home_seo_events_title">Events Record</h3>
+									<p data-i18n="home_seo_events_desc">Visit the separate Events Record portal for State 3475 event records.</p>
+									<a href="https://events.3475.web.id" target="_blank" rel="noopener noreferrer" data-i18n="home_seo_visit_events">Visit Events Record <span aria-hidden="true">↗</span></a>
+								</article>
+							</div>
+						</details>
 					</section>
 				</div>
 				<div id="svs-enemies-view" class="hidden">

@@ -5232,6 +5232,106 @@
 
 
 
+    const homeSeoTranslations = {
+        en: {
+            home_seo_kicker: "STATE 3475 COMMUNITY PORTAL",
+            home_seo_title: "Whiteout Survival tools and records for State 3475",
+            home_seo_intro: "Tools for SvS coordination, ministry reservations, enemy-State research, and community records.",
+            home_seo_see_more: "See more", home_seo_see_less: "See less",
+            home_seo_minister_title: "Minister Reservation", home_seo_minister_desc: "Check available ministry time slots, submit a reservation request, and follow your application status.",
+            home_seo_enemies_title: "SvS Enemies", home_seo_enemies_desc: "Explore enemy States configured for SvS, with State information and available player, alliance, and power statistics.",
+            home_seo_record_title: "SvS Record", home_seo_record_desc: "Review recorded SvS match history and results for the enemy States tracked by State 3475.",
+            home_seo_transfer_title: "Transfer Portal", home_seo_transfer_desc: "Open the dedicated State 3475 Transfer Portal for transfer-related information and tools.",
+            home_seo_visit_transfer: "Visit Transfer Portal", home_seo_events_title: "Events Record",
+            home_seo_events_desc: "Visit the separate Events Record portal for State 3475 event records.", home_seo_visit_events: "Visit Events Record"
+        },
+        id: {
+            home_seo_kicker: "PORTAL KOMUNITAS STATE 3475",
+            home_seo_title: "Alat dan catatan Whiteout Survival State 3475",
+            home_seo_intro: "Berbagai alat untuk koordinasi SvS, reservasi Menteri, riset State lawan, dan catatan komunitas.",
+            home_seo_see_more: "Lihat selengkapnya", home_seo_see_less: "Lihat lebih sedikit",
+            home_seo_minister_title: "Reservasi Menteri", home_seo_minister_desc: "Periksa jadwal Menteri yang tersedia, ajukan reservasi, dan pantau status pengajuan Anda.",
+            home_seo_enemies_title: "Musuh SvS", home_seo_enemies_desc: "Jelajahi State lawan yang ditetapkan untuk SvS, termasuk informasi State serta statistik pemain, aliansi, dan kekuatan yang tersedia.",
+            home_seo_record_title: "Catatan SvS", home_seo_record_desc: "Lihat riwayat pertandingan dan hasil SvS dari State lawan yang dipantau State 3475.",
+            home_seo_transfer_title: "Portal Transfer", home_seo_transfer_desc: "Buka Portal Transfer khusus State 3475 untuk informasi dan fitur terkait transfer.",
+            home_seo_visit_transfer: "Kunjungi Portal Transfer", home_seo_events_title: "Catatan Event",
+            home_seo_events_desc: "Kunjungi portal Catatan Event terpisah untuk melihat rekaman event State 3475.", home_seo_visit_events: "Kunjungi Catatan Event"
+        },
+        cn: {
+            home_seo_kicker: "3475州社区门户",
+            home_seo_title: "3475州《Whiteout Survival》工具与记录",
+            home_seo_intro: "提供SvS协调、部长预约、敌对州研究和社区记录工具。",
+            home_seo_see_more: "查看更多", home_seo_see_less: "收起",
+            home_seo_minister_title: "部长预约", home_seo_minister_desc: "查看可预约的部长时段、提交预约申请并跟踪申请状态。",
+            home_seo_enemies_title: "SvS敌对州", home_seo_enemies_desc: "查看为SvS设置的敌对州信息，以及可用的玩家、联盟和战力统计数据。",
+            home_seo_record_title: "SvS记录", home_seo_record_desc: "查看3475州追踪的敌对州SvS对战历史和结果。",
+            home_seo_transfer_title: "转州门户", home_seo_transfer_desc: "打开3475州专属转州门户，查看转州相关信息和工具。",
+            home_seo_visit_transfer: "访问转州门户", home_seo_events_title: "活动记录",
+            home_seo_events_desc: "访问独立的活动记录门户，查看3475州活动记录。", home_seo_visit_events: "查看活动记录"
+        },
+        ph: {
+            home_seo_kicker: "PORTAL NG KOMUNIDAD NG STATE 3475",
+            home_seo_title: "Mga tool at tala ng Whiteout Survival para sa State 3475",
+            home_seo_intro: "Mga tool para sa koordinasyon ng SvS, reservation ng Minister, pagsasaliksik sa kalabang State, at mga tala ng komunidad.",
+            home_seo_see_more: "Tingnan pa", home_seo_see_less: "Tingnan nang mas kaunti",
+            home_seo_minister_title: "Minister Reservation", home_seo_minister_desc: "Tingnan ang mga bakanteng oras ng Minister, magsumite ng reservation, at subaybayan ang status ng iyong aplikasyon.",
+            home_seo_enemies_title: "Mga Kalaban sa SvS", home_seo_enemies_desc: "Suriin ang mga kalabang State na itinakda para sa SvS, kasama ang impormasyon at available na istatistika ng mga player, alliance, at power.",
+            home_seo_record_title: "Mga Tala ng SvS", home_seo_record_desc: "Balikan ang kasaysayan at mga resulta ng laban sa SvS ng mga kalabang State na sinusubaybayan ng State 3475.",
+            home_seo_transfer_title: "Transfer Portal", home_seo_transfer_desc: "Buksan ang nakalaang Transfer Portal ng State 3475 para sa impormasyon at mga tool tungkol sa transfer.",
+            home_seo_visit_transfer: "Bisitahin ang Transfer Portal", home_seo_events_title: "Mga Tala ng Event",
+            home_seo_events_desc: "Bisitahin ang hiwalay na Events Record portal para sa mga tala ng event ng State 3475.", home_seo_visit_events: "Bisitahin ang Events Record"
+        },
+        th: {
+            home_seo_kicker: "พอร์ทัลชุมชน STATE 3475",
+            home_seo_title: "เครื่องมือและบันทึก Whiteout Survival สำหรับ State 3475",
+            home_seo_intro: "เครื่องมือสำหรับประสานงาน SvS จองตำแหน่งรัฐมนตรี สำรวจ State ศัตรู และบันทึกข้อมูลชุมชน",
+            home_seo_see_more: "ดูเพิ่มเติม", home_seo_see_less: "ย่อ",
+            home_seo_minister_title: "จองตำแหน่งรัฐมนตรี", home_seo_minister_desc: "ตรวจสอบช่วงเวลาว่าง ส่งคำขอจอง และติดตามสถานะคำขอของคุณ",
+            home_seo_enemies_title: "ศัตรู SvS", home_seo_enemies_desc: "สำรวจ State ศัตรูที่กำหนดไว้สำหรับ SvS พร้อมข้อมูล State และสถิติผู้เล่น พันธมิตร และพลังที่มี",
+            home_seo_record_title: "บันทึก SvS", home_seo_record_desc: "ดูประวัติการแข่งขันและผล SvS ของ State ศัตรูที่ State 3475 ติดตาม",
+            home_seo_transfer_title: "พอร์ทัลย้าย State", home_seo_transfer_desc: "เปิดพอร์ทัลย้าย State เฉพาะของ State 3475 เพื่อดูข้อมูลและเครื่องมือที่เกี่ยวข้อง",
+            home_seo_visit_transfer: "ไปที่พอร์ทัลย้าย State", home_seo_events_title: "บันทึกกิจกรรม",
+            home_seo_events_desc: "ไปยังพอร์ทัลบันทึกกิจกรรมแยกต่างหากเพื่อดูบันทึกกิจกรรมของ State 3475", home_seo_visit_events: "ดูบันทึกกิจกรรม"
+        },
+        it: {
+            home_seo_kicker: "PORTALE DELLA COMMUNITY STATE 3475",
+            home_seo_title: "Strumenti e registri di Whiteout Survival per lo State 3475",
+            home_seo_intro: "Strumenti per coordinare SvS, prenotare le cariche ministeriali, studiare gli State nemici e consultare i registri della community.",
+            home_seo_see_more: "Mostra altro", home_seo_see_less: "Mostra meno",
+            home_seo_minister_title: "Prenotazione Ministro", home_seo_minister_desc: "Controlla le fasce orarie ministeriali disponibili, invia una richiesta di prenotazione e segui lo stato della domanda.",
+            home_seo_enemies_title: "Nemici SvS", home_seo_enemies_desc: "Esplora gli State nemici configurati per SvS, con informazioni sugli State e statistiche disponibili su giocatori, alleanze e potenza.",
+            home_seo_record_title: "Registro SvS", home_seo_record_desc: "Consulta la cronologia degli incontri SvS e i risultati degli State nemici monitorati dallo State 3475.",
+            home_seo_transfer_title: "Portale Trasferimenti", home_seo_transfer_desc: "Apri il portale trasferimenti dedicato allo State 3475 per informazioni e strumenti correlati.",
+            home_seo_visit_transfer: "Visita il portale trasferimenti", home_seo_events_title: "Registro Eventi",
+            home_seo_events_desc: "Visita il portale separato Registro Eventi per consultare i record degli eventi dello State 3475.", home_seo_visit_events: "Visita il Registro Eventi"
+        },
+        ru: {
+            home_seo_kicker: "СООБЩЕСТВЕННЫЙ ПОРТАЛ STATE 3475",
+            home_seo_title: "Инструменты и записи Whiteout Survival для State 3475",
+            home_seo_intro: "Инструменты для координации SvS, бронирования должностей министров, изучения вражеских штатов и просмотра записей сообщества.",
+            home_seo_see_more: "Показать ещё", home_seo_see_less: "Свернуть",
+            home_seo_minister_title: "Бронирование должностей министров", home_seo_minister_desc: "Проверяйте свободное время министерских должностей, отправляйте заявки и следите за их статусом.",
+            home_seo_enemies_title: "Враги SvS", home_seo_enemies_desc: "Изучайте вражеские штаты, выбранные для SvS, их данные и доступную статистику игроков, альянсов и мощи.",
+            home_seo_record_title: "История SvS", home_seo_record_desc: "Просматривайте историю матчей SvS и результаты вражеских штатов, отслеживаемых State 3475.",
+            home_seo_transfer_title: "Портал трансфера", home_seo_transfer_desc: "Откройте отдельный портал трансфера State 3475 с информацией и инструментами для трансфера.",
+            home_seo_visit_transfer: "Открыть портал трансфера", home_seo_events_title: "Записи событий",
+            home_seo_events_desc: "Перейдите на отдельный портал записей событий State 3475.", home_seo_visit_events: "Открыть записи событий"
+        },
+        fr: {
+            home_seo_kicker: "PORTAIL COMMUNAUTAIRE DE L’ÉTAT 3475",
+            home_seo_title: "Outils et archives Whiteout Survival pour l’État 3475",
+            home_seo_intro: "Des outils pour coordonner le SvS, réserver les postes ministériels, étudier les États ennemis et consulter les archives de la communauté.",
+            home_seo_see_more: "Voir plus", home_seo_see_less: "Voir moins",
+            home_seo_minister_title: "Réservation des ministres", home_seo_minister_desc: "Consultez les créneaux ministériels disponibles, envoyez une demande de réservation et suivez son statut.",
+            home_seo_enemies_title: "Ennemis SvS", home_seo_enemies_desc: "Explorez les États ennemis configurés pour le SvS, avec leurs informations et les statistiques disponibles sur les joueurs, alliances et puissances.",
+            home_seo_record_title: "Archives SvS", home_seo_record_desc: "Consultez l’historique des affrontements SvS et les résultats des États ennemis suivis par l’État 3475.",
+            home_seo_transfer_title: "Portail de transfert", home_seo_transfer_desc: "Ouvrez le portail de transfert dédié à l’État 3475 pour accéder aux informations et outils associés.",
+            home_seo_visit_transfer: "Visiter le portail de transfert", home_seo_events_title: "Archives des événements",
+            home_seo_events_desc: "Consultez le portail distinct des archives d’événements de l’État 3475.", home_seo_visit_events: "Voir les archives des événements"
+        }
+    };
+    Object.keys(homeSeoTranslations).forEach((language) => Object.assign(TRANSLATIONS[language], homeSeoTranslations[language]));
+
     const discordQueueTranslations = {
       en: { discord_queue_title:"Discord Bot Activity & Queue", discord_queue_open:"📊 Queue & Activity", discord_queue_refresh:"Refresh", discord_queue_hint:"Monitor announcement retries, delivery status, and recent activity. Failed items can be retried after settings and permissions are checked.", discord_queue_loading:"Loading queue and activity…", discord_queue_pending:"Pending", discord_queue_processing:"Processing", discord_queue_sent:"Sent", discord_queue_failed:"Failed", discord_queue_recent:"Recent queue items", discord_queue_activity:"Recent announcement activity", discord_queue_empty:"No records found.", discord_queue_retry:"Retry", discord_queue_retry_confirm:"Retry this failed announcement? It will be queued and delivered by the background worker.", discord_queue_retry_queued:"Announcement added back to the retry queue.", discord_queue_retry_failed:"Unable to retry this announcement.", discord_queue_load_failed:"Unable to load Discord queue activity.", discord_untitled_announcement:"Untitled announcement" },
       id: { discord_queue_title:"Aktivitas & Antrean Bot Discord", discord_queue_open:"📊 Antrean & Aktivitas", discord_queue_refresh:"Muat Ulang", discord_queue_hint:"Pantau percobaan ulang announcement, status pengiriman, dan aktivitas terbaru. Item gagal dapat dicoba ulang setelah pengaturan dan izin diperiksa.", discord_queue_loading:"Memuat antrean dan aktivitas…", discord_queue_pending:"Menunggu", discord_queue_processing:"Diproses", discord_queue_sent:"Terkirim", discord_queue_failed:"Gagal", discord_queue_recent:"Antrean terbaru", discord_queue_activity:"Aktivitas announcement terbaru", discord_queue_empty:"Belum ada catatan.", discord_queue_retry:"Coba Ulang", discord_queue_retry_confirm:"Coba ulang announcement yang gagal ini? Pesan akan masuk antrean dan dikirim oleh worker otomatis.", discord_queue_retry_queued:"Announcement dimasukkan kembali ke antrean.", discord_queue_retry_failed:"Tidak dapat mencoba ulang announcement ini.", discord_queue_load_failed:"Gagal memuat aktivitas antrean Discord.", discord_untitled_announcement:"Announcement tanpa judul" },
