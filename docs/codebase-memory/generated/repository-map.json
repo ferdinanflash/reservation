@@ -207,7 +207,7 @@
     "generator_version": 1,
     "file_count": 127,
     "digest_algorithm": "sha256",
-    "content_digest": "124afd2a5a7600f0c78ad544dc20df5750e9630a5d4ec6e062f6b5892db51554",
+    "content_digest": "08a4de926dbbf846897c5460d18d4138d52a4bbc8319b94810fa217ea19156c4",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -391,7 +391,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "d5c67a321053ee28db64185f86682850f5979e8eca0b8c2ace437d24f3b78113"
+        "sha256": "e496ede883f8429075505cb94b817232d807ee3e6c1e355c4a357afcde811687"
       },
       {
         "path": "js/app-applications.js",
@@ -471,7 +471,7 @@
       },
       {
         "path": "sitemap.xml",
-        "sha256": "b9be44f9df7b196ded23df29a8e1ab207300a742742781a8ef970dfe61396642"
+        "sha256": "428a1fd3792f8db9c6a67370426f20a05a6d3e64f755fd6b96dba794893b2462"
       },
       {
         "path": "style.css",
