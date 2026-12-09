@@ -5344,6 +5344,20 @@
     };
     Object.keys(discordQueueTranslations).forEach((language) => Object.assign(TRANSLATIONS[language], discordQueueTranslations[language]));
 
+    
+    // What's New — database refresh, game resync, translations, and UI polish.
+    const whatsNew29Translations = {
+        en: { whatsnew_date: "Last Update: 9 Dec 2026", whatsnew_29_title: "Update & Fix", whatsnew_29_desc: "Improved and refreshed the database with a resync from the in-game system. Fixed several translations and refined parts of the user interface." },
+        id: { whatsnew_date: "Terakhir diperbarui: 9 Des 2026", whatsnew_29_title: "Pembaruan & Perbaikan", whatsnew_29_desc: "Meningkatkan dan memperbarui database dengan sinkronisasi ulang dari sistem dalam game. Memperbaiki beberapa terjemahan dan menyempurnakan sejumlah bagian antarmuka." },
+        cn: { whatsnew_date: "最后更新：2026年12月9日", whatsnew_29_title: "更新与修复", whatsnew_29_desc: "通过与游戏内系统重新同步，改进并刷新数据库。修复了部分翻译问题，并优化了部分用户界面。" },
+        ph: { whatsnew_date: "Huling update: 9 Dis 2026", whatsnew_29_title: "Update at Pag-aayos", whatsnew_29_desc: "Pinahusay at ni-refresh ang database sa pamamagitan ng muling pag-sync mula sa in-game system. Inayos ang ilang salin at pinaganda ang ilang bahagi ng user interface." },
+        th: { whatsnew_date: "อัปเดตล่าสุด: 9 ธ.ค. 2026", whatsnew_29_title: "อัปเดตและแก้ไข", whatsnew_29_desc: "ปรับปรุงและรีเฟรชฐานข้อมูลด้วยการซิงก์ข้อมูลใหม่จากระบบภายในเกม แก้ไขคำแปลบางส่วนและปรับแต่งหน้าตาผู้ใช้ให้ดียิ่งขึ้น" },
+        it: { whatsnew_date: "Ultimo aggiornamento: 9 dic 2026", whatsnew_29_title: "Aggiornamenti e correzioni", whatsnew_29_desc: "Database migliorato e aggiornato con una nuova sincronizzazione dal sistema di gioco. Corrette alcune traduzioni e perfezionate diverse parti dell’interfaccia." },
+        ru: { whatsnew_date: "Последнее обновление: 9 дек 2026", whatsnew_29_title: "Обновления и исправления", whatsnew_29_desc: "База данных улучшена и обновлена путём повторной синхронизации с игровой системой. Исправлены некоторые переводы и доработаны отдельные элементы интерфейса." },
+        fr: { whatsnew_date: "Dernière mise à jour : 9 déc. 2026", whatsnew_29_title: "Mises à jour et corrections", whatsnew_29_desc: "La base de données a été améliorée et actualisée grâce à une nouvelle synchronisation avec le système du jeu. Plusieurs traductions ont été corrigées et certaines parties de l’interface ont été peaufinées." }
+    };
+    Object.keys(whatsNew29Translations).forEach((language) => Object.assign(TRANSLATIONS[language], whatsNew29Translations[language]));
+
     // Expose globally so app modules / common.js / inline HTML can use them.
     window.t = t;
     window.getLang = getLang;
