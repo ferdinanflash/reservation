@@ -864,9 +864,20 @@
 	// Tampil 30 Des 2026 - 1 Jan 2027, mengikuti jam perangkat pengunjung.
 	// Sekalian mengganti tema tepat saat tanggal berubah, tanpa perlu refresh.
 	let lastAutoTheme = computeActiveTheme();
+	// MODE TES (hanya di browser yang membuka URL-nya):
+	//   ?nytest=10                -> mulai 10 detik sebelum 1 Jan 2027
+	//   ?nytest=2026-12-30T12:00  -> pura-pura sekarang tanggal tersebut
+	const testValue = new URLSearchParams(location.search).get('nytest');
+	let timeOffset = 0;
+	if (testValue) {
+		const start = /^\d+$/.test(testValue)
+			? new Date(2027, 0, 1).getTime() - Number(testValue) * 1000
+			: new Date(testValue).getTime();
+		if (!isNaN(start)) timeOffset = start - Date.now();
+	}
 	function tickNewYear() {
-		const now = new Date();
-		const theme = computeActiveTheme(now);
+		const now = new Date(Date.now() + timeOffset);
+		const theme = computeActiveTheme(); // tema tetap ikut jam asli
 		if (theme !== lastAutoTheme) { lastAutoTheme = theme; reapplyTheme(); }
 
 		const box = document.getElementById('ny-countdown');
