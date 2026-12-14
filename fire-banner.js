@@ -859,4 +859,31 @@
 		getOverride: getOverride,
 		onChange: function (cb) { onThemeChangeCb = cb; }
 	};
+
+	// ============ COUNTDOWN TAHUN BARU 2027 ============
+	// Tampil 30 Des 2026 - 1 Jan 2027, mengikuti jam perangkat pengunjung.
+	// Sekalian mengganti tema tepat saat tanggal berubah, tanpa perlu refresh.
+	let lastAutoTheme = computeActiveTheme();
+	function tickNewYear() {
+		const now = new Date();
+		const theme = computeActiveTheme(now);
+		if (theme !== lastAutoTheme) { lastAutoTheme = theme; reapplyTheme(); }
+
+		const box = document.getElementById('ny-countdown');
+		if (!box) return;
+		const show = now >= new Date(2026, 11, 30) && now < new Date(2027, 0, 2);
+		box.classList.toggle('hidden', !show);
+		if (!show) return;
+		const left = Math.max(0, Math.ceil((new Date(2027, 0, 1) - now) / 1000));
+		box.classList.toggle('is-done', left === 0);
+		const parts = {
+			days: Math.floor(left / 86400), hours: Math.floor(left / 3600) % 24,
+			minutes: Math.floor(left / 60) % 60, seconds: left % 60
+		};
+		Object.keys(parts).forEach(function (key) {
+			box.querySelector('[data-ny="' + key + '"]').textContent = String(parts[key]).padStart(2, '0');
+		});
+	}
+	tickNewYear();
+	setInterval(tickNewYear, 1000);
 })();

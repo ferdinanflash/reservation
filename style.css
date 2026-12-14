@@ -10148,3 +10148,15 @@ body.newyear-theme .site-footer .footer-section .guild-name.fire-text {
 @media screen and (max-width: 768px) {
     .fire-banner.newyear-theme { height: auto; aspect-ratio: 16 / 9; }
 }
+
+/* New Year countdown, centred under the banner */
+.ny-countdown { margin: 12px auto 0; max-width: 420px; width: calc(100% - 24px); text-align: center; color: #fff1cf; line-height: 1.3; }
+.ny-countdown.hidden { display: none; }
+.ny-title, .ny-greeting { margin: 0 0 8px; font-weight: 800; }
+.ny-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.ny-cell { padding: 8px 4px; border: 1px solid rgba(255, 211, 106, .45); border-radius: 10px; background: linear-gradient(180deg, #132650, #0a1430); }
+.ny-cell strong { display: block; font-size: 1.6rem; color: #ffd36a; font-variant-numeric: tabular-nums; }
+.ny-cell span { font-size: .72rem; color: #8fe3ff; }
+.ny-greeting { display: none; font-size: 1.25rem; color: #ffd36a; }
+.ny-countdown.is-done .ny-title, .ny-countdown.is-done .ny-grid { display: none; }
+.ny-countdown.is-done .ny-greeting { display: block; }
