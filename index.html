@@ -70,20 +70,21 @@
 		(function () {
 			var theme = null;
 			try { theme = localStorage.getItem('svs_theme_override'); } catch (e) {}
-			var valid = ['halloween','christmas','valentine','cny','eid','midautumn','bluefire','thanksgiving','none'];
+			var valid = ['halloween','christmas','valentine','cny','eid','midautumn','bluefire','thanksgiving','newyear','none'];
 			if (valid.indexOf(theme) === -1) {
 				var d = new Date(), m = d.getMonth(), day = d.getDate();
 				var halloween = null, christmas = null;
 				try { halloween = localStorage.getItem('svs_halloween_override'); christmas = localStorage.getItem('svs_christmas_override'); } catch (e) {}
 				theme = 'none';
-				if (halloween !== 'off' && (halloween === 'on' || m === 9 || (m === 10 && day <= 2))) theme = 'halloween';
+				if ((d.getFullYear() === 2026 && m === 11 && day === 31) || (d.getFullYear() === 2027 && m === 0 && day <= 7)) theme = 'newyear';
+				else if (halloween !== 'off' && (halloween === 'on' || m === 9 || (m === 10 && day <= 2))) theme = 'halloween';
 				else if (christmas !== 'off' && (christmas === 'on' || (m === 11 && day <= 30))) theme = 'christmas';
 				else if (m === 10 && day >= 3 && day <= 30) theme = 'thanksgiving';
 				else if (m === 8 && day >= 19 && day <= 27) theme = 'midautumn';
 				else if (d.getFullYear() === 2027 && m === 1 && day >= 6 && day <= 13) theme = 'cny';
 				else if (m === 1 && day <= 14) theme = 'valentine';
 			}
-			var images = { halloween:'halloween-banner-v2.jpg', christmas:'1794859218311.jpg', valentine:'valentine-banner-v1.jpg', cny:'cny-banner-v1.jpg', eid:'eid-banner-v1.jpg', midautumn:'midautumn-banner-v1.jpg', bluefire:'bluefire-banner-v1.png', thanksgiving:'thanksgiving-banner-v1.jpg', none:'default-banner-v2.jpg' };
+			var images = { halloween:'halloween-banner-v2.jpg', christmas:'1794859218311.jpg', valentine:'valentine-banner-v1.jpg', cny:'cny-banner-v1.jpg', eid:'eid-banner-v1.jpg', midautumn:'midautumn-banner-v1.jpg', bluefire:'bluefire-banner-v1.png', thanksgiving:'thanksgiving-banner-v1.jpg', none:'default-banner-v2.jpg', newyear:'newyear-banner-v1.jpg' };
 			var href = images[theme] || images.none;
 			var link = document.createElement('link');
 			link.rel = 'preload'; link.as = 'image'; link.href = href; link.fetchPriority = 'high';
@@ -200,11 +201,11 @@
 		}
 		</script>
 
-		<link rel="stylesheet" href="style.css?v=183">
+		<link rel="stylesheet" href="style.css?v=184">
 
 					<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0" defer=""></script>
 		<script src="common.js?v=20" defer=""></script>
-		<script src="lang.js?v=81" defer=""></script>
+		<script src="lang.js?v=82" defer=""></script>
 					<script src="js/app-core.js?v=57" defer=""></script>
 					<script src="js/app-auth.js?v=56" defer=""></script>
 					<script src="js/app-discord.js?v=7" defer=""></script>
@@ -217,7 +218,7 @@
 					<script src="js/app-notifications.js?v=8" defer=""></script>
 					<script src="js/app-svs-enemies.js?v=23" defer=""></script>
 					<script src="js/app-svs-record.js?v=4" defer=""></script>
-					<script src="fire-banner.js?v=25" defer=""></script>
+					<script src="fire-banner.js?v=26" defer=""></script>
 					<script src="js/home-scrollcraft.js?v=1" defer=""></script>
 					<script src="opening-animation.js" defer=""></script>
 
@@ -242,11 +243,12 @@
 		(function () {
 			function ls(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
 			var t = ls('svs_theme_override');
-			if (t !== 'halloween' && t !== 'christmas' && t !== 'valentine' && t !== 'cny' && t !== 'eid' && t !== 'midautumn' && t !== 'bluefire' && t !== 'thanksgiving' && t !== 'none') {
+			if (t !== 'halloween' && t !== 'christmas' && t !== 'valentine' && t !== 'cny' && t !== 'eid' && t !== 'midautumn' && t !== 'bluefire' && t !== 'thanksgiving' && t !== 'newyear' && t !== 'none') {
 				t = 'none';
 				var d = new Date(), m = d.getMonth(), day = d.getDate();
 				var h = ls('svs_halloween_override'), c = ls('svs_christmas_override');
-				if (h !== 'off' && (h === 'on' || m === 9 || (m === 10 && day <= 2))) t = 'halloween';
+				if ((d.getFullYear() === 2026 && m === 11 && day === 31) || (d.getFullYear() === 2027 && m === 0 && day <= 7)) t = 'newyear';
+				else if (h !== 'off' && (h === 'on' || m === 9 || (m === 10 && day <= 2))) t = 'halloween';
 				else if (c !== 'off' && (c === 'on' || (m === 11 && day <= 30))) t = 'christmas';
 				// Thanksgiving: 3 - 30 November every year (same as SEASONS.thanksgiving).
 				else if (m === 10 && day >= 3 && day <= 30) t = 'thanksgiving';
@@ -259,7 +261,7 @@
 				// Eid al-Fitr ('eid') is intentionally NOT automatic: it only appears
 				// when the President picks it in the Theme Switcher (cached override above).
 			}
-			if (t === 'halloween' || t === 'christmas' || t === 'valentine' || t === 'cny' || t === 'eid' || t === 'midautumn' || t === 'bluefire' || t === 'thanksgiving') document.body.classList.add(t + '-theme');
+			if (t === 'halloween' || t === 'christmas' || t === 'valentine' || t === 'cny' || t === 'eid' || t === 'midautumn' || t === 'bluefire' || t === 'thanksgiving' || t === 'newyear') document.body.classList.add(t + '-theme');
 		})();
 		</script>
 
@@ -363,6 +365,15 @@
 							</video>
 							<img class="bluefire-poster" data-src="bluefire-banner-v1.png" alt="">
 							<div class="bluefire-vignette"></div>
+						</div>
+
+						<!-- ============ NEW YEAR 2027 SEASONAL BANNER (VIDEO) ============ -->
+						<div class="newyear-art" aria-hidden="true">
+							<video class="newyear-video" muted playsinline loop preload="none" data-poster="newyear-banner-v1.jpg">
+								<source data-src="newyear-banner-v1.mp4" type="video/mp4">
+							</video>
+							<img class="newyear-poster" data-src="newyear-banner-v1.jpg" alt="">
+							<div class="newyear-vignette"></div>
 						</div>
 
 						<!-- ============ THANKSGIVING SEASONAL BANNER (VIDEO) ============
@@ -1276,7 +1287,7 @@
 			<div class="modal-content custom-form-modal narrow-modal">
 				<button type="button" class="close-modal" onclick="closeThemeSwitcherModal()" aria-label="Close" data-i18n-aria-label="btn_close">&times;</button>
 				<h2 data-i18n="theme_switcher_modal_title" class="theme-switcher-title">🎨 Theme Switcher</h2>
-				<p class="theme-switcher-hint" data-i18n="theme_switcher_hint">Choose which banner theme is shown to everyone. "Auto" follows the calendar (Halloween: Oct 1 - Nov 2, Christmas: Dec 1 - 30, Valentine: Feb 1 - 14, Chinese New Year: Feb 6 - 13 in 2027, which takes priority over Valentine). Eid al-Fitr is never automatic - pick it here. Mid-Autumn Festival: Sep 19 - 27.</p>
+				<p class="theme-switcher-hint" data-i18n="theme_switcher_hint">Choose which banner theme is shown to everyone. "Auto" follows the calendar (Halloween: Oct 1 - Nov 2, Christmas: Dec 1 - 30, New Year: Dec 31 - Jan 7, Valentine: Feb 1 - 14, Chinese New Year: Feb 6 - 13 in 2027, which takes priority over Valentine). Eid al-Fitr is never automatic - pick it here. Mid-Autumn Festival: Sep 19 - 27.</p>
 				<div class="theme-switcher-options">
 					<button type="button" class="theme-option-btn" data-theme-value="auto" onclick="selectSeasonalTheme('auto')">
 						<span class="theme-option-icon">🗓️</span>
@@ -1347,6 +1358,14 @@
 						<span class="theme-option-text">
 							<span data-i18n="theme_option_thanksgiving">Thanksgiving</span>
 							<span class="theme-option-sub" data-i18n="theme_option_thanksgiving_sub">Force the Thanksgiving banner on</span>
+						</span>
+						<span class="theme-option-check"><img class="check-icon" src="images/check.svg" alt="" width="24" height="24" decoding="async" draggable="false"></span>
+					</button>
+					<button type="button" class="theme-option-btn" data-theme-value="newyear" onclick="selectSeasonalTheme('newyear')">
+						<span class="theme-option-icon">🎆</span>
+						<span class="theme-option-text">
+							<span data-i18n="theme_option_newyear">New Year 2027</span>
+							<span class="theme-option-sub" data-i18n="theme_option_newyear_sub">Force the New Year banner on</span>
 						</span>
 						<span class="theme-option-check"><img class="check-icon" src="images/check.svg" alt="" width="24" height="24" decoding="async" draggable="false"></span>
 					</button>

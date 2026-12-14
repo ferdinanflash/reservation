@@ -18,7 +18,7 @@
 // stale-while-revalidate fetch handler below self-heals that), but it's what
 // throws away old cache namespaces on activate() and gives every user a
 // clean slate immediately instead of waiting for a background revalidation.
-const CACHE_VERSION = '2026-12-09-whatsnew-database-sync-translation';
+const CACHE_VERSION = '2026-12-14-newyear-2027-theme';
 const CACHE_NAME = `svs-${CACHE_VERSION}`;
 
 // Compact offline essentials whose version lives in the filename. Large seasonal
@@ -35,6 +35,7 @@ const PRECACHE_STATIC = [
     './eid-banner-v1.jpg',
     './midautumn-banner-v1.jpg',
     './thanksgiving-banner-v1.jpg',
+    './newyear-banner-v1.jpg',
     './halloween-banner-v2.jpg',
     './fonts/creepster-halloween.woff2',
     './default-banner-v2.jpg',

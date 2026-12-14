@@ -638,8 +638,8 @@ body.halloween-theme {
 }
 
 /* hide old digits: the default art already contains the "3475" */
-.fire-banner:not(.halloween-theme):not(.christmas-theme):not(.valentine-theme):not(.cny-theme):not(.eid-theme):not(.midautumn-theme):not(.bluefire-theme):not(.thanksgiving-theme) .fire-glow-back,
-.fire-banner:not(.halloween-theme):not(.christmas-theme):not(.valentine-theme):not(.cny-theme):not(.eid-theme):not(.midautumn-theme):not(.bluefire-theme):not(.thanksgiving-theme) .fire-numbers {
+.fire-banner:not(.halloween-theme):not(.christmas-theme):not(.valentine-theme):not(.cny-theme):not(.eid-theme):not(.midautumn-theme):not(.bluefire-theme):not(.thanksgiving-theme):not(.newyear-theme) .fire-glow-back,
+.fire-banner:not(.halloween-theme):not(.christmas-theme):not(.valentine-theme):not(.cny-theme):not(.eid-theme):not(.midautumn-theme):not(.bluefire-theme):not(.thanksgiving-theme):not(.newyear-theme) .fire-numbers {
     display: none;
 }
 
@@ -9961,4 +9961,190 @@ body.thanksgiving-theme .site-footer .footer-section .guild-name.fire-text {
 }
 @media (max-width: 420px) {
     .home-seo-grid { grid-template-columns: 1fr; }
+}
+
+/* ==================== NEW YEAR 2027 (midnight blue / gold / ice) ==================== */
+body.newyear-theme {
+    --t-strong: #fffaef;
+    --t-primary: #fff1cf;
+    --t-soft: #ffe6a8;
+    --t-secondary: #e8d197;
+    --t-muted: #c2ad78;
+    --t-faint: #8e7e57;
+    --t-accent: #ffc83d;
+    --t-accent-strong: #ffc01f;
+    --t-link: #ffd56b;
+    --t-link-hi: #ffe8ad;
+    --t-gold: #ffd97a;
+    --t-gold-hi: #ffebb8;
+    --t-amber: #ffc83d;
+    --t-glow: 255, 150, 50;
+    --t-neon-a: #ffc42e;
+    --t-neon-b: #ffd97a;
+}
+.fire-banner.newyear-theme .fire-default-art {
+    display: none;
+}
+.fire-banner.newyear-theme {
+    background: radial-gradient(ellipse at 50% 55%, #26425f 0%, #11233a 48%, #050b14 100%);
+    box-shadow: 0 0 28px rgba(255,197,50, 0.30), inset 0 0 45px rgba(110,165,230, 0.16);
+}
+.fire-banner.newyear-theme .fire-glow-back,
+.fire-banner.newyear-theme .fire-numbers {
+    display: none;
+}
+.newyear-art {
+    position: absolute;
+    inset: -2.5%;
+    z-index: 2;
+    overflow: hidden;
+    background: #0c1a2b;
+    animation: newyearBreathe 6s ease-in-out infinite;
+}
+.newyear-video,
+.newyear-poster {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+.newyear-video { z-index: 2; }
+.newyear-poster { z-index: 1; }
+.newyear-vignette {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse at 62% 45%, rgba(255,203,70, 0.10) 0%, transparent 56%),
+        linear-gradient(180deg, rgba(4,10,20, 0.06), rgba(4,8,16, 0.22));
+    mix-blend-mode: screen;
+    animation: newyearGlowPulse 3.6s ease-in-out infinite;
+}
+@keyframes newyearBreathe {
+    0%, 100% { transform: scale(1); }
+    50%      { transform: scale(1.012); }
+}
+@keyframes newyearGlowPulse {
+    0%, 100% { opacity: .55; }
+    50%      { opacity: .9; }
+}
+.newyear-art,
+.newyear-art .newyear-video,
+.newyear-art .newyear-poster { backface-visibility: hidden; }
+.newyear-art { display: none; }
+.fire-banner.newyear-theme .newyear-art { display: block; }
+@media (prefers-reduced-motion: reduce) {
+.newyear-art,
+.newyear-vignette { animation: none !important; }
+}
+body.newyear-theme .navbar .logo.fire-text,
+body.newyear-theme .site-footer .fire-text {
+    background-image: linear-gradient(
+        to right,
+        #ffc01f 0%,
+        #ffe9b0 16%,
+        #ffffff 30%,
+        #ffcb47 46%,
+        #cfe6ff 60%,
+        #ffd97a 76%,
+        #ffc01f 100%
+    );
+    background-size: 200% auto;
+    filter:
+        drop-shadow(0 0 6px rgba(255,194,40, 0.55))
+        drop-shadow(0 0 14px rgba(255,188,20, 0.26))
+        drop-shadow(0 2px 4px rgba(0,0,0, 0.78));
+}
+body.newyear-theme .navbar .logo.fire-text::before {
+    content: '\1F386';           
+    display: inline-block;
+    margin-right: 6px;
+    -webkit-text-fill-color: initial;
+    letter-spacing: 0;
+}
+body.newyear-theme .footer-current-president {
+    color: #ffd56b;
+    text-shadow: 0 0 8px rgba(255,194,40, 0.38);
+}
+@media (prefers-reduced-motion: reduce) {
+body.newyear-theme .navbar .logo.fire-text,
+body.newyear-theme .site-footer .fire-text {
+        animation: none !important;
+    }
+}
+body.newyear-theme .svs-opening {
+    background:
+        radial-gradient(circle at 50% 48%, rgba(255,194,40, 0.18) 0%, rgba(20,50,120, 0.08) 22%, transparent 46%),
+        #0a0f18;
+}
+body.newyear-theme .svs-opening-glow {
+    background: radial-gradient(circle, rgba(255,197,50, .32) 0%, rgba(255,188,20, .14) 24%, transparent 67%);
+    filter: blur(5px);
+}
+body.newyear-theme .svs-opening-number {
+    background: linear-gradient(180deg, #fffbf0 0%, #ffe9b0 24%, #ffcb47 52%, #e0a612 76%, #082f8a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 5px rgba(255,225,150, .98))
+            drop-shadow(0 0 22px rgba(255,191,30, .78))
+            drop-shadow(0 0 55px rgba(200,146,10, .48));
+    animation-name: svs-number-pulse-newyear;
+}
+@keyframes svs-number-pulse-newyear {
+    0%   { filter: drop-shadow(0 0 4px rgba(255,220,130, .68)); }
+    100% { filter: drop-shadow(0 0 9px rgba(255,234,180, 1)) drop-shadow(0 0 35px rgba(255,191,30, .78)) drop-shadow(0 0 60px rgba(200,146,10, .45)); }
+}
+body.newyear-theme .svs-opening-line {
+    background: linear-gradient(90deg, transparent, #ffc01f, #fff2d0, #ffd56b, transparent);
+    box-shadow: 0 0 10px rgba(255,194,40, .95), 0 0 28px rgba(200,146,10, .58);
+}
+body.newyear-theme .svs-opening-title {
+    display: inline-block;
+    text-shadow: none;
+    background-image: linear-gradient(90deg, #ffc42e 0%, #fff5dc 30%, #ffd97a 50%, #ffc01f 80%, #dcecff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 8px rgba(255,194,40, .50)) drop-shadow(0 0 16px rgba(200,146,10, .38));
+}
+body.newyear-theme .svs-opening-title::before,
+body.newyear-theme .svs-opening-title::after {
+    -webkit-text-fill-color: initial;
+    letter-spacing: 0;
+    display: inline-block;
+}
+body.newyear-theme .svs-opening-title::before { content: '\1F386'; margin-right: .5em; }
+body.newyear-theme .svs-opening-title::after { content: '\1F386'; margin-left: .5em; }
+body.newyear-theme .svs-opening-sparks {
+    background-image:
+        radial-gradient(circle at 50% 50%, #fff5dc 0 1px, transparent 2px),
+        radial-gradient(circle at 30% 35%, #ffc83d 0 1px, transparent 2px),
+        radial-gradient(circle at 70% 65%, #ffbe1a 0 1px, transparent 2px),
+        radial-gradient(circle at 22% 70%, #ffd97a 0 1px, transparent 2px),
+        radial-gradient(circle at 80% 25%, #e8f3ff 0 1px, transparent 2px);
+}
+body.newyear-theme .svs-opening-sparks::before {
+    background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,197,50, .72) 0deg 0.7deg, transparent 0.7deg 18deg);
+}
+body.newyear-theme .svs-opening-sparks::after {
+    background: linear-gradient(90deg, transparent 0%, rgba(255,191,30, .62) 49%, rgba(255,245,220, .95) 50%, rgba(255,208,90, .62) 51%, transparent 100%);
+    box-shadow: 0 0 18px rgba(255,194,40, .82);
+}
+body.newyear-theme .portal-title { --pt-base: #fff3d6; --pt-hot: #ffc42e; --pt-g1: rgba(255,196,46, 0.62); --pt-g2: rgba(160,205,255, 0.36); }
+body.newyear-theme .dashboard-welcome { --dashboard-accent:#ffc42e; --dashboard-accent-soft:#a0cdff; }
+body.newyear-theme .dashboard-welcome { --pt-base:#fff3d6; --pt-hot:#ffc42e; --pt-g1:rgba(255,196,46,.62); --pt-g2:rgba(160,205,255,.36); }
+body.newyear-theme .site-footer .footer-section .guild-name.fire-text {
+    --guild-name-gradient: linear-gradient(105deg, #ffc01f 0%, #ffe9b0 22%, #ffcb47 42%, #ffffff 50%, #cfe6ff 62%, #ffd97a 80%, #ffc01f 100%);
+    --guild-glow-soft: rgba(255,194,40, .5);
+    --guild-glow-strong: rgba(255,224,145, .84);
+    --guild-glow-deep: rgba(255,188,20, .3);
+}
+/* Show the whole video on phones so the title and logo are not cropped. */
+@media screen and (max-width: 768px) {
+    .fire-banner.newyear-theme { height: auto; aspect-ratio: 16 / 9; }
 }

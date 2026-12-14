@@ -57,11 +57,18 @@
 	//   localStorage.setItem('svs_theme_override', 'none')       -> paksa banner api biasa
 	//   localStorage.removeItem('svs_theme_override')            -> ikut tanggal asli (Auto)
 	const OVERRIDE_KEY = 'svs_theme_override';
-	const VALID_THEMES = ['halloween', 'christmas', 'valentine', 'cny', 'eid', 'midautumn', 'bluefire', 'thanksgiving', 'none'];
+	const VALID_THEMES = ['halloween', 'christmas', 'valentine', 'cny', 'eid', 'midautumn', 'bluefire', 'thanksgiving', 'newyear', 'none'];
 
 	// Kunci lama (per-musim on/off) tetap didukung untuk kompatibilitas
 	// mundur, tapi override terpadu di atas selalu diprioritaskan.
 	const LEGACY_KEYS = { halloween: 'svs_halloween_override', christmas: 'svs_christmas_override' };
+
+	// Tahun Baru 2027: 31 Des 2026 - 7 Jan 2027 (videonya bertuliskan 2027,
+	// jadi sengaja dikunci ke tahun itu). KEEP IN SYNC dengan index.html.
+	function isInNewYear(d) {
+		const y = d.getFullYear(), m = d.getMonth(), day = d.getDate();
+		return (y === 2026 && m === 11 && day === 31) || (y === 2027 && m === 0 && day <= 7);
+	}
 
 	function getOverride() {
 		try {
@@ -110,6 +117,8 @@
 
 		const d = date || new Date();
 
+		if (isInNewYear(d)) return 'newyear';
+
 		if (legacyOverride('halloween') === 'off') { /* dipaksa mati, lewati */ }
 		else if (legacyOverride('halloween') === 'on' || isInSeason(d, SEASONS.halloween)) return 'halloween';
 
@@ -151,7 +160,8 @@
 		midautumn: 'midautumn-banner-v1.jpg',
 		bluefire: 'bluefire-banner-v1.png',
 		thanksgiving: 'thanksgiving-banner-v1.jpg',
-		halloween: 'halloween-banner-v2.jpg'
+		halloween: 'halloween-banner-v2.jpg',
+		newyear: 'newyear-banner-v1.jpg'
 	};
 	const artState = {}; // tema -> 'loading' | 'ok' | 'failed'
 
@@ -277,6 +287,7 @@
 		container.classList.toggle('midautumn-theme', theme === 'midautumn');
 		container.classList.toggle('bluefire-theme', theme === 'bluefire');
 		container.classList.toggle('thanksgiving-theme', theme === 'thanksgiving');
+		container.classList.toggle('newyear-theme', theme === 'newyear');
 		// Also flag it on <body> so page-wide elements (buttons, etc.) that
 		// aren't inside the banner can react to the same season via CSS,
 		// e.g. `body.christmas-theme .btn-apply { ... }`.
@@ -288,13 +299,14 @@
 		document.body.classList.toggle('midautumn-theme', theme === 'midautumn');
 		document.body.classList.toggle('bluefire-theme', theme === 'bluefire');
 		document.body.classList.toggle('thanksgiving-theme', theme === 'thanksgiving');
+		document.body.classList.toggle('newyear-theme', theme === 'newyear');
 		// Seasonal MP4s are deliberately source-less in the initial HTML.
 		// Load only the currently active theme, and only after the opening
 		// overlay has completed. Inactive themes keep both their poster and
 		// video sources unloaded, so neither asset is requested.
 		const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 		const introComplete = document.body.classList.contains('intro-complete');
-		[['bluefire', '.bluefire-video'], ['thanksgiving', '.thanksgiving-video'], ['halloween', '.halloween-video'], ['christmas', '.christmas-video']].forEach(([name, selector]) => {
+		[['bluefire', '.bluefire-video'], ['thanksgiving', '.thanksgiving-video'], ['halloween', '.halloween-video'], ['christmas', '.christmas-video'], ['newyear', '.newyear-video']].forEach(([name, selector]) => {
 			const video = container.querySelector(selector);
 			if (!video) return;
 			video.muted = true;
@@ -389,7 +401,14 @@
 		function spawnParticle() {
 			const w = canvas.width;
 			const h = canvas.height;
-			if (theme === 'halloween') {
+			if (theme === 'newyear') {
+				particles.push({
+					x: w * Math.random(), y: -6, size: 0.7 + Math.random() * 1.3,
+					vy: 0.25 + Math.random() * 0.4, vx: (Math.random() - 0.5) * 0.25,
+					life: 0, maxLife: 200 + Math.random() * 120,
+					colorPick: Math.random(), sway: Math.random() * Math.PI * 2
+				});
+			} else if (theme === 'halloween') {
 				const x = w * (0.05 + Math.random() * 0.9);
 				const y = h * (0.7 + Math.random() * 0.28);
 				const speed = 0.15 + Math.random() * 0.35;
@@ -515,7 +534,9 @@
 		function draw() {
 			ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-			if (theme === 'halloween') {
+			if (theme === 'newyear') {
+				if (Math.random() < 0.18) spawnParticle();
+			} else if (theme === 'halloween') {
 				if (Math.random() < 0.5) spawnParticle();
 			} else if (theme === 'christmas') {
 				if (Math.random() < 0.045) spawnParticle();
@@ -538,7 +559,7 @@
 
 			for (let i = particles.length - 1; i >= 0; i--) {
 				const p = particles[i];
-				if (theme === 'christmas' || theme === 'valentine' || theme === 'cny' || theme === 'eid' || theme === 'midautumn' || theme === 'bluefire' || theme === 'thanksgiving') {
+				if (theme === 'newyear' || theme === 'christmas' || theme === 'valentine' || theme === 'cny' || theme === 'eid' || theme === 'midautumn' || theme === 'bluefire' || theme === 'thanksgiving') {
 					p.x += p.vx + Math.sin((p.life + p.sway * 20) * 0.04) * (theme === 'christmas' ? 0.48 : 0.3);
 					p.y += p.vy;
 					if (theme === 'christmas') p.rot += p.ornament === 'star' ? 0.012 : 0.006;
@@ -552,7 +573,11 @@
 				if (t >= 1 || p.y > canvas.height + 10 || ((theme === 'valentine' || theme === 'cny' || theme === 'eid' || theme === 'midautumn' || theme === 'bluefire' || theme === 'thanksgiving') && p.y < -10)) { particles.splice(i, 1); continue; }
 				const alpha = Math.sin(Math.PI * t) * 0.9;
 				let r, g, b;
-				if (theme === 'halloween') {
+				if (theme === 'newyear') {
+					if (p.colorPick < 0.45) { r = 255; g = 211; b = 106; }      // gold
+					else if (p.colorPick < 0.75) { r = 143; g = 227; b = 255; } // ice
+					else { r = 255; g = 255; b = 255; }                         // snow
+				} else if (theme === 'halloween') {
 					if (p.warm) { r = 255; g = 170; b = 60; }
 					else { r = 200; g = 225; b = 255; }
 				} else if (theme === 'christmas') {
@@ -598,7 +623,7 @@
 				}
 				ctx.beginPath();
 				ctx.fillStyle = `rgba(${r | 0},${g | 0},${b | 0},${alpha})`;
-				ctx.shadowColor = (theme === 'halloween' || theme === 'christmas' || theme === 'valentine' || theme === 'cny' || theme === 'eid' || theme === 'midautumn' || theme === 'bluefire' || theme === 'thanksgiving') ? `rgba(${r | 0},${g | 0},${b | 0},${alpha})` : `rgba(255,140,0,${alpha})`;
+				ctx.shadowColor = (theme === 'newyear' || theme === 'halloween' || theme === 'christmas' || theme === 'valentine' || theme === 'cny' || theme === 'eid' || theme === 'midautumn' || theme === 'bluefire' || theme === 'thanksgiving') ? `rgba(${r | 0},${g | 0},${b | 0},${alpha})` : `rgba(255,140,0,${alpha})`;
 				ctx.shadowBlur = (theme === 'bluefire' || theme === 'thanksgiving') ? 7 : (theme === 'halloween' ? 4 : 5);
 				const radius = p.size * (1 - t * 0.4);
 				if (theme === 'christmas' && p.ornament) {
