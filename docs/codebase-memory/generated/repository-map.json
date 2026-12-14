@@ -178,6 +178,7 @@
     "supabase_migration_theme_cny.sql",
     "supabase_migration_theme_eid.sql",
     "supabase_migration_theme_midautumn.sql",
+    "supabase_migration_theme_newyear.sql",
     "supabase_migration_theme_settings.sql",
     "supabase_migration_theme_thanksgiving.sql",
     "supabase_migration_theme_valentine.sql",
@@ -205,9 +206,9 @@
   ],
   "generated_inventory": {
     "generator_version": 1,
-    "file_count": 127,
+    "file_count": 128,
     "digest_algorithm": "sha256",
-    "content_digest": "636c6528dc12a36b5ede51fec00915ce019e8f8b0a6c3f7284fadc083fcd895a",
+    "content_digest": "e65290f2f9ca079ac06b2c9d15f37fa12ca0e0491f14017f6f45cfb2b33f3677",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -355,7 +356,7 @@
       },
       {
         "path": "fire-banner.js",
-        "sha256": "d6b0d635539649ecf127c2dd45b41740acf9fc38374ed928aa59e0328b3db5a6"
+        "sha256": "57f39b47119d89b5c1a5311f3dfeeae8efa66c636d28da20edaf27acdc07a483"
       },
       {
         "path": "fonts/Creepster-OFL.txt",
@@ -391,7 +392,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "42442bce4bbe19bd76cabc7751e5595d1fa045095d85f73649179eab987a33ea"
+        "sha256": "198c0619e920c01e2ecc283991c4691f8cc06129c78e5a1e4445aacd410411fe"
       },
       {
         "path": "js/app-applications.js",
@@ -447,7 +448,7 @@
       },
       {
         "path": "lang.js",
-        "sha256": "c7f6785cde88f13f9c69cdadc8da20ed97fa250e7f8de3eef6466229b2909b30"
+        "sha256": "5f9d6c36e06ed9b167ef2fa41daf70923b6c8b7118d34d697abbe65c23b5f24a"
       },
       {
         "path": "live/index.html",
@@ -475,7 +476,7 @@
       },
       {
         "path": "style.css",
-        "sha256": "35d1fd744bcb5d9895929dc9799232cb66476539b805bae5ccca2529cf27d748"
+        "sha256": "024f91283c1f117848189cbfac07584231edae31b88493e581e475340e0ad14a"
       },
       {
         "path": "supabase/functions/_shared/discord-permissions.test.ts",
@@ -634,6 +635,10 @@
         "sha256": "b756ede0460b5fba841a322512945b14830ca5f61159601f9f64b2c097b2425d"
       },
       {
+        "path": "supabase_migration_theme_newyear.sql",
+        "sha256": "6f7627a7af47d28f318594fa5182fa906178d9960c509d1eb0de7c9d5bb4e22c"
+      },
+      {
         "path": "supabase_migration_theme_settings.sql",
         "sha256": "a3f4c53e42d2f63f171b01dcde2b790542c72890f570ebe3d9bba99b5328db69"
       },
@@ -651,7 +656,7 @@
       },
       {
         "path": "sw.js",
-        "sha256": "6808a6f43c75b2414557ffce96468fc147d30dfc1d92eaf3b0762a168d726ed4"
+        "sha256": "82ca2210a4de5928f15e178ac8f1d64e2d8dc5ca4ffed88e62f3f5113ad944ee"
       },
       {
         "path": "tools/codebase-memory-mcp/README.md",
