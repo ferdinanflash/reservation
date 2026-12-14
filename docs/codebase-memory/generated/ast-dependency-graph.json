@@ -3,9 +3,9 @@
   "generated_mode": "typescript-compiler-ast-static-analysis",
   "note": "Static analysis only. Dynamic dispatch, computed names, runtime injection, framework behavior and indirect API URLs may not be resolved. Cross-file classic-script matches are candidates unless the symbol is unique.",
   "source_files": 33,
-  "function_count": 503,
+  "function_count": 504,
   "import_count": 13,
-  "call_edge_count": 1415,
+  "call_edge_count": 1417,
   "edges": [
     {
       "from": "common.js#<top-level>",
@@ -481,6 +481,20 @@
       "to": "fire-banner.js#getClient",
       "kind": "call",
       "line": 799,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "fire-banner.js#tickNewYear",
+      "to": "fire-banner.js#computeActiveTheme",
+      "kind": "call",
+      "line": 869,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "fire-banner.js#tickNewYear",
+      "to": "fire-banner.js#reapplyTheme",
+      "kind": "call",
+      "line": 870,
       "confidence": "static-name-match"
     },
     {
@@ -7977,105 +7991,105 @@
       "from": "lang.js#applyStaticTranslations",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 4404,
+      "line": 4452,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#refreshDynamicUI",
       "to": "js/app-applications.js#openDetailsModal",
       "kind": "call",
-      "line": 4485,
+      "line": 4533,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#refreshDynamicUI",
       "to": "js/app-applications.js#openWaitingModal",
       "kind": "call",
-      "line": 4462,
+      "line": 4510,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#refreshDynamicUI",
       "to": "js/app-core.js#resetAdminUI",
       "kind": "call",
-      "line": 4440,
+      "line": 4488,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#refreshDynamicUI",
       "to": "js/app-core.js#updateAdminUI",
       "kind": "call",
-      "line": 4439,
+      "line": 4487,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#refreshDynamicUI",
       "to": "js/app-core.js#updateReservationButtonUI",
       "kind": "call",
-      "line": 4445,
+      "line": 4493,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#refreshDynamicUI",
       "to": "js/app-extras.js#loadRecentAccepts",
       "kind": "call",
-      "line": 4490,
+      "line": 4538,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#refreshDynamicUI",
       "to": "js/app-notes.js#openHowToUseModal",
       "kind": "call",
-      "line": 4477,
+      "line": 4525,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#refreshDynamicUI",
       "to": "js/app-schedule.js#renderTimeSlots",
       "kind": "call",
-      "line": 4455,
+      "line": 4503,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#refreshDynamicUI",
       "to": "js/app-waiting.js#openReassignModal",
       "kind": "call",
-      "line": 4469,
+      "line": 4517,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#refreshDynamicUI",
       "to": "lang.js#translatePositionName",
       "kind": "call",
-      "line": 4453,
+      "line": 4501,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#setLanguage",
       "to": "lang.js#applyStaticTranslations",
       "kind": "call",
-      "line": 4498,
+      "line": 4546,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#setLanguage",
       "to": "lang.js#closeLangDropdown",
       "kind": "call",
-      "line": 4500,
+      "line": 4548,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#setLanguage",
       "to": "lang.js#refreshDynamicUI",
       "kind": "call",
-      "line": 4499,
+      "line": 4547,
       "confidence": "static-name-match"
     },
     {
       "from": "lang.js#toggleLanguage",
       "to": "lang.js#setLanguage",
       "kind": "call",
-      "line": 4506,
+      "line": 4554,
       "confidence": "static-name-match"
     },
     {
@@ -10334,6 +10348,13 @@
       "kind": "function"
     },
     {
+      "id": "fire-banner.js#tickNewYear",
+      "name": "tickNewYear",
+      "file": "fire-banner.js",
+      "line": 867,
+      "kind": "function"
+    },
+    {
       "id": "js/app-applications.js#acceptApp",
       "name": "acceptApp",
       "file": "js/app-applications.js",
@@ -12465,70 +12486,70 @@
       "id": "lang.js#applyStaticTranslations",
       "name": "applyStaticTranslations",
       "file": "lang.js",
-      "line": 4402,
+      "line": 4450,
       "kind": "function"
     },
     {
       "id": "lang.js#closeLangDropdown",
       "name": "closeLangDropdown",
       "file": "lang.js",
-      "line": 4519,
+      "line": 4567,
       "kind": "function"
     },
     {
       "id": "lang.js#getLang",
       "name": "getLang",
       "file": "lang.js",
-      "line": 4400,
+      "line": 4448,
       "kind": "function"
     },
     {
       "id": "lang.js#refreshDynamicUI",
       "name": "refreshDynamicUI",
       "file": "lang.js",
-      "line": 4436,
+      "line": 4484,
       "kind": "function"
     },
     {
       "id": "lang.js#setLanguage",
       "name": "setLanguage",
       "file": "lang.js",
-      "line": 4494,
+      "line": 4542,
       "kind": "function"
     },
     {
       "id": "lang.js#t",
       "name": "t",
       "file": "lang.js",
-      "line": 4376,
+      "line": 4424,
       "kind": "function"
     },
     {
       "id": "lang.js#toggleLangDropdown",
       "name": "toggleLangDropdown",
       "file": "lang.js",
-      "line": 4510,
+      "line": 4558,
       "kind": "function"
     },
     {
       "id": "lang.js#toggleLanguage",
       "name": "toggleLanguage",
       "file": "lang.js",
-      "line": 4503,
+      "line": 4551,
       "kind": "function"
     },
     {
       "id": "lang.js#translatePositionName",
       "name": "translatePositionName",
       "file": "lang.js",
-      "line": 4388,
+      "line": 4436,
       "kind": "function"
     },
     {
       "id": "lang.js#translatePositionShort",
       "name": "translatePositionShort",
       "file": "lang.js",
-      "line": 4394,
+      "line": 4442,
       "kind": "function"
     },
     {
@@ -13723,5 +13744,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "aed7cc9f23a031a07e58e7e5b33826e2aa1d4242e852969ae75810cc0657d87a"
+  "source_digest": "2fbd005b6d7a6fcc3a2225b3bafa79e474cf519ac0625ff05d87eb694a9987a8"
 }
