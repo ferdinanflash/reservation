@@ -487,14 +487,14 @@
       "from": "fire-banner.js#tickNewYear",
       "to": "fire-banner.js#computeActiveTheme",
       "kind": "call",
-      "line": 869,
+      "line": 880,
       "confidence": "static-name-match"
     },
     {
       "from": "fire-banner.js#tickNewYear",
       "to": "fire-banner.js#reapplyTheme",
       "kind": "call",
-      "line": 870,
+      "line": 881,
       "confidence": "static-name-match"
     },
     {
@@ -10351,7 +10351,7 @@
       "id": "fire-banner.js#tickNewYear",
       "name": "tickNewYear",
       "file": "fire-banner.js",
-      "line": 867,
+      "line": 878,
       "kind": "function"
     },
     {
@@ -13744,5 +13744,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "2fbd005b6d7a6fcc3a2225b3bafa79e474cf519ac0625ff05d87eb694a9987a8"
+  "source_digest": "63b7eceb6b9a2db3ff2a90d7ca713ce215fbb1fbb5841e54d51d19fce8c2c728"
 }
