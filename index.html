@@ -207,7 +207,7 @@
 		<script src="common.js?v=20" defer=""></script>
 		<script src="lang.js?v=83" defer=""></script>
 					<script src="js/app-core.js?v=57" defer=""></script>
-					<script src="js/app-auth.js?v=56" defer=""></script>
+					<script src="js/app-auth.js?v=57" defer=""></script>
 					<script src="js/app-discord.js?v=7" defer=""></script>
 					<script src="js/app-notes.js?v=45" defer=""></script>
 					<script src="js/app-schedule.js?v=62" defer=""></script>
@@ -589,8 +589,8 @@
 						</button>
 						<button type="button" class="list-item" onclick="showSchedule('Vice President D2')">
 							<span class="list-item-text">
-								<span class="list-item-title" data-i18n="pos_vp_d2">Vice President D2 (Tuesday)</span>
-								<span class="pos-note pos-note-research" data-i18n="pos_vp_d2_note">Buff: +20% Research Speed</span>
+								<span class="list-item-title" id="research-day-d2-title">Vice President D2 (Tuesday)</span>
+								<span class="pos-note pos-note-research" id="research-day-d2-buff">Buff: +20% Research Speed</span>
 							</span>
 							<span class="arrow">&gt;</span>
 						</button>
@@ -603,8 +603,8 @@
 						</button>
 						<button type="button" class="list-item" onclick="showSchedule('Vice President D5')">
 							<span class="list-item-text">
-								<span class="list-item-title" data-i18n="pos_vp_d5">Vice President D5 (Friday)</span>
-								<span class="pos-note pos-note-nobuff" data-i18n="pos_vp_d5_note">Buff: +10% Construction &amp; Research Speed</span>
+								<span class="list-item-title" id="research-day-d5-title">Vice President D5 (Friday)</span>
+								<span class="pos-note pos-note-nobuff" id="research-day-d5-buff">Buff: +10% Construction &amp; Research Speed</span>
 							</span>
 							<span class="arrow">&gt;</span>
 						</button>
@@ -1141,6 +1141,10 @@
 				<div class="president-panel-options">
 					<button type="button" id="president-panel-edit-btn" class="list-item president-panel-option-btn" onclick="presidentPanelOpenEditFooter()">
 						<span class="president-panel-option-label"><span class="president-panel-option-icon">📝</span> <span data-i18n="btn_edit_footer">Edit President Info</span></span>
+						<span class="arrow">&#8250;</span>
+					</button>
+					<button type="button" id="president-panel-research-day-btn" class="list-item president-panel-option-btn" onclick="presidentPanelToggleResearchDay()">
+						<span class="president-panel-option-label"><span class="president-panel-option-icon">🔬</span> <span>Change Research State Day</span></span>
 						<span class="arrow">&#8250;</span>
 					</button>
 					<button type="button" id="president-panel-theme-btn" class="list-item president-panel-option-btn" onclick="presidentPanelOpenThemeSwitcher()">
