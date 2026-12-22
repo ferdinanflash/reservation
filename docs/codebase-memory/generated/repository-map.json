@@ -171,6 +171,7 @@
     "supabase_migration_guest_notifications.sql",
     "supabase_migration_push_subscriptions.sql",
     "supabase_migration_push_subscriptions_cleanup.sql",
+    "supabase_migration_research_state_day.sql",
     "supabase_migration_svs_enemies.sql",
     "supabase_migration_svs_enemies_menu_label.sql",
     "supabase_migration_svs_enemy_cache.sql",
@@ -206,9 +207,9 @@
   ],
   "generated_inventory": {
     "generator_version": 1,
-    "file_count": 128,
+    "file_count": 129,
     "digest_algorithm": "sha256",
-    "content_digest": "3b1a8296b786fa316b71e962f8638cf019c4d76fc575059a79215f8719ec1ad3",
+    "content_digest": "942efc6573ef84cd18d89b065760aea0119cfff6adfad035c060d9889533b0d9",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -392,7 +393,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "fbb3948e144708733d2bdf2ecd695da60983066d965c1beed9193dabd9141daa"
+        "sha256": "eaefa6e43c9a9c18d906a50df2cacf257b11aedca58ef805c6eb0cf611a41af8"
       },
       {
         "path": "js/app-applications.js",
@@ -400,7 +401,7 @@
       },
       {
         "path": "js/app-auth.js",
-        "sha256": "ef3de226e66130f30fc7f397fbe17f4dc9c8d68e3d9f2ffd0012edb59e8f5825"
+        "sha256": "06438614250bf57b896823fd28ddc08519661251db6544897dc08dbfdce25707"
       },
       {
         "path": "js/app-bulk.js",
@@ -607,6 +608,10 @@
         "sha256": "aa3ebc1b6cde746478f14f79803a188978dec85b297e675ece2eb36baa7c3967"
       },
       {
+        "path": "supabase_migration_research_state_day.sql",
+        "sha256": "ac28dd42ba5bdde099811d35d97f0c9335594403bd7e0f72682411253ee20dd5"
+      },
+      {
         "path": "supabase_migration_svs_enemies.sql",
         "sha256": "bbdde3b13eb17f5ff8ec0ef8c15b6ecbe3f4feb9d2581c13057a03a036af05ae"
       },
@@ -656,7 +661,7 @@
       },
       {
         "path": "sw.js",
-        "sha256": "901aaef62cfb2c3c1cb4b5325df311411e4fd86b7bc7a14b7903b1cf010f5d9f"
+        "sha256": "579c9165e03e8a521c94f879e59992d0a5f7fc15411fd37985af595803be2ebb"
       },
       {
         "path": "tools/codebase-memory-mcp/README.md",

@@ -3,9 +3,9 @@
   "generated_mode": "typescript-compiler-ast-static-analysis",
   "note": "Static analysis only. Dynamic dispatch, computed names, runtime injection, framework behavior and indirect API URLs may not be resolved. Cross-file classic-script matches are candidates unless the symbol is unique.",
   "source_files": 33,
-  "function_count": 504,
+  "function_count": 507,
   "import_count": 13,
-  "call_edge_count": 1417,
+  "call_edge_count": 1426,
   "edges": [
     {
       "from": "common.js#<top-level>",
@@ -1607,35 +1607,35 @@
       "from": "js/app-auth.js#handleAdminLogin",
       "to": "js/app-auth.js#handleStaffLogout",
       "kind": "call",
-      "line": 318,
+      "line": 407,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#handleStaffLogout",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 372,
+      "line": 461,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#handleStaffLogout",
       "to": "js/app-core.js#applyAuthSession",
       "kind": "call",
-      "line": 376,
+      "line": 465,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#handleStaffLogout",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 377,
+      "line": 466,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#handleStaffLogout",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 377,
+      "line": 466,
       "confidence": "static-name-match"
     },
     {
@@ -1646,10 +1646,24 @@
       "confidence": "static-name-match"
     },
     {
+      "from": "js/app-auth.js#loadResearchDayMode",
+      "to": "common.js#getSupabase",
+      "kind": "call",
+      "line": 162,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-auth.js#loadResearchDayMode",
+      "to": "js/app-auth.js#renderResearchDayMode",
+      "kind": "call",
+      "line": 170,
+      "confidence": "static-name-match"
+    },
+    {
       "from": "js/app-auth.js#openThemeSwitcherModal",
       "to": "js/app-auth.js#refreshThemeSwitcherUI",
       "kind": "call",
-      "line": 273,
+      "line": 362,
       "confidence": "static-name-match"
     },
     {
@@ -1758,6 +1772,55 @@
       "confidence": "static-name-match"
     },
     {
+      "from": "js/app-auth.js#presidentPanelToggleResearchDay",
+      "to": "common.js#getSupabase",
+      "kind": "call",
+      "line": 178,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-auth.js#presidentPanelToggleResearchDay",
+      "to": "js/app-auth.js#loadResearchDayMode",
+      "kind": "call",
+      "line": 181,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-auth.js#presidentPanelToggleResearchDay",
+      "to": "js/app-auth.js#renderResearchDayMode",
+      "kind": "call",
+      "line": 193,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-auth.js#presidentPanelToggleResearchDay",
+      "to": "js/app-core.js#setButtonBusy",
+      "kind": "call",
+      "line": 183,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-auth.js#presidentPanelToggleResearchDay",
+      "to": "js/app-core.js#setButtonBusy",
+      "kind": "call",
+      "line": 199,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-auth.js#presidentPanelToggleResearchDay",
+      "to": "js/app-core.js#showToast",
+      "kind": "call",
+      "line": 194,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-auth.js#presidentPanelToggleResearchDay",
+      "to": "js/app-core.js#showToast",
+      "kind": "call",
+      "line": 197,
+      "confidence": "static-name-match"
+    },
+    {
       "from": "js/app-auth.js#returnToPresidentPanel",
       "to": "js/app-auth.js#openPresidentPanelModal",
       "kind": "call",
@@ -1768,315 +1831,315 @@
       "from": "js/app-auth.js#saveEditFooter",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 232,
+      "line": 321,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#saveEditFooter",
       "to": "js/app-auth.js#closeEditFooterModal",
       "kind": "call",
-      "line": 254,
+      "line": 343,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#saveEditFooter",
       "to": "js/app-auth.js#loadFooterInfo",
       "kind": "call",
-      "line": 252,
+      "line": 341,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#saveEditFooter",
       "to": "js/app-core.js#setButtonBusy",
       "kind": "call",
-      "line": 236,
+      "line": 325,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#saveEditFooter",
       "to": "js/app-core.js#setButtonBusy",
       "kind": "call",
-      "line": 260,
+      "line": 349,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#saveEditFooter",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 228,
+      "line": 317,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#saveEditFooter",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 253,
+      "line": 342,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#saveEditFooter",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 258,
+      "line": 347,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#saveEditFooter",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 228,
+      "line": 317,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#saveEditFooter",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 253,
+      "line": 342,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#saveEditFooter",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 258,
+      "line": 347,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#selectSeasonalTheme",
       "to": "js/app-auth.js#refreshThemeSwitcherUI",
       "kind": "call",
-      "line": 301,
+      "line": 390,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#selectSeasonalTheme",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 303,
+      "line": 392,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#selectSeasonalTheme",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 305,
+      "line": 394,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#selectSeasonalTheme",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 303,
+      "line": 392,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#selectSeasonalTheme",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 305,
+      "line": 394,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 164,
+      "line": 253,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "js/app-auth.js#closeAnnouncementModal",
       "kind": "call",
-      "line": 180,
+      "line": 269,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "js/app-core.js#setButtonBusy",
       "kind": "call",
-      "line": 168,
+      "line": 257,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "js/app-core.js#setButtonBusy",
       "kind": "call",
-      "line": 201,
+      "line": 290,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 160,
+      "line": 249,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 179,
+      "line": 268,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 182,
+      "line": 271,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 199,
+      "line": 288,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 160,
+      "line": 249,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 168,
+      "line": 257,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 179,
+      "line": 268,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 182,
+      "line": 271,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 199,
+      "line": 288,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#sendAnnouncement",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 199,
+      "line": 288,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 332,
+      "line": 421,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "common.js#isPresidentUsername",
       "kind": "call",
-      "line": 346,
+      "line": 435,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "common.js#usernameToStaffEmail",
       "kind": "call",
-      "line": 355,
+      "line": 444,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "js/app-auth.js#closeLoginModal",
       "kind": "call",
-      "line": 367,
+      "line": 456,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "js/app-core.js#applyAuthSession",
       "kind": "call",
-      "line": 366,
+      "line": 455,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "js/app-core.js#setButtonBusy",
       "kind": "call",
-      "line": 352,
+      "line": 441,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "js/app-core.js#setButtonBusy",
       "kind": "call",
-      "line": 359,
+      "line": 448,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 339,
+      "line": 428,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 347,
+      "line": 436,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 362,
+      "line": 451,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 368,
+      "line": 457,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 339,
+      "line": 428,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 347,
+      "line": 436,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 362,
+      "line": 451,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-auth.js#submitStaffLogin",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 368,
+      "line": 457,
       "confidence": "static-name-match"
     },
     {
@@ -10540,21 +10603,21 @@
       "id": "js/app-auth.js#closeAnnouncementModal",
       "name": "closeAnnouncementModal",
       "file": "js/app-auth.js",
-      "line": 147,
+      "line": 236,
       "kind": "function"
     },
     {
       "id": "js/app-auth.js#closeEditFooterModal",
       "name": "closeEditFooterModal",
       "file": "js/app-auth.js",
-      "line": 217,
+      "line": 306,
       "kind": "function"
     },
     {
       "id": "js/app-auth.js#closeLoginModal",
       "name": "closeLoginModal",
       "file": "js/app-auth.js",
-      "line": 327,
+      "line": 416,
       "kind": "function"
     },
     {
@@ -10568,28 +10631,28 @@
       "id": "js/app-auth.js#closeThemeSwitcherModal",
       "name": "closeThemeSwitcherModal",
       "file": "js/app-auth.js",
-      "line": 281,
+      "line": 370,
       "kind": "function"
     },
     {
       "id": "js/app-auth.js#handleAdminLogin",
       "name": "handleAdminLogin",
       "file": "js/app-auth.js",
-      "line": 316,
+      "line": 405,
       "kind": "function"
     },
     {
       "id": "js/app-auth.js#handleEditFooter",
       "name": "handleEditFooter",
       "file": "js/app-auth.js",
-      "line": 207,
+      "line": 296,
       "kind": "function"
     },
     {
       "id": "js/app-auth.js#handleStaffLogout",
       "name": "handleStaffLogout",
       "file": "js/app-auth.js",
-      "line": 371,
+      "line": 460,
       "kind": "function"
     },
     {
@@ -10600,10 +10663,17 @@
       "kind": "function"
     },
     {
+      "id": "js/app-auth.js#loadResearchDayMode",
+      "name": "loadResearchDayMode",
+      "file": "js/app-auth.js",
+      "line": 161,
+      "kind": "function"
+    },
+    {
       "id": "js/app-auth.js#openAnnouncementModal",
       "name": "openAnnouncementModal",
       "file": "js/app-auth.js",
-      "line": 138,
+      "line": 227,
       "kind": "function"
     },
     {
@@ -10617,7 +10687,7 @@
       "id": "js/app-auth.js#openThemeSwitcherModal",
       "name": "openThemeSwitcherModal",
       "file": "js/app-auth.js",
-      "line": 271,
+      "line": 360,
       "kind": "function"
     },
     {
@@ -10663,10 +10733,24 @@
       "kind": "function"
     },
     {
+      "id": "js/app-auth.js#presidentPanelToggleResearchDay",
+      "name": "presidentPanelToggleResearchDay",
+      "file": "js/app-auth.js",
+      "line": 176,
+      "kind": "function"
+    },
+    {
       "id": "js/app-auth.js#refreshThemeSwitcherUI",
       "name": "refreshThemeSwitcherUI",
       "file": "js/app-auth.js",
-      "line": 285,
+      "line": 374,
+      "kind": "function"
+    },
+    {
+      "id": "js/app-auth.js#renderResearchDayMode",
+      "name": "renderResearchDayMode",
+      "file": "js/app-auth.js",
+      "line": 149,
       "kind": "function"
     },
     {
@@ -10680,28 +10764,28 @@
       "id": "js/app-auth.js#saveEditFooter",
       "name": "saveEditFooter",
       "file": "js/app-auth.js",
-      "line": 221,
+      "line": 310,
       "kind": "function"
     },
     {
       "id": "js/app-auth.js#selectSeasonalTheme",
       "name": "selectSeasonalTheme",
       "file": "js/app-auth.js",
-      "line": 298,
+      "line": 387,
       "kind": "function"
     },
     {
       "id": "js/app-auth.js#sendAnnouncement",
       "name": "sendAnnouncement",
       "file": "js/app-auth.js",
-      "line": 151,
+      "line": 240,
       "kind": "function"
     },
     {
       "id": "js/app-auth.js#submitStaffLogin",
       "name": "submitStaffLogin",
       "file": "js/app-auth.js",
-      "line": 331,
+      "line": 420,
       "kind": "function"
     },
     {
@@ -13584,7 +13668,7 @@
       "kind": "edge-function",
       "value": "send-announcement",
       "function": "js/app-auth.js#sendAnnouncement",
-      "line": 171
+      "line": 260
     },
     {
       "kind": "supabase-table",
@@ -13596,7 +13680,7 @@
       "kind": "supabase-table",
       "value": "footer_settings",
       "function": "js/app-auth.js#saveEditFooter",
-      "line": 239
+      "line": 328
     },
     {
       "kind": "supabase-table",
@@ -13720,6 +13804,18 @@
     },
     {
       "kind": "supabase-table",
+      "value": "theme_settings",
+      "function": "js/app-auth.js#loadResearchDayMode",
+      "line": 165
+    },
+    {
+      "kind": "supabase-table",
+      "value": "theme_settings",
+      "function": "js/app-auth.js#presidentPanelToggleResearchDay",
+      "line": 185
+    },
+    {
+      "kind": "supabase-table",
       "value": "troops_power",
       "function": "js/app-extras.js#loadAllianceFidsForRedeem",
       "line": 662
@@ -13744,5 +13840,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "63b7eceb6b9a2db3ff2a90d7ca713ce215fbb1fbb5841e54d51d19fce8c2c728"
+  "source_digest": "c93f2051fa2a1e53df73b868b0fe12046bee15ec5f08b9c388204b8e9ef125f5"
 }
