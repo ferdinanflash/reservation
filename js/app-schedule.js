@@ -275,3 +275,44 @@ function renderTimeSlots() {
     }
 }
 
+
+
+// ---- Edge swipe back (schedule page) -------------------------------------
+(function initScheduleEdgeSwipeBack() {
+    if (window.__scheduleEdgeSwipeBackReady) return;
+    window.__scheduleEdgeSwipeBackReady = true;
+
+    let startX = 0, startY = 0, tracking = false, triggered = false;
+    const EDGE_WIDTH = 28;
+    const SWIPE_DISTANCE = 90;
+    const VERTICAL_TOLERANCE = 65;
+
+    document.addEventListener('touchstart', (event) => {
+        if (event.touches.length !== 1) return;
+        const target = event.target;
+        if (target.closest('input, textarea, select, button, a, [contenteditable="true"], .modal, .modal-overlay')) return;
+        if (document.getElementById('schedule-page')?.classList.contains('hidden')) return;
+        startX = event.touches[0].clientX;
+        startY = event.touches[0].clientY;
+        tracking = startX <= EDGE_WIDTH;
+        triggered = false;
+    }, { passive: true });
+
+    document.addEventListener('touchmove', (event) => {
+        if (!tracking || triggered || event.touches.length !== 1) return;
+        const dx = event.touches[0].clientX - startX;
+        const dy = event.touches[0].clientY - startY;
+        if (Math.abs(dy) > VERTICAL_TOLERANCE || dx < 0) {
+            tracking = false;
+            return;
+        }
+        if (dx >= SWIPE_DISTANCE && dx > Math.abs(dy) * 1.35) {
+            triggered = true;
+            tracking = false;
+            if (typeof showPositions === 'function') showPositions();
+        }
+    }, { passive: true });
+
+    document.addEventListener('touchend', () => { tracking = false; }, { passive: true });
+    document.addEventListener('touchcancel', () => { tracking = false; }, { passive: true });
+})();
