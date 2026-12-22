@@ -127,6 +127,95 @@ function presidentPanelOpenAnnouncement() {
     openAnnouncementModal();
 }
 
+// ================= RESEARCH STATE DAY (President-only) =================
+// Shared switch stored in theme_settings so every visitor sees the same D2/D5 buffs.
+const RESEARCH_DAY_MODES = {
+    standard: {
+        d2Title: 'Vice President D2 (Tuesday)',
+        d2Buff: 'Buff: +20% Research Speed',
+        d5Title: 'Vice President D5 (Friday)',
+        d5Buff: 'Buff: +10% Construction & Research Speed'
+    },
+    alternate: {
+        d2Title: 'Vice President D2 (Tuesday)',
+        d2Buff: 'Buff: +10% Construction & Research Speed',
+        d5Title: 'Vice President D5 (Friday)',
+        d5Buff: 'Buff: +20% Research Speed'
+    }
+};
+let currentResearchDayMode = 'standard';
+let researchDayModeLoaded = false;
+
+function renderResearchDayMode() {
+    const mode = RESEARCH_DAY_MODES[currentResearchDayMode] || RESEARCH_DAY_MODES.standard;
+    const d2Title = document.getElementById('research-day-d2-title');
+    const d2Buff = document.getElementById('research-day-d2-buff');
+    const d5Title = document.getElementById('research-day-d5-title');
+    const d5Buff = document.getElementById('research-day-d5-buff');
+    if (d2Title) d2Title.textContent = mode.d2Title;
+    if (d2Buff) d2Buff.textContent = mode.d2Buff;
+    if (d5Title) d5Title.textContent = mode.d5Title;
+    if (d5Buff) d5Buff.textContent = mode.d5Buff;
+}
+
+async function loadResearchDayMode() {
+    const client = getSupabase();
+    if (!client) return;
+    try {
+        const { data, error } = await client.from('theme_settings')
+            .select('research_day_mode').eq('id', 'main').maybeSingle();
+        if (error) throw error;
+        currentResearchDayMode = data?.research_day_mode === 'alternate' ? 'alternate' : 'standard';
+        researchDayModeLoaded = true;
+        renderResearchDayMode();
+    } catch (err) {
+        console.error('Failed to load Research State Day setting:', err);
+    }
+}
+
+async function presidentPanelToggleResearchDay() {
+    if (!isAdmin) return;
+    const client = getSupabase();
+    if (!client) return;
+    const button = document.getElementById('president-panel-research-day-btn');
+    if (!researchDayModeLoaded) await loadResearchDayMode();
+    const nextMode = currentResearchDayMode === 'standard' ? 'alternate' : 'standard';
+    setButtonBusy(button, true, 'Updating...');
+    try {
+        const { error } = await client.from('theme_settings').upsert({
+            id: 'main',
+            research_day_mode: nextMode,
+            updated_at: new Date().toISOString()
+        }, { onConflict: 'id' });
+        if (error) throw error;
+        currentResearchDayMode = nextMode;
+        researchDayModeLoaded = true;
+        renderResearchDayMode();
+        showToast('Research State Day updated for everyone.', 'success');
+    } catch (err) {
+        console.error('Failed to update Research State Day:', err);
+        showToast('Failed to update Research State Day.', 'error');
+    } finally {
+        setButtonBusy(button, false);
+    }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    loadResearchDayMode();
+    const client = getSupabase();
+    if (client) {
+        client.channel('research_state_day_changes')
+            .on('postgres_changes', { event: '*', schema: 'public', table: 'theme_settings' }, (payload) => {
+                const mode = payload.new?.research_day_mode;
+                if (mode === 'standard' || mode === 'alternate') {
+                    currentResearchDayMode = mode;
+                    researchDayModeLoaded = true;
+                    renderResearchDayMode();
+                }
+            }).subscribe();
+    }
+});
+
 // ================= ANNOUNCEMENT (President-only) =================
 // Broadcasts a push notification to every player device that currently has
 // notifications enabled — unlike the per-reservation pushes in
