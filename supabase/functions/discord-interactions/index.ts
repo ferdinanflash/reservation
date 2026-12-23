@@ -22,7 +22,6 @@ const BATCH_DELAY_MS = 1200;
 const REDEEM_JOB_BATCH_SIZE = 5;
 const REDEEM_JOB_TIME_BUDGET_MS = 75_000;
 const REDEEM_WORKER_DISPATCH_ATTEMPTS = 5;
-const MAX_ALLIANCE_FIDS = 100;
 const MAX_TIMEOUT_RETRIES = 2;
 const REDEEM_REQUEST_TIMEOUT_MS = 20_000;
 
@@ -159,6 +158,7 @@ async function loadPlayerNickname(fid: string): Promise<string> {
 async function loadAllianceMembers(alliance: string) {
     const { url, anonKey } = supabaseConfig();
     const members: Array<{ fid: string; nickname: string }> = [];
+    const seenFids = new Set<string>();
     const pageSize = 1000;
 
     for (let offset = 0; ; offset += pageSize) {
@@ -187,15 +187,17 @@ async function loadAllianceMembers(alliance: string) {
         for (const row of rows) {
             const fid = String(row?.game_id ?? "").trim();
             if (!/^[0-9]{4,20}$/.test(fid)) continue;
-            if (!members.some((member) => member.fid === fid)) {
+            if (!seenFids.has(fid)) {
+                seenFids.add(fid);
                 members.push({ fid, nickname: String(row?.nickname ?? "").trim() });
             }
         }
 
-        if (rows.length < pageSize || members.length >= MAX_ALLIANCE_FIDS) break;
+        // Continue through every PostgREST page; alliance rosters are not capped at 100.
+        if (rows.length < pageSize) break;
     }
 
-    return members.slice(0, MAX_ALLIANCE_FIDS);
+    return members;
 }
 
 function upstreamData(result: any) {
@@ -672,8 +674,9 @@ async function processRedeemJob(jobId: string) {
 
     const applicationId = String(job.application_id ?? "");
     const interactionToken = String(job.interaction_token ?? "");
-    const members = Array.isArray(job.members) ? job.members as RedeemMember[] : [];
+    let members = Array.isArray(job.members) ? job.members as RedeemMember[] : [];
     const results = Array.isArray(job.results) ? job.results as RedeemRow[] : [];
+    const retryRound = Number(job.retry_round ?? 0);
     let nextIndex = Number(job.next_index ?? 0);
     let retryAt: Date | null = null;
     let pauseForRateLimit = false;
@@ -770,19 +773,34 @@ async function processRedeemJob(jobId: string) {
         }
 
         const complete = nextIndex >= members.length;
+        const failedForAutoRetry = complete && retryRound < 1
+            ? results.filter((row) => row.kind === "error" || row.kind === "timeout")
+            : [];
+        const shouldAutoRetry = failedForAutoRetry.length > 0;
+        const nextMembers = shouldAutoRetry
+            ? failedForAutoRetry.map((row) => ({ fid: row.fid, nickname: String(row.nickname ?? "") }))
+            : members;
+
         await redeemJobDb(
             "discord_redeem_jobs?id=eq." + encodeURIComponent(jobId) + "&lock_token=eq." + encodeURIComponent(lockToken),
             {
                 method: "PATCH",
                 headers: { Prefer: "return=minimal" },
                 body: JSON.stringify({
+                    ...(shouldAutoRetry ? {
+                        members: nextMembers,
+                        total: nextMembers.length,
+                        next_index: 0,
+                        retry_round: retryRound + 1,
+                        note: [String(job.note ?? ""), `🔁 Automatic retry: ${nextMembers.length} failed player(s), one additional pass.`].filter(Boolean).join("\n"),
+                    } : {}),
                     results,
-                    next_index: nextIndex,
-                    status: complete ? "completed" : "queued",
+                    next_index: shouldAutoRetry ? 0 : nextIndex,
+                    status: complete && !shouldAutoRetry ? "completed" : "queued",
                     lock_token: null,
                     locked_until: null,
-                    interaction_token: complete ? null : interactionToken,
-                    completed_at: complete ? new Date().toISOString() : null,
+                    interaction_token: complete && !shouldAutoRetry ? null : interactionToken,
+                    completed_at: complete && !shouldAutoRetry ? new Date().toISOString() : null,
                     last_error: null,
                     next_run_at: retryAt?.toISOString() ?? new Date().toISOString(),
                     updated_at: new Date().toISOString(),
@@ -791,11 +809,20 @@ async function processRedeemJob(jobId: string) {
         );
 
         const interaction = { application_id: applicationId, token: interactionToken };
-        if (complete) {
+        if (complete && !shouldAutoRetry) {
             await publishResults(interaction, String(job.heading ?? "REDEEM"), results, String(job.note ?? ""), String(job.code ?? ""));
         } else {
             try {
-                await publishProgress(interaction, String(job.heading ?? "REDEEM"), String(job.code ?? ""), results, members.length);
+                const progressRows = shouldAutoRetry
+                    ? failedForAutoRetry
+                    : results.filter((row) => members.some((member) => member.fid === row.fid));
+                await publishProgress(
+                    interaction,
+                    String(job.heading ?? "REDEEM"),
+                    String(job.code ?? ""),
+                    progressRows,
+                    shouldAutoRetry ? nextMembers.length : members.length,
+                );
             } catch (error) {
                 // A Discord progress edit must never prevent the next durable step.
                 console.warn("[discord-interactions] redeem progress update failed", {
@@ -854,8 +881,8 @@ function helpMessage() {
         "🤖 **3475 DISCORD BOT — HELP**", "",
         "**/redeem single** — Redeem a gift code for one player.",
         "Options: `fid` (4–20 digit Player ID) and `code`.", "",
-        "**/redeem alliance** — Redeem a gift code for players in an alliance.",
-        "Options: `alliance` (ARX, IDN, ZXC, VNX, CAT) and `code`. Limited to 100 players per run.", "",
+        "**/redeem alliance** — Redeem a gift code for every player in an alliance (paginated; no 100-player cap).",
+        "Options: `alliance` (ARX, IDN, ZXC, VNX, CAT) and `code`. Failed and timed-out players receive one automatic retry pass.", "",
         "**/subscribe alliance** — Subscribe this channel to Reservation notifications for the selected alliance.",
         "**/unsubscribe alliance** — Stop Reservation notifications for the selected alliance in this channel.",
         "Requires **Manage Channels** or **Administrator**. The bot needs View Channel and Send Messages.", "",
