@@ -624,8 +624,7 @@ async function startRedeem(interaction: any) {
         return;
     }
 
-    const truncated = subcommand === "alliance" && members.length >= MAX_ALLIANCE_FIDS;
-    const note = truncated ? `⚠️ The roster is limited to ${MAX_ALLIANCE_FIDS} members per run.` : "";
+    const note = "";
     const jobs = await redeemJobDb("discord_redeem_jobs", {
         method: "POST",
         headers: { Prefer: "return=representation" },
