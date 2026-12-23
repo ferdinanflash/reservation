@@ -18,7 +18,7 @@
 // stale-while-revalidate fetch handler below self-heals that), but it's what
 // throws away old cache namespaces on activate() and gives every user a
 // clean slate immediately instead of waiting for a background revalidation.
-const CACHE_VERSION = '2026-12-22-schedule-back-button-only';
+const CACHE_VERSION = '2026-12-23-whatsnew-discord-redeem-retry-unlimited-ids';
 const CACHE_NAME = `svs-${CACHE_VERSION}`;
 
 // Compact offline essentials whose version lives in the filename. Large seasonal
