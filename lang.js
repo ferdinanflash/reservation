@@ -5435,6 +5435,21 @@
     };
     Object.keys(whatsNew29Translations).forEach((language) => Object.assign(TRANSLATIONS[language], whatsNew29Translations[language]));
 
+    // Re-apply the latest release date after older What's New translation blocks.
+    const latestWhatsNewDates = {
+        en: "Last Update: 23 Dec 2026",
+        id: "Terakhir diperbarui: 23 Des 2026",
+        cn: "最后更新：2026年12月23日",
+        ph: "Huling update: 23 Dis 2026",
+        th: "อัปเดตล่าสุด: 23 ธ.ค. 2026",
+        it: "Ultimo aggiornamento: 23 dic 2026",
+        ru: "Последнее обновление: 23 дек 2026",
+        fr: "Dernière mise à jour : 23 déc. 2026"
+    };
+    Object.keys(latestWhatsNewDates).forEach((language) => {
+        TRANSLATIONS[language].whatsnew_date = latestWhatsNewDates[language];
+    });
+
     // Expose globally so app modules / common.js / inline HTML can use them.
     window.t = t;
     window.getLang = getLang;
