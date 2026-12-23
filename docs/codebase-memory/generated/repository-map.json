@@ -207,9 +207,9 @@
   ],
   "generated_inventory": {
     "generator_version": 1,
-    "file_count": 129,
+    "file_count": 130,
     "digest_algorithm": "sha256",
-    "content_digest": "6ab261e5149a1d71ca29844605df96d1fd4a0486fae8eae2edeca99d9215d8e1",
+    "content_digest": "1d4f1fdcd70a819f65233316e97776e52b94dca23d2e7e4513a01aa4e8f0ec6b",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -509,7 +509,7 @@
       },
       {
         "path": "supabase/functions/discord-interactions/index.ts",
-        "sha256": "4c11fcaee5242c90162c9885258493392e718328f082c8688a9af0f5d175cbb7"
+        "sha256": "188473dee5cbdf5c32b3b55469718f93c6c264f566c8f18e8af4c32dfd0790fa"
       },
       {
         "path": "supabase/functions/discord-message-poller/index.ts",
@@ -578,6 +578,10 @@
       {
         "path": "supabase/migrations/20261127000000_add_mie_svs_record_admin_access.sql",
         "sha256": "578badfc4922ae77db332631df16b2896480bb6660e76e76008475c22db236ae"
+      },
+      {
+        "path": "supabase/migrations/20261223133000_add_discord_redeem_retry_round.sql",
+        "sha256": "e68226c04670d793765b2fbd734e6b8747e71d30fc2fe82e9d32fa0f7abdd472"
       },
       {
         "path": "supabase_migration_additional_time_slots.sql",
