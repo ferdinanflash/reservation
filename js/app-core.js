@@ -145,7 +145,7 @@ const POSITION_CONFIG = {
     'Vice President D1': { shortLabel: 'VP D1', hiddenFields: ['res', 'train', 'shard'] },
     'Vice President D2': { shortLabel: 'VP D2', hiddenFields: ['fc', 'rfc', 'const', 'train'] },
     'Minister of Education D4': { shortLabel: 'Edu D4', hiddenFields: ['fc', 'rfc', 'const', 'res', 'shard'] },
-    'Vice President D5': { shortLabel: 'VP D5', hiddenFields: ['train', 'shard'] }
+    'Vice President D5': { shortLabel: 'VP D5', hiddenFields: ['train'] }
 };
 
 function getPositionConfig(positionName) {
