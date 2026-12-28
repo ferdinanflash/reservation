@@ -201,7 +201,7 @@
 		}
 		</script>
 
-		<link rel="stylesheet" href="style.css?v=186">
+		<link rel="stylesheet" href="style.css?v=187">
 
 					<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0" defer=""></script>
 		<script src="common.js?v=20" defer=""></script>
@@ -1008,6 +1008,7 @@
 						</div>
 					</li>
 				</ul>
+				<button type="button" class="whatsnew-show-more" aria-expanded="false" onclick="var list=this.previousElementSibling;var expanded=list.classList.toggle('expanded');this.textContent=expanded?'Show Less':'Show More';this.setAttribute('aria-expanded',String(expanded));">Show More</button>
 				<div class="form-actions">
 					<button type="button" class="btn-back modal-action-btn" onclick="closeWhatsNewModal()" data-i18n="btn_close">Close</button>
 				</div>
