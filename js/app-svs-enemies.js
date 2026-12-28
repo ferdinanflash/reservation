@@ -911,6 +911,8 @@
                 date,
                 wonPrep: !!m['won-prep'],
                 wonCastle: !!m['won-castle'],
+                prepStatus: m['prep-status'] ?? (m['won-prep'] ? 'won' : null),
+                castleStatus: m['castle-status'] ?? (m['won-castle'] ? 'won' : null),
                 hadMatch: m['had-svs-match'] !== false,
                 opp: Number(m['opposition-state']) || null
             };
@@ -931,23 +933,22 @@
         return Array.from(set).sort((a, b) => (a < b ? 1 : a > b ? -1 : 0));
     }
 
-    function resultBadge(won) {
-        if (won) {
-            return `<span class="svs-en-result is-win">${esc(tr('svs_enemies_record_win', 'Win'))}</span>`;
+    function resultBadge(status) {
+        if (status === 'won' || status === 'held') {
+            return `<span class="svs-en-result is-win">${esc(status === 'held' ? tr('svs_enemies_record_held', 'Held') : tr('svs_enemies_record_win', 'Win'))}</span>`;
         }
-        return `<span class="svs-en-result is-loss">${esc(tr('svs_enemies_record_loss', 'Loss'))}</span>`;
+        if (status === 'lost') return `<span class="svs-en-result is-loss">${esc(tr('svs_enemies_record_loss', 'Loss'))}</span>`;
+        return `<span class="svs-en-result">${esc(tr('svs_enemies_record_pending', 'Pending'))}</span>`;
     }
 
     function matrixCellHtml(match) {
-        if (!match) {
-            return `<span class="svs-en-matrix-empty">${esc(tr('svs_enemies_record_no_data', 'No Data'))}</span>`;
-        }
-        const prep = match.wonPrep
-            ? `<span class="svs-en-matrix-line is-win">${esc(tr('svs_enemies_record_prep', 'Prep'))}: ${esc(tr('svs_enemies_record_yes', 'Yes'))}</span>`
-            : `<span class="svs-en-matrix-line is-loss">${esc(tr('svs_enemies_record_prep', 'Prep'))}: ${esc(tr('svs_enemies_record_no', 'No'))}</span>`;
-        const castle = match.wonCastle
-            ? `<span class="svs-en-matrix-line is-win">${esc(tr('svs_enemies_record_castle', 'Castle'))}: ${esc(tr('svs_enemies_record_yes', 'Yes'))}</span>`
-            : `<span class="svs-en-matrix-line is-loss">${esc(tr('svs_enemies_record_castle', 'Castle'))}: ${esc(tr('svs_enemies_record_no', 'No'))}</span>`;
+        if (!match) return `<span class="svs-en-matrix-empty">${esc(tr('svs_enemies_record_no_data', 'No Data'))}</span>`;
+        const prep = match.prepStatus == null
+            ? `<span class="svs-en-matrix-line">${esc(tr('svs_enemies_record_prep', 'Prep'))}: ${esc(tr('svs_enemies_record_pending', 'Pending'))}</span>`
+            : `<span class="svs-en-matrix-line ${match.wonPrep ? 'is-win' : 'is-loss'}">${esc(tr('svs_enemies_record_prep', 'Prep'))}: ${esc(match.wonPrep ? tr('svs_enemies_record_yes', 'Yes') : tr('svs_enemies_record_no', 'No'))}</span>`;
+        const castle = match.castleStatus == null
+            ? `<span class="svs-en-matrix-line">${esc(tr('svs_enemies_record_castle', 'Castle'))}: ${esc(tr('svs_enemies_record_pending', 'Pending'))}</span>`
+            : `<span class="svs-en-matrix-line ${match.wonCastle ? 'is-win' : 'is-loss'}">${esc(tr('svs_enemies_record_castle', 'Castle'))}: ${esc(match.castleStatus === 'held' ? tr('svs_enemies_record_held', 'Held') : match.wonCastle ? tr('svs_enemies_record_yes', 'Yes') : tr('svs_enemies_record_no', 'No'))}</span>`;
         const opp = match.opp != null
             ? `<span class="svs-en-matrix-line">${esc(tr('svs_enemies_record_opp', 'Opposition'))}: ${match.opp}</span>`
             : '';
@@ -1103,16 +1104,16 @@
         let prepW = 0, prepL = 0, casW = 0, casL = 0;
         rows.forEach((r) => {
             if (!r.hadMatch) return;
-            if (r.wonPrep) prepW++; else prepL++;
-            if (r.wonCastle) casW++; else casL++;
+            if (r.prepStatus === 'won') prepW++; else if (r.prepStatus === 'lost') prepL++;
+            if (r.castleStatus === 'won' || r.castleStatus === 'held') casW++; else if (r.castleStatus === 'lost') casL++;
         });
         const body = rows.map((r) => {
             const opp = r.opp != null ? String(r.opp) : '—';
             return `<tr>
                 <td>${esc(r.date)}</td>
                 <td class="st-num">${esc(opp)}</td>
-                <td>${resultBadge(r.wonPrep)}</td>
-                <td>${resultBadge(r.wonCastle)}</td>
+                <td>${resultBadge(r.prepStatus)}</td>
+                <td>${resultBadge(r.castleStatus)}</td>
             </tr>`;
         }).join('');
         return `
