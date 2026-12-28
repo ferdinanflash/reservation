@@ -22,7 +22,7 @@
 			//
 			// >>> Bump APP_BUILD every time you deploy a fix. <<<
 			// ============================================================
-			var APP_BUILD = '2026-12-23-02';
+			var APP_BUILD = '2026-12-28-svs-guide-01';
 
 			var isAppleSafari = /^((?!chrome|android|crios|fxios|edg).)*safari/i.test(navigator.userAgent);
 			if (!isAppleSafari) return; // Chrome/Android already pick up ?v= fine
@@ -210,7 +210,7 @@
 					<script src="js/app-auth.js?v=57" defer=""></script>
 					<script src="js/app-discord.js?v=7" defer=""></script>
 					<script src="js/app-notes.js?v=45" defer=""></script>
-					<script src="js/app-schedule.js?v=64" defer=""></script>
+					<script src="js/app-schedule.js?v=65" defer=""></script>
 					<script src="js/app-applications.js?v=59" defer=""></script>
 					<script src="js/app-waiting.js?v=53" defer=""></script>
 					<script src="js/app-bulk.js?v=3" defer=""></script>
@@ -609,6 +609,7 @@
 							<span class="arrow">&gt;</span>
 						</button>
 					</div>
+					<button type="button" class="btn-apply btn-svs-guide" onclick="openSvSGuideModal()">📖 SvS Guide</button>
 				</div>
 			</section>
 
@@ -667,7 +668,16 @@
 		</nav>
 
 
-		<!-- Modal Daftar Menunggu -->
+<!-- Modal SvS Guide -->
+		<div id="svs-guide-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="svs-guide-title" onclick="if(event.target===this) closeSvSGuideModal()">
+			<div class="modal-content svs-guide-modal-content">
+				<button type="button" class="close-modal" onclick="closeSvSGuideModal()" aria-label="Close">&times;</button>
+				<h2 id="svs-guide-title" class="modal-heading-center">SvS Guide</h2>
+				<img src="images/1798473882836.jpg" alt="SvS Guide" class="svs-guide-image">
+			</div>
+		</div>
+
+				<!-- Modal Daftar Menunggu -->
 		<div id="waiting-modal" class="modal hidden">
 			<div class="modal-content">
 				<button type="button" class="close-modal" onclick="closeModal()" aria-label="Close" data-i18n-aria-label="btn_close">&times;</button>
