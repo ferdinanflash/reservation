@@ -210,7 +210,7 @@
     "generator_version": 1,
     "file_count": 131,
     "digest_algorithm": "sha256",
-    "content_digest": "ef959f33f4c901122d3b802d5f7b032a60ce278aa456b217f38f9e1662143635",
+    "content_digest": "790e2c1cf0a743e55f219d0e46e9800fde73976b13f5ba461c7e006b43d4491e",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -394,7 +394,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "7e07a251ec0446e9101962a0bfa7f7bf2747ba58bbc71c8e3a1b8f0364f88be4"
+        "sha256": "5b78bb02f8160ed6c648ac2405b92672cb351f245d30b91f705e0a46ed1e2361"
       },
       {
         "path": "js/app-applications.js",
@@ -478,7 +478,7 @@
       },
       {
         "path": "style.css",
-        "sha256": "57dcd0d07c02573287463eace4ac246ea7d990091ccd9fae90e1b1f9c856cd48"
+        "sha256": "f253d7db97e55f5360470204b08c083f454246d7ac008ce3f2f37f7df5758090"
       },
       {
         "path": "supabase/functions/_shared/discord-permissions.test.ts",
