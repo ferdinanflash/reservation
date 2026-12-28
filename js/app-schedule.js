@@ -20,6 +20,7 @@ function closeSvSGuideModal() {
 }
 
 function showMinisterReservationMenu() {
+    document.getElementById('dashboard-welcome')?.classList.add('hidden');
     document.getElementById('main-menu-view').classList.add('hidden');
     const enemies = document.getElementById('svs-enemies-view');
     if (enemies) enemies.classList.add('hidden');
@@ -39,6 +40,7 @@ function showMainMenu() {
     });
 
     document.getElementById('main-menu-view')?.classList.remove('hidden');
+    document.getElementById('dashboard-welcome')?.classList.remove('hidden');
 }
 
 function showSchedule(positionName) {
