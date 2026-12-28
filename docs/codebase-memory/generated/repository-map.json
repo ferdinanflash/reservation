@@ -210,7 +210,7 @@
     "generator_version": 1,
     "file_count": 131,
     "digest_algorithm": "sha256",
-    "content_digest": "774aa5b125048d1a30fbe1d414b727e5a90fc2183691edf0f7e9b5e7330cb381",
+    "content_digest": "db9f61d648e795608b6adc5b0926ff1c37d953107efd371ed4695df4f63f4386",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -394,7 +394,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "5b78bb02f8160ed6c648ac2405b92672cb351f245d30b91f705e0a46ed1e2361"
+        "sha256": "4251fe636d18987485228c2e7ba9efe580d24560b8bc9fc35ca39fe1184dad56"
       },
       {
         "path": "js/app-applications.js",
@@ -430,7 +430,7 @@
       },
       {
         "path": "js/app-schedule.js",
-        "sha256": "b1ab03be916442b8067f11a0fbaa7abba7198246bacf2ddfd050df526ecd3c3c"
+        "sha256": "be454bda7ed44940b207c1d1281dc56d6f641844e4a502e35779e00170c34eb5"
       },
       {
         "path": "js/app-svs-enemies.js",
