@@ -1002,9 +1002,14 @@
                 const row = {
                     wonPrep: !!m['won-prep'],
                     wonCastle: !!m['won-castle'],
+                    prepStatus: m['prep-status'] ?? (m['won-prep'] ? 'won' : null),
+                    castleStatus: m['castle-status'] ?? (m['won-castle'] ? 'won' : null),
                     opp: Number(m['opposition-state']) || null
                 };
-                const cls = (row.wonPrep || row.wonCastle) ? ' has-win' : ' has-loss';
+                const hasResult = row.prepStatus === 'won' || row.prepStatus === 'lost'
+                    || row.castleStatus === 'won' || row.castleStatus === 'lost' || row.castleStatus === 'held';
+                const cls = (row.wonPrep || row.wonCastle || row.prepStatus === 'won' || row.castleStatus === 'won' || row.castleStatus === 'held')
+                    ? ' has-win' : (hasResult ? ' has-loss' : '');
                 return `<td class="svs-en-matrix-cell${cls}">${matrixCellHtml(row)}</td>`;
             }).join('');
             return `<tr>
