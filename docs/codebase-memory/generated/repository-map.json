@@ -80,6 +80,7 @@
     "supabase/functions/redeem-giftcode/index.ts",
     "supabase/functions/send-announcement/index.ts",
     "supabase/functions/send-push-notification/index.ts",
+    "supabase/functions/wos-svs-history/index.ts",
     "supabase/functions/wosatlas-states/index.ts"
   ],
   "database_tables_observed": [
@@ -207,9 +208,9 @@
   ],
   "generated_inventory": {
     "generator_version": 1,
-    "file_count": 130,
+    "file_count": 131,
     "digest_algorithm": "sha256",
-    "content_digest": "0b33f810a309d38aeea10a13eb54d6074391c5dee6417dc1c11a0c14cde7b2e6",
+    "content_digest": "3c1c732830896e089a5113857a3b0a970f793393a416c4147fc5842dd77247f8",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -437,7 +438,7 @@
       },
       {
         "path": "js/app-svs-record.js",
-        "sha256": "ee3792c35fa682650e1df68e67c4b5616d4dd9696631976bb8e55f85214a04f4"
+        "sha256": "ed0c0a20cc452150efbf58921941b8631e83e2cf7669901e0d20735781084787"
       },
       {
         "path": "js/app-waiting.js",
@@ -449,7 +450,7 @@
       },
       {
         "path": "lang.js",
-        "sha256": "12d6268dc7e9f7eb3a1b05908cc5baa76a8e525d2225edd64391eeaa9dd8d748"
+        "sha256": "335e5e8702c4d2bd5f1c0c4c412fc61749be5c8f4d018e58d61a18cdef4fc446"
       },
       {
         "path": "live/index.html",
@@ -530,6 +531,10 @@
       {
         "path": "supabase/functions/send-push-notification/index.ts",
         "sha256": "6dc17f3a3cb62366104ab22de3421abe770e337c544fae7206db1d6b235905cf"
+      },
+      {
+        "path": "supabase/functions/wos-svs-history/index.ts",
+        "sha256": "e50e99c9dedf39ebaedc13015929f347f59dabf5bb42f6b7af6cbb2dabfe97c7"
       },
       {
         "path": "supabase/functions/wosatlas-states/index.ts",
