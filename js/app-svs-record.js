@@ -50,7 +50,8 @@
     const d=new Date(value);
     return Number.isNaN(d.getTime())?dateLabel(value):d.toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
   }
-  function historyStatus(value){
+  function historyStatus(value,kind){
+    if(value==null&&kind==='prep') return '<span class="svs-en-result">—</span>';
     if(value==='won') return '<span class="svs-en-result is-win">'+esc(tr('svsr_win'))+'</span>';
     if(value==='lost') return '<span class="svs-en-result is-loss">'+esc(tr('svsr_loss'))+'</span>';
     if(value==='held') return '<span class="svs-en-result is-win">'+esc(tr('svsr_held'))+'</span>';
@@ -83,7 +84,7 @@
       const days=Array.isArray(r.prep_days)?r.prep_days.map(d=>'D'+esc(d.day)+': '+fmt(d.state_score)+' / '+fmt(d.opponent_score)).join(' · '):'';
       const score=r.prep_score==null?'—':fmt(r.prep_score);
       const oppScore=r.opponent_prep_score==null?'—':fmt(r.opponent_prep_score);
-      return '<tr><td>'+esc(r.season==null?'—':r.season)+'</td><td>'+esc(historyDateLabel(r.date))+'</td><td class="st-num">'+(r.opponent?'S'+esc(r.opponent):'—')+'</td><td>'+historyStatus(r.prep)+'<small class="svsr-history-score">'+score+' / '+oppScore+'</small></td><td>'+historyStatus(r.castle)+'</td></tr>'+
+      return '<tr><td>'+esc(r.season==null?'—':r.season)+'</td><td>'+esc(historyDateLabel(r.date))+'</td><td class="st-num">'+(r.opponent?'S'+esc(r.opponent):'—')+'</td><td>'+historyStatus(r.prep,'prep')+'<small class="svsr-history-score">'+score+' / '+oppScore+'</small></td><td>'+historyStatus(r.castle,'castle')+'</td></tr>'+
         (days?'<tr class="svsr-history-days"><td colspan="5">'+esc(tr('svsr_day_scores'))+': '+days+'</td></tr>':'');
     }).join('');
     host.innerHTML='<div class="svs-en-record-summary"><span>'+esc(tr('svsr_prep'))+': <strong class="svs-en-win-text">'+prepW+'</strong>–<strong class="svs-en-loss-text">'+prepL+'</strong></span><span>'+esc(tr('svsr_battle'))+': '+esc(tr('svsr_win'))+' <strong class="svs-en-win-text">'+castleW+'</strong> · '+esc(tr('svsr_held'))+' <strong>'+castleH+'</strong> · '+esc(tr('svsr_loss'))+' <strong class="svs-en-loss-text">'+castleL+'</strong></span><span>'+esc(tr('svsr_matches'))+': <strong>'+state3475History.length+'</strong></span><span>'+esc(tr('svsr_pending'))+': <strong>'+pending+'</strong></span></div><div class="svs-en-table-wrap"><table class="svs-en-table"><thead><tr><th>'+esc(tr('svsr_season'))+'</th><th>'+esc(tr('svsr_date'))+'</th><th class="st-num">'+esc(tr('svsr_opponent'))+'</th><th>'+esc(tr('svsr_prep_score'))+'</th><th>'+esc(tr('svsr_battle'))+'</th></tr></thead><tbody>'+body+'</tbody></table></div>';
