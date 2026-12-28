@@ -6,7 +6,7 @@ const CACHE_MS = 5 * 60 * 1000;
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Headers": "authorization, apikey, content-type, x-client-info",
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
+  "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
 };
 const jsonHeaders = { ...corsHeaders, "Content-Type": "application/json", "Cache-Control": "no-store" };
 let cachedAt = 0;
@@ -16,12 +16,14 @@ function reply(status: number, body: Record<string, unknown>, extra: Record<stri
 }
 Deno.serve(async (req: Request) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: corsHeaders });
-  if (req.method !== "POST") return reply(405, { error: "POST only" });
+  if (req.method !== "GET" && req.method !== "POST") return reply(405, { error: "GET or POST only" });
   let body: Record<string, unknown> = {};
-  try {
-    const parsed = await req.json();
-    if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) body = parsed;
-  } catch { return reply(400, { error: "Invalid JSON body" }); }
+  if (req.method === "POST") {
+    try {
+      const parsed = await req.json();
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) body = parsed;
+    } catch { return reply(400, { error: "Invalid JSON body" }); }
+  }
   if (Number(body.stateId ?? STATE_ID) !== STATE_ID) {
     return reply(400, { error: "This history endpoint is restricted to State 3475." });
   }
