@@ -3,7 +3,7 @@
   "generated_mode": "typescript-compiler-ast-static-analysis",
   "note": "Static analysis only. Dynamic dispatch, computed names, runtime injection, framework behavior and indirect API URLs may not be resolved. Cross-file classic-script matches are candidates unless the symbol is unique.",
   "source_files": 34,
-  "function_count": 511,
+  "function_count": 513,
   "import_count": 13,
   "call_edge_count": 1447,
   "edges": [
@@ -4827,147 +4827,133 @@
       "from": "js/app-schedule.js#loadApplications",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 142,
+      "line": 152,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#loadApplications",
       "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 177,
+      "line": 187,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#loadApplications",
       "to": "js/app-extras.js#loadAllianceTagsForReservations",
       "kind": "call",
-      "line": 170,
+      "line": 180,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#loadApplications",
       "to": "js/app-schedule.js#renderLoadingState",
       "kind": "call",
-      "line": 152,
+      "line": 162,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#loadApplications",
       "to": "js/app-schedule.js#renderTimeSlots",
       "kind": "call",
-      "line": 185,
+      "line": 195,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#loadApplications",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 177,
+      "line": 187,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderLoadingState",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 193,
+      "line": 203,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "common.js#capZalgo",
       "kind": "call",
-      "line": 257,
+      "line": 267,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "common.js#escapeHtml",
       "kind": "call",
-      "line": 257,
+      "line": 267,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "common.js#escapeHtml",
       "kind": "call",
-      "line": 258,
+      "line": 268,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "common.js#escapeHtml",
       "kind": "call",
-      "line": 258,
+      "line": 268,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "common.js#nicknameHtml",
       "kind": "call",
-      "line": 257,
+      "line": 267,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "js/app-core.js#actionIconHtml",
       "kind": "call",
-      "line": 240,
+      "line": 250,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "js/app-core.js#actionIconHtml",
       "kind": "call",
-      "line": 261,
+      "line": 271,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "js/app-core.js#actionLabelClass",
       "kind": "call",
-      "line": 240,
+      "line": 250,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "js/app-core.js#actionLabelClass",
       "kind": "call",
-      "line": 261,
+      "line": 271,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "js/app-core.js#furnaceIconHtml",
       "kind": "call",
-      "line": 257,
+      "line": 267,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "js/app-extras.js#allianceTextTagHtml",
       "kind": "call",
-      "line": 257,
+      "line": 267,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 222,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 240,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-schedule.js#renderTimeSlots",
-      "to": "lang.js#t",
-      "kind": "call",
-      "line": 240,
+      "line": 232,
       "confidence": "static-name-match"
     },
     {
@@ -4981,84 +4967,98 @@
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 255,
+      "line": 250,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 256,
+      "line": 260,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 257,
+      "line": 265,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 261,
+      "line": 266,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 261,
+      "line": 267,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 262,
+      "line": 271,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 264,
+      "line": 271,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#renderTimeSlots",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 268,
+      "line": 272,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 274,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-schedule.js#renderTimeSlots",
+      "to": "lang.js#t",
+      "kind": "call",
+      "line": 278,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#requestApplicationsReload",
       "to": "js/app-schedule.js#isSchedulePageOpen",
       "kind": "call",
-      "line": 133,
+      "line": 143,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#showSchedule",
       "to": "js/app-core.js#checkReservationStatus",
       "kind": "call",
-      "line": 43,
+      "line": 53,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#showSchedule",
       "to": "js/app-schedule.js#detectAndSetTimezone",
       "kind": "call",
-      "line": 41,
+      "line": 51,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-schedule.js#showSchedule",
       "to": "lang.js#translatePositionName",
       "kind": "call",
-      "line": 40,
+      "line": 50,
       "confidence": "static-name-match"
     },
     {
@@ -11895,73 +11895,87 @@
       "kind": "function"
     },
     {
+      "id": "js/app-schedule.js#closeSvSGuideModal",
+      "name": "closeSvSGuideModal",
+      "file": "js/app-schedule.js",
+      "line": 17,
+      "kind": "function"
+    },
+    {
       "id": "js/app-schedule.js#detectAndSetTimezone",
       "name": "detectAndSetTimezone",
       "file": "js/app-schedule.js",
-      "line": 48,
+      "line": 58,
       "kind": "function"
     },
     {
       "id": "js/app-schedule.js#isSchedulePageOpen",
       "name": "isSchedulePageOpen",
       "file": "js/app-schedule.js",
-      "line": 127,
+      "line": 137,
       "kind": "function"
     },
     {
       "id": "js/app-schedule.js#loadApplications",
       "name": "loadApplications",
       "file": "js/app-schedule.js",
-      "line": 141,
+      "line": 151,
+      "kind": "function"
+    },
+    {
+      "id": "js/app-schedule.js#openSvSGuideModal",
+      "name": "openSvSGuideModal",
+      "file": "js/app-schedule.js",
+      "line": 12,
       "kind": "function"
     },
     {
       "id": "js/app-schedule.js#renderLoadingState",
       "name": "renderLoadingState",
       "file": "js/app-schedule.js",
-      "line": 190,
+      "line": 200,
       "kind": "function"
     },
     {
       "id": "js/app-schedule.js#renderTimeSlots",
       "name": "renderTimeSlots",
       "file": "js/app-schedule.js",
-      "line": 196,
+      "line": 206,
       "kind": "function"
     },
     {
       "id": "js/app-schedule.js#requestApplicationsReload",
       "name": "requestApplicationsReload",
       "file": "js/app-schedule.js",
-      "line": 132,
+      "line": 142,
       "kind": "function"
     },
     {
       "id": "js/app-schedule.js#showMainMenu",
       "name": "showMainMenu",
       "file": "js/app-schedule.js",
-      "line": 20,
+      "line": 30,
       "kind": "function"
     },
     {
       "id": "js/app-schedule.js#showMinisterReservationMenu",
       "name": "showMinisterReservationMenu",
       "file": "js/app-schedule.js",
-      "line": 12,
+      "line": 22,
       "kind": "function"
     },
     {
       "id": "js/app-schedule.js#showPositions",
       "name": "showPositions",
       "file": "js/app-schedule.js",
-      "line": 108,
+      "line": 118,
       "kind": "function"
     },
     {
       "id": "js/app-schedule.js#showSchedule",
       "name": "showSchedule",
       "file": "js/app-schedule.js",
-      "line": 34,
+      "line": 44,
       "kind": "function"
     },
     {
@@ -13816,7 +13830,7 @@
       "id": "sw.js#getVersionedAssetUrls",
       "name": "getVersionedAssetUrls",
       "file": "sw.js",
-      "line": 80,
+      "line": 81,
       "kind": "function"
     }
   ],
@@ -13945,7 +13959,7 @@
       "kind": "supabase-table",
       "value": "reservation_slots",
       "function": "js/app-schedule.js#loadApplications",
-      "line": 158
+      "line": 168
     },
     {
       "kind": "supabase-table",
@@ -14021,5 +14035,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "bd26a644b799f3f9a88d7c0e78a563ce3a0292d7d3f0340ad2b75ebbb8da712c"
+  "source_digest": "1459764ba540ca3db67037d40612232217dc22c390301f27476b46762753d26c"
 }

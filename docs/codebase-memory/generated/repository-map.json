@@ -210,7 +210,7 @@
     "generator_version": 1,
     "file_count": 131,
     "digest_algorithm": "sha256",
-    "content_digest": "e59b25ed906820423262413e68ad81604ef8a74608ad209799fda10505d6ad66",
+    "content_digest": "ef959f33f4c901122d3b802d5f7b032a60ce278aa456b217f38f9e1662143635",
     "files": [
       {
         "path": ".github/workflows/codebase-memory-mcp.yml",
@@ -394,7 +394,7 @@
       },
       {
         "path": "index.html",
-        "sha256": "87e736e1c871bc78b5c1a04e5ca6c7f44813acd922664d0fa717870260f2db9e"
+        "sha256": "7e07a251ec0446e9101962a0bfa7f7bf2747ba58bbc71c8e3a1b8f0364f88be4"
       },
       {
         "path": "js/app-applications.js",
@@ -430,7 +430,7 @@
       },
       {
         "path": "js/app-schedule.js",
-        "sha256": "91be6f5e440c662e3aeea699e8d023ad85a6d05e22208f0210795e9322d03ee8"
+        "sha256": "b1ab03be916442b8067f11a0fbaa7abba7198246bacf2ddfd050df526ecd3c3c"
       },
       {
         "path": "js/app-svs-enemies.js",
@@ -478,7 +478,7 @@
       },
       {
         "path": "style.css",
-        "sha256": "d2487832e5dbe7a0eb0b186b7cabda865b069836b9be875da35972c22720ffa7"
+        "sha256": "57dcd0d07c02573287463eace4ac246ea7d990091ccd9fae90e1b1f9c856cd48"
       },
       {
         "path": "supabase/functions/_shared/discord-permissions.test.ts",
@@ -670,7 +670,7 @@
       },
       {
         "path": "sw.js",
-        "sha256": "ec098f1c90f38cfd9c1c30f8633bb5fb4063e858e352b171d6fee9b1f7911745"
+        "sha256": "09c6fc169600c02317f6633c6aedef0444e333e23c2d34ce3dd224fa8de01838"
       },
       {
         "path": "tools/codebase-memory-mcp/README.md",
