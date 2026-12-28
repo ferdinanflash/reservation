@@ -10160,3 +10160,5 @@ body.newyear-theme .site-footer .footer-section .guild-name.fire-text {
 .ny-greeting { display: none; font-size: 1.25rem; color: #ffd36a; }
 .ny-countdown.is-done .ny-title, .ny-countdown.is-done .ny-grid { display: none; }
 .ny-countdown.is-done .ny-greeting { display: block; }
+
+.svsr-history-score{display:block;margin-top:4px;font-size:.68rem;color:#9aa9bf;font-variant-numeric:tabular-nums}.svsr-history-days td{font-size:.68rem;color:#9aa9bf;padding-top:2px!important;padding-bottom:8px!important;white-space:normal}
