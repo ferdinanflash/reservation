@@ -10210,16 +10210,10 @@ body.newyear-theme .site-footer .footer-section .guild-name.fire-text {
 
 
 /* SvS Guide button and image modal */
-@property --svs-border-angle {
-    syntax: "<angle>";
-    inherits: false;
-    initial-value: 0deg;
-}
-@keyframes svsBorderRotate {
-    to { --svs-border-angle: 360deg; }
-}
 .btn-svs-guide {
-    --svs-border-angle: 0deg;
+    --c1: #22d3ee;
+    --c2: #a5f3fc;
+    --nav-ang: 0deg;
     display: flex;
     width: 100%;
     min-height: 54px;
@@ -10238,21 +10232,28 @@ body.newyear-theme .site-footer .footer-section .guild-name.fire-text {
     cursor: pointer;
     background:
         linear-gradient(#171a22, #171a22) padding-box,
-        conic-gradient(from var(--svs-border-angle),
-            #f59e0b, #fff7cc, #b45309, #fde68a, #ffffff, #f59e0b) border-box;
-    box-shadow: 0 0 14px rgba(245,158,11,.24), 0 5px 14px rgba(0,0,0,.28);
-    animation: svsBorderRotate 4s linear infinite;
+        conic-gradient(from var(--nav-ang),
+            transparent 0deg 215deg,
+            var(--c1) 285deg,
+            var(--c2) 340deg,
+            #ffffff 358deg,
+            transparent 360deg) border-box,
+        linear-gradient(135deg,
+            color-mix(in srgb, var(--c1) 35%, transparent),
+            color-mix(in srgb, var(--c2) 20%, transparent)) border-box;
+    background-color: transparent;
+    box-shadow: 0 0 14px color-mix(in srgb, var(--c1) 26%, transparent), 0 5px 14px rgba(0,0,0,.28);
+    animation: navBorderRun 12s linear infinite;
     transition: translate .2s ease, scale .2s ease, box-shadow .2s ease;
 }
 @media (hover: hover) and (pointer: fine) {
     .btn-svs-guide:hover,
     .btn-svs-guide:focus-visible {
-        translate: 0 -3px;
-        box-shadow: 0 0 22px rgba(245,158,11,.48), 0 7px 18px rgba(0,0,0,.32);
+        box-shadow: 0 0 20px color-mix(in srgb, var(--c1) 42%, transparent), 0 7px 18px rgba(0,0,0,.32);
     }
 }
 .btn-svs-guide:active { scale: .97; translate: 0 0; }
-.btn-svs-guide:focus-visible { outline: 2px solid #fde68a; outline-offset: 3px; }
+.btn-svs-guide:focus-visible { outline: 2px solid var(--c2); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) {
     .btn-svs-guide { animation: none; transition: box-shadow .2s ease; }
     .btn-svs-guide:hover, .btn-svs-guide:active { translate: none; scale: 1; }
