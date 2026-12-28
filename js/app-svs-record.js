@@ -13,7 +13,17 @@
   let state3475History = [];
   let historyLoading = false;
   let channel = null;
-  const tr = (key) => typeof t === 'function' ? t(key) : key;
+  const SVSR_FALLBACK_LABELS = {
+    svsr_season: 'Season',
+    svsr_prep_score: 'Prep score / Opponent',
+    svsr_held: 'Held',
+    svsr_pending: 'Pending',
+    svsr_day_scores: 'Daily scores'
+  };
+  const tr = (key) => {
+    const value = typeof t === 'function' ? t(key) : key;
+    return value && value !== key ? value : (SVSR_FALLBACK_LABELS[key] || key);
+  };
   const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const fmt = (v) => Number(v || 0).toLocaleString();
   const signed = (v) => Number(v || 0) > 0 ? '+' + fmt(v) : Number(v || 0) < 0 ? '−' + fmt(Math.abs(v)) : '0';
