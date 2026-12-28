@@ -10210,11 +10210,16 @@ body.newyear-theme .site-footer .footer-section .guild-name.fire-text {
 
 
 /* SvS Guide button and image modal */
+@property --svs-border-angle {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 0deg;
+}
+@keyframes svsBorderRotate {
+    to { --svs-border-angle: 360deg; }
+}
 .btn-svs-guide {
-    --c1: #f59e0b;
-    --c2: #fde68a;
-    --ring: 32%;
-    --shine: -30%;
+    --svs-border-angle: 0deg;
     display: flex;
     width: 100%;
     min-height: 54px;
@@ -10224,7 +10229,7 @@ body.newyear-theme .site-footer .footer-section .guild-name.fire-text {
     gap: 10px;
     margin-top: 14px;
     padding: 15px 20px;
-    border: 1.5px solid transparent;
+    border: 2px solid transparent;
     border-radius: 12px;
     color: #fff4d6;
     font-size: 1rem;
@@ -10233,30 +10238,21 @@ body.newyear-theme .site-footer .footer-section .guild-name.fire-text {
     cursor: pointer;
     background:
         linear-gradient(#171a22, #171a22) padding-box,
-        linear-gradient(135deg,
-            transparent calc(var(--shine) - 15%),
-            color-mix(in srgb, var(--c2) 60%, transparent) calc(var(--shine) - 5%),
-            #ffffff var(--shine),
-            color-mix(in srgb, var(--c2) 60%, transparent) calc(var(--shine) + 5%),
-            transparent calc(var(--shine) + 15%)) border-box,
-        linear-gradient(135deg,
-            color-mix(in srgb, var(--c1) var(--ring), transparent),
-            color-mix(in srgb, var(--c2) calc(var(--ring) * 0.6), transparent),
-            color-mix(in srgb, var(--c1) var(--ring), transparent)) border-box;
-    box-shadow: 0 0 14px color-mix(in srgb, var(--c1) 26%, transparent), 0 5px 14px rgba(0,0,0,.28);
-    animation: navShine 5s ease-in-out infinite;
-    transition: translate .2s ease, scale .2s ease, box-shadow .2s ease, --ring .2s ease;
+        conic-gradient(from var(--svs-border-angle),
+            #f59e0b, #fff7cc, #b45309, #fde68a, #ffffff, #f59e0b) border-box;
+    box-shadow: 0 0 14px rgba(245,158,11,.24), 0 5px 14px rgba(0,0,0,.28);
+    animation: svsBorderRotate 4s linear infinite;
+    transition: translate .2s ease, scale .2s ease, box-shadow .2s ease;
 }
 @media (hover: hover) and (pointer: fine) {
     .btn-svs-guide:hover,
     .btn-svs-guide:focus-visible {
-        --ring: 85%;
         translate: 0 -3px;
-        box-shadow: 0 0 20px color-mix(in srgb, var(--c1) 42%, transparent), 0 7px 18px rgba(0,0,0,.32);
+        box-shadow: 0 0 22px rgba(245,158,11,.48), 0 7px 18px rgba(0,0,0,.32);
     }
 }
 .btn-svs-guide:active { scale: .97; translate: 0 0; }
-.btn-svs-guide:focus-visible { outline: 2px solid var(--c2); outline-offset: 3px; }
+.btn-svs-guide:focus-visible { outline: 2px solid #fde68a; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) {
     .btn-svs-guide { animation: none; transition: box-shadow .2s ease; }
     .btn-svs-guide:hover, .btn-svs-guide:active { translate: none; scale: 1; }
