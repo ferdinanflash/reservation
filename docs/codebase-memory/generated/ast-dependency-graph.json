@@ -5,7 +5,7 @@
   "source_files": 34,
   "function_count": 510,
   "import_count": 13,
-  "call_edge_count": 1446,
+  "call_edge_count": 1452,
   "edges": [
     {
       "from": "common.js#<top-level>",
@@ -5065,49 +5065,49 @@
       "from": "js/app-svs-enemies.js#applyMenuLabel",
       "to": "js/app-svs-enemies.js#menuLabelText",
       "kind": "call",
-      "line": 192,
+      "line": 189,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#applyMenuLabel",
       "to": "js/app-svs-enemies.js#menuLabelText",
       "kind": "call",
-      "line": 198,
+      "line": 195,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#applyMenuLabel",
       "to": "js/app-svs-enemies.js#normalizeMenuLabel",
       "kind": "call",
-      "line": 190,
+      "line": 187,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#applyMenuLabel",
       "to": "js/app-svs-enemies.js#tr",
       "kind": "call",
-      "line": 201,
+      "line": 198,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#applyMenuLabel",
       "to": "js/app-svs-enemies.js#tr",
       "kind": "call",
-      "line": 202,
+      "line": 199,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#enrichKingName",
       "to": "js/app-svs-enemies.js#pickNameFromPlayerList",
       "kind": "call",
-      "line": 380,
+      "line": 377,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#enrichKingName",
       "to": "js/app-svs-enemies.js#resolvePlayerName",
       "kind": "call",
-      "line": 381,
+      "line": 378,
       "confidence": "static-name-match"
     },
     {
@@ -5149,84 +5149,84 @@
       "from": "js/app-svs-enemies.js#fetchDetailCache",
       "to": "js/app-svs-enemies.js#readCacheRow",
       "kind": "call",
-      "line": 596,
+      "line": 593,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#fetchDetailCache",
       "to": "js/app-svs-enemies.js#readCacheRow",
       "kind": "call",
-      "line": 607,
+      "line": 604,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#fetchDetailCache",
       "to": "js/app-svs-enemies.js#readCacheRow",
       "kind": "call",
-      "line": 615,
+      "line": 612,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#fetchDetailCache",
       "to": "js/app-svs-enemies.js#requestCacheRefresh",
       "kind": "call",
-      "line": 602,
+      "line": 599,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#fetchDetailCache",
       "to": "js/app-svs-enemies.js#requestCacheRefresh",
       "kind": "call",
-      "line": 614,
+      "line": 611,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#fetchDetailCache",
       "to": "js/app-svs-enemies.js#sleep",
       "kind": "call",
-      "line": 603,
+      "line": 600,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#fetchDetailDirect",
       "to": "js/app-svs-enemies.js#fetchJson",
       "kind": "call",
-      "line": 409,
+      "line": 406,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#fetchDetailDirect",
       "to": "js/app-svs-enemies.js#resolvePlayerName",
       "kind": "call",
-      "line": 473,
+      "line": 470,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#fetchDetailDirect",
       "to": "js/app-svs-enemies.js#runQueue",
       "kind": "call",
-      "line": 444,
+      "line": 441,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#fetchDetailProxy",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 495,
+      "line": 492,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#fetchPlayersProxy",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 622,
+      "line": 619,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#getStateRecordRows",
       "to": "js/app-svs-enemies.js#getStateMatchMap",
       "kind": "call",
-      "line": 903,
+      "line": 902,
       "confidence": "static-name-match"
     },
     {
@@ -5261,7 +5261,7 @@
       "from": "js/app-svs-enemies.js#isRetriableDetailFailure",
       "to": "js/app-svs-enemies.js#detailLooksOk",
       "kind": "call",
-      "line": 798,
+      "line": 795,
       "confidence": "static-name-match"
     },
     {
@@ -5289,196 +5289,196 @@
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "js/app-svs-enemies.js#enrichKingName",
       "kind": "call",
-      "line": 713,
+      "line": 710,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "js/app-svs-enemies.js#fetchDetailCache",
       "kind": "call",
-      "line": 654,
+      "line": 651,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "js/app-svs-enemies.js#fetchDetailDirect",
       "kind": "call",
-      "line": 673,
+      "line": 670,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "js/app-svs-enemies.js#fetchDetailDirect",
       "kind": "call",
-      "line": 681,
+      "line": 678,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "js/app-svs-enemies.js#fetchDetailProxy",
       "kind": "call",
-      "line": 668,
+      "line": 665,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "js/app-svs-enemies.js#fetchDetailProxy",
       "kind": "call",
-      "line": 685,
+      "line": 682,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "js/app-svs-enemies.js#fetchPlayersProxy",
       "kind": "call",
-      "line": 699,
+      "line": 696,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "js/app-svs-enemies.js#loadStale",
       "kind": "call",
-      "line": 737,
+      "line": 734,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "js/app-svs-enemies.js#normalizeDetailData",
       "kind": "call",
-      "line": 656,
+      "line": 653,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "js/app-svs-enemies.js#saveStale",
       "kind": "call",
-      "line": 720,
+      "line": 717,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "js/app-svs-enemies.js#tr",
       "kind": "call",
-      "line": 744,
+      "line": 741,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 718,
+      "line": 715,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetail",
       "to": "lang.js#t",
       "kind": "call",
-      "line": 726,
+      "line": 723,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetailWithRetry",
       "to": "js/app-svs-enemies.js#detailLooksOk",
       "kind": "call",
-      "line": 816,
+      "line": 813,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetailWithRetry",
       "to": "js/app-svs-enemies.js#detailLooksOk",
       "kind": "call",
-      "line": 825,
+      "line": 822,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetailWithRetry",
       "to": "js/app-svs-enemies.js#isRetriableDetailFailure",
       "kind": "call",
-      "line": 826,
+      "line": 823,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetailWithRetry",
       "to": "js/app-svs-enemies.js#loadDetail",
       "kind": "call",
-      "line": 823,
+      "line": 820,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetailWithRetry",
       "to": "js/app-svs-enemies.js#onAttempt",
       "kind": "call",
+      "line": 818,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-enemies.js#loadDetailWithRetry",
+      "to": "js/app-svs-enemies.js#shouldStop",
+      "kind": "call",
+      "line": 808,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-enemies.js#loadDetailWithRetry",
+      "to": "js/app-svs-enemies.js#shouldStop",
+      "kind": "call",
       "line": 821,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-enemies.js#loadDetailWithRetry",
-      "to": "js/app-svs-enemies.js#shouldStop",
-      "kind": "call",
-      "line": 811,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-enemies.js#loadDetailWithRetry",
-      "to": "js/app-svs-enemies.js#shouldStop",
-      "kind": "call",
-      "line": 824,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadDetailWithRetry",
       "to": "js/app-svs-enemies.js#sleep",
       "kind": "call",
-      "line": 831,
+      "line": 828,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadKidsFromDb",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 213,
+      "line": 210,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadKidsFromDb",
       "to": "js/app-svs-enemies.js#applyMenuLabel",
       "kind": "call",
-      "line": 226,
+      "line": 223,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadKidsFromDb",
       "to": "js/app-svs-enemies.js#parseKids",
       "kind": "call",
-      "line": 224,
+      "line": 221,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadKidsFromDb",
       "to": "js/app-svs-enemies.js#saveMenuLabelLocal",
       "kind": "call",
-      "line": 227,
+      "line": 224,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadKidsFromLocal",
       "to": "js/app-svs-enemies.js#parseKids",
       "kind": "call",
-      "line": 151,
+      "line": 148,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#loadMenuLabelLocal",
       "to": "js/app-svs-enemies.js#normalizeMenuLabel",
       "kind": "call",
-      "line": 169,
+      "line": 166,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#matrixCellHtml",
       "to": "js/app-svs-enemies.js#esc",
       "kind": "call",
-      "line": 944,
+      "line": 945,
       "confidence": "static-name-match"
     },
     {
@@ -5548,7 +5548,7 @@
       "from": "js/app-svs-enemies.js#matrixCellHtml",
       "to": "js/app-svs-enemies.js#tr",
       "kind": "call",
-      "line": 944,
+      "line": 945,
       "confidence": "static-name-match"
     },
     {
@@ -5583,6 +5583,13 @@
       "from": "js/app-svs-enemies.js#matrixCellHtml",
       "to": "js/app-svs-enemies.js#tr",
       "kind": "call",
+      "line": 948,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-enemies.js#matrixCellHtml",
+      "to": "js/app-svs-enemies.js#tr",
+      "kind": "call",
       "line": 950,
       "confidence": "static-name-match"
     },
@@ -5591,6 +5598,20 @@
       "to": "js/app-svs-enemies.js#tr",
       "kind": "call",
       "line": 950,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-enemies.js#matrixCellHtml",
+      "to": "js/app-svs-enemies.js#tr",
+      "kind": "call",
+      "line": 951,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-enemies.js#matrixCellHtml",
+      "to": "js/app-svs-enemies.js#tr",
+      "kind": "call",
+      "line": 951,
       "confidence": "static-name-match"
     },
     {
@@ -5618,21 +5639,21 @@
       "from": "js/app-svs-enemies.js#menuLabelText",
       "to": "js/app-svs-enemies.js#normalizeMenuLabel",
       "kind": "call",
-      "line": 182,
+      "line": 179,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#menuLabelText",
       "to": "js/app-svs-enemies.js#tr",
       "kind": "call",
-      "line": 184,
+      "line": 181,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#menuLabelText",
       "to": "js/app-svs-enemies.js#tr",
       "kind": "call",
-      "line": 186,
+      "line": 183,
       "confidence": "static-name-match"
     },
     {
@@ -5716,7 +5737,7 @@
       "from": "js/app-svs-enemies.js#readCacheRow",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 565,
+      "line": 562,
       "confidence": "static-name-match"
     },
     {
@@ -5751,56 +5772,56 @@
       "from": "js/app-svs-enemies.js#refreshKidsConfig",
       "to": "js/app-svs-enemies.js#applyMenuLabel",
       "kind": "call",
-      "line": 280,
+      "line": 277,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#refreshKidsConfig",
       "to": "js/app-svs-enemies.js#applyMenuLabel",
       "kind": "call",
-      "line": 282,
+      "line": 279,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#refreshKidsConfig",
       "to": "js/app-svs-enemies.js#applyMenuLabel",
       "kind": "call",
-      "line": 284,
+      "line": 281,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#refreshKidsConfig",
       "to": "js/app-svs-enemies.js#loadKidsFromDb",
       "kind": "call",
-      "line": 271,
+      "line": 268,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#refreshKidsConfig",
       "to": "js/app-svs-enemies.js#loadKidsFromLocal",
       "kind": "call",
-      "line": 276,
+      "line": 273,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#refreshKidsConfig",
       "to": "js/app-svs-enemies.js#loadMenuLabelLocal",
       "kind": "call",
-      "line": 280,
+      "line": 277,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#refreshKidsConfig",
       "to": "js/app-svs-enemies.js#loadMenuLabelLocal",
       "kind": "call",
-      "line": 284,
+      "line": 281,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#refreshKidsConfig",
       "to": "js/app-svs-enemies.js#saveKidsLocal",
       "kind": "call",
-      "line": 274,
+      "line": 271,
       "confidence": "static-name-match"
     },
     {
@@ -6878,63 +6899,84 @@
       "from": "js/app-svs-enemies.js#requestCacheRefresh",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 579,
+      "line": 576,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#resolvePlayerName",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 349,
+      "line": 346,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#resolvePlayerName",
       "to": "js/app-svs-enemies.js#fetchJson",
       "kind": "call",
-      "line": 337,
+      "line": 334,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#resolvePlayerName",
       "to": "js/app-svs-enemies.js#playerPayloadName",
       "kind": "call",
-      "line": 341,
+      "line": 338,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#resolvePlayerName",
       "to": "js/app-svs-enemies.js#playerPayloadName",
       "kind": "call",
-      "line": 356,
+      "line": 353,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#resultBadge",
       "to": "js/app-svs-enemies.js#esc",
       "kind": "call",
-      "line": 937,
+      "line": 938,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#resultBadge",
       "to": "js/app-svs-enemies.js#esc",
       "kind": "call",
-      "line": 939,
+      "line": 940,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-enemies.js#resultBadge",
+      "to": "js/app-svs-enemies.js#esc",
+      "kind": "call",
+      "line": 941,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#resultBadge",
       "to": "js/app-svs-enemies.js#tr",
       "kind": "call",
-      "line": 937,
+      "line": 938,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#resultBadge",
       "to": "js/app-svs-enemies.js#tr",
       "kind": "call",
-      "line": 939,
+      "line": 938,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-enemies.js#resultBadge",
+      "to": "js/app-svs-enemies.js#tr",
+      "kind": "call",
+      "line": 940,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-enemies.js#resultBadge",
+      "to": "js/app-svs-enemies.js#tr",
+      "kind": "call",
+      "line": 941,
       "confidence": "static-name-match"
     },
     {
@@ -6962,70 +7004,70 @@
       "from": "js/app-svs-enemies.js#runOne",
       "to": "js/app-svs-enemies.js#onProgress",
       "kind": "call",
-      "line": 109,
+      "line": 106,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#runOne",
       "to": "js/app-svs-enemies.js#shouldStop",
       "kind": "call",
-      "line": 111,
+      "line": 108,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#runOne",
       "to": "js/app-svs-enemies.js#shouldStop",
       "kind": "call",
-      "line": 99,
+      "line": 96,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#runOne",
       "to": "js/app-svs-enemies.js#sleep",
       "kind": "call",
-      "line": 115,
+      "line": 112,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#saveKidsLocal",
       "to": "js/app-svs-enemies.js#kidsToString",
       "kind": "call",
-      "line": 159,
+      "line": 156,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#saveKidsToDb",
       "to": "common.js#getSupabase",
       "kind": "call",
-      "line": 237,
+      "line": 234,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#saveKidsToDb",
       "to": "js/app-svs-enemies.js#kidsToString",
       "kind": "call",
-      "line": 241,
+      "line": 238,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#saveKidsToDb",
       "to": "js/app-svs-enemies.js#kidsToString",
       "kind": "call",
-      "line": 259,
+      "line": 256,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#saveKidsToDb",
       "to": "js/app-svs-enemies.js#normalizeMenuLabel",
       "kind": "call",
-      "line": 244,
+      "line": 241,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-enemies.js#saveMenuLabelLocal",
       "to": "js/app-svs-enemies.js#normalizeMenuLabel",
       "kind": "call",
-      "line": 177,
+      "line": 174,
       "confidence": "static-name-match"
     },
     {
@@ -11968,7 +12010,7 @@
       "id": "js/app-svs-enemies.js#applyMenuLabel",
       "name": "applyMenuLabel",
       "file": "js/app-svs-enemies.js",
-      "line": 189,
+      "line": 186,
       "kind": "function"
     },
     {
@@ -11989,21 +12031,21 @@
       "id": "js/app-svs-enemies.js#collectDatesForEnemyKids",
       "name": "collectDatesForEnemyKids",
       "file": "js/app-svs-enemies.js",
-      "line": 924,
+      "line": 925,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#detailLooksOk",
       "name": "detailLooksOk",
       "file": "js/app-svs-enemies.js",
-      "line": 770,
+      "line": 767,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#enrichKingName",
       "name": "enrichKingName",
       "file": "js/app-svs-enemies.js",
-      "line": 364,
+      "line": 361,
       "kind": "function"
     },
     {
@@ -12038,70 +12080,70 @@
       "id": "js/app-svs-enemies.js#fetchDetailCache",
       "name": "fetchDetailCache",
       "file": "js/app-svs-enemies.js",
-      "line": 594,
+      "line": 591,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#fetchDetailDirect",
       "name": "fetchDetailDirect",
       "file": "js/app-svs-enemies.js",
-      "line": 405,
+      "line": 402,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#fetchDetailProxy",
       "name": "fetchDetailProxy",
       "file": "js/app-svs-enemies.js",
-      "line": 494,
+      "line": 491,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#fetchJson",
       "name": "fetchJson",
       "file": "js/app-svs-enemies.js",
-      "line": 294,
+      "line": 291,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#fetchPlayersProxy",
       "name": "fetchPlayersProxy",
       "file": "js/app-svs-enemies.js",
-      "line": 621,
+      "line": 618,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#fmtCompact",
       "name": "fmtCompact",
       "file": "js/app-svs-enemies.js",
-      "line": 61,
+      "line": 58,
       "kind": "function-expression"
     },
     {
       "id": "js/app-svs-enemies.js#fmtFull",
       "name": "fmtFull",
       "file": "js/app-svs-enemies.js",
-      "line": 62,
+      "line": 59,
       "kind": "function-expression"
     },
     {
       "id": "js/app-svs-enemies.js#getEnemyKids",
       "name": "getEnemyKids",
       "file": "js/app-svs-enemies.js",
-      "line": 289,
+      "line": 286,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#getStateMatchMap",
       "name": "getStateMatchMap",
       "file": "js/app-svs-enemies.js",
-      "line": 897,
+      "line": 896,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#getStateRecordRows",
       "name": "getStateRecordRows",
       "file": "js/app-svs-enemies.js",
-      "line": 902,
+      "line": 901,
       "kind": "function"
     },
     {
@@ -12122,14 +12164,14 @@
       "id": "js/app-svs-enemies.js#isRetriableDetailFailure",
       "name": "isRetriableDetailFailure",
       "file": "js/app-svs-enemies.js",
-      "line": 788,
+      "line": 785,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#kidsToString",
       "name": "kidsToString",
       "file": "js/app-svs-enemies.js",
-      "line": 145,
+      "line": 142,
       "kind": "function"
     },
     {
@@ -12143,56 +12185,56 @@
       "id": "js/app-svs-enemies.js#loadDetail",
       "name": "loadDetail",
       "file": "js/app-svs-enemies.js",
-      "line": 638,
+      "line": 635,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#loadDetailWithRetry",
       "name": "loadDetailWithRetry",
       "file": "js/app-svs-enemies.js",
-      "line": 802,
+      "line": 799,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#loadKidsFromDb",
       "name": "loadKidsFromDb",
       "file": "js/app-svs-enemies.js",
-      "line": 212,
+      "line": 209,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#loadKidsFromLocal",
       "name": "loadKidsFromLocal",
       "file": "js/app-svs-enemies.js",
-      "line": 149,
+      "line": 146,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#loadMenuLabelLocal",
       "name": "loadMenuLabelLocal",
       "file": "js/app-svs-enemies.js",
-      "line": 167,
+      "line": 164,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#loadStale",
       "name": "loadStale",
       "file": "js/app-svs-enemies.js",
-      "line": 763,
+      "line": 760,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#loadSvSHistory",
       "name": "loadSvSHistory",
       "file": "js/app-svs-enemies.js",
-      "line": 838,
+      "line": 835,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#mapAllianceRow",
       "name": "mapAllianceRow",
       "file": "js/app-svs-enemies.js",
-      "line": 391,
+      "line": 388,
       "kind": "function"
     },
     {
@@ -12206,28 +12248,28 @@
       "id": "js/app-svs-enemies.js#matrixCellHtml",
       "name": "matrixCellHtml",
       "file": "js/app-svs-enemies.js",
-      "line": 942,
+      "line": 944,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#menuLabelText",
       "name": "menuLabelText",
       "file": "js/app-svs-enemies.js",
-      "line": 181,
+      "line": 178,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#normalizeDetailData",
       "name": "normalizeDetailData",
       "file": "js/app-svs-enemies.js",
-      "line": 550,
+      "line": 547,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#normalizeMenuLabel",
       "name": "normalizeMenuLabel",
       "file": "js/app-svs-enemies.js",
-      "line": 163,
+      "line": 160,
       "kind": "function"
     },
     {
@@ -12262,28 +12304,28 @@
       "id": "js/app-svs-enemies.js#parseKids",
       "name": "parseKids",
       "file": "js/app-svs-enemies.js",
-      "line": 125,
+      "line": 122,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#pickNameFromPlayerList",
       "name": "pickNameFromPlayerList",
       "file": "js/app-svs-enemies.js",
-      "line": 312,
+      "line": 309,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#playerPayloadName",
       "name": "playerPayloadName",
       "file": "js/app-svs-enemies.js",
-      "line": 325,
+      "line": 322,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#readCacheRow",
       "name": "readCacheRow",
       "file": "js/app-svs-enemies.js",
-      "line": 564,
+      "line": 561,
       "kind": "function"
     },
     {
@@ -12304,7 +12346,7 @@
       "id": "js/app-svs-enemies.js#refreshKidsConfig",
       "name": "refreshKidsConfig",
       "file": "js/app-svs-enemies.js",
-      "line": 270,
+      "line": 267,
       "kind": "function"
     },
     {
@@ -12353,21 +12395,21 @@
       "id": "js/app-svs-enemies.js#requestCacheRefresh",
       "name": "requestCacheRefresh",
       "file": "js/app-svs-enemies.js",
-      "line": 578,
+      "line": 575,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#resolvePlayerName",
       "name": "resolvePlayerName",
       "file": "js/app-svs-enemies.js",
-      "line": 331,
+      "line": 328,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#resultBadge",
       "name": "resultBadge",
       "file": "js/app-svs-enemies.js",
-      "line": 935,
+      "line": 936,
       "kind": "function"
     },
     {
@@ -12381,42 +12423,42 @@
       "id": "js/app-svs-enemies.js#runOne",
       "name": "runOne",
       "file": "js/app-svs-enemies.js",
-      "line": 97,
+      "line": 94,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#runQueue",
       "name": "runQueue",
       "file": "js/app-svs-enemies.js",
-      "line": 86,
+      "line": 83,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#saveKidsLocal",
       "name": "saveKidsLocal",
       "file": "js/app-svs-enemies.js",
-      "line": 157,
+      "line": 154,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#saveKidsToDb",
       "name": "saveKidsToDb",
       "file": "js/app-svs-enemies.js",
-      "line": 236,
+      "line": 233,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#saveMenuLabelLocal",
       "name": "saveMenuLabelLocal",
       "file": "js/app-svs-enemies.js",
-      "line": 175,
+      "line": 172,
       "kind": "function"
     },
     {
       "id": "js/app-svs-enemies.js#saveStale",
       "name": "saveStale",
       "file": "js/app-svs-enemies.js",
-      "line": 754,
+      "line": 751,
       "kind": "function"
     },
     {
@@ -12458,7 +12500,7 @@
       "id": "js/app-svs-enemies.js#sleep",
       "name": "sleep",
       "file": "js/app-svs-enemies.js",
-      "line": 81,
+      "line": 78,
       "kind": "function"
     },
     {
@@ -13599,7 +13641,7 @@
       "id": "supabase/functions/wos-svs-history/index.ts#reply",
       "name": "reply",
       "file": "supabase/functions/wos-svs-history/index.ts",
-      "line": 14,
+      "line": 13,
       "kind": "function"
     },
     {
@@ -13943,25 +13985,25 @@
       "kind": "supabase-table",
       "value": "svs_enemies_settings",
       "function": "js/app-svs-enemies.js#loadKidsFromDb",
-      "line": 217
+      "line": 214
     },
     {
       "kind": "supabase-table",
       "value": "svs_enemies_settings",
       "function": "js/app-svs-enemies.js#saveKidsToDb",
-      "line": 246
+      "line": 243
     },
     {
       "kind": "supabase-table",
       "value": "svs_enemies_settings",
       "function": "js/app-svs-enemies.js#saveKidsToDb",
-      "line": 255
+      "line": 252
     },
     {
       "kind": "supabase-table",
       "value": "svs_enemy_cache",
       "function": "js/app-svs-enemies.js#readCacheRow",
-      "line": 567
+      "line": 564
     },
     {
       "kind": "supabase-table",
@@ -14007,5 +14049,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "72cddc7a4b30ca2172e75e72d419ddeab1ab20ad8f291bbd73061e75bee7aac8"
+  "source_digest": "44ac13925b58eddd74c53eab370748907456f14950c479ecfea2bb1074526f66"
 }
