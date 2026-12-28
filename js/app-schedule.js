@@ -9,6 +9,16 @@
 // Part of the app script, split out of the old single script.js.
 // Load order matters: see the <script> tags in index.html.
 
+function openSvSGuideModal() {
+    const modal = document.getElementById('svs-guide-modal');
+    if (modal) modal.classList.remove('hidden');
+}
+
+function closeSvSGuideModal() {
+    const modal = document.getElementById('svs-guide-modal');
+    if (modal) modal.classList.add('hidden');
+}
+
 function showMinisterReservationMenu() {
     document.getElementById('main-menu-view').classList.add('hidden');
     const enemies = document.getElementById('svs-enemies-view');
