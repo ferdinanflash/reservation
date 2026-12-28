@@ -47,12 +47,9 @@
         retryMax: 6,
         retryBaseMs: 800,
         retryMaxMs: 8000,
-        // SvS match history (wosnerds open data, states 3001–4000)
-        historyUrls: [
-            'https://data.wosnerds.com/data/svs-history/svs-history-3001-3500.json',
-            'https://data.wosnerds.com/data/svs-history/svs-history-3501-4000.json'
-        ],
-        historyCacheMs: 30 * 60 * 1000
+        // Official Whiteout Stats SvS history, fetched through the server-side Supabase proxy.
+        historyFunction: 'wos-svs-history',
+        historyCacheMs: 5 * 60 * 1000
     };
 
     const nfCompact = new Intl.NumberFormat(undefined, { notation: 'compact', maximumFractionDigits: 1 });
@@ -834,57 +831,59 @@
     }
 
 
-    // ---------- SvS Record (match history) ----------
+    // ---------- SvS Record (official Whiteout Stats API) ----------
     async function loadSvSHistory() {
-        if (S.history && Date.now() - S.historyFetchedAt < CFG.historyCacheMs) {
-            return S.history;
-        }
+        if (S.history && Date.now() - S.historyFetchedAt < CFG.historyCacheMs) return S.history;
         if (S.historyLoading) return S.historyLoading;
         S.historyLoading = (async () => {
             try {
-                const results = await Promise.allSettled(CFG.historyUrls.map(async (url) => {
-                    const res = await fetch(url, {
-                        headers: { accept: 'application/json, text/plain, */*' },
-                        credentials: 'omit',
-                        mode: 'cors'
-                    });
-                    if (!res.ok) throw new Error('http-' + res.status + ' (' + url + ')');
-                    const json = await res.json();
-                    return (json && json['svs-data-per-state']) || json || {};
-                }));
-
-                const maps = results
-                    .filter((result) => result.status === 'fulfilled')
-                    .map((result) => result.value);
-                if (!maps.length) {
-                    const failed = results.find((result) => result.status === 'rejected');
-                    throw (failed && failed.reason) || new Error('history-fetch-failed');
+                const client = typeof getSupabase === 'function' ? getSupabase() : null;
+                if (!client) throw new Error('Supabase client unavailable');
+                const kids = getEnemyKids().map(Number).filter((kid) => Number.isInteger(kid) && kid >= 1000 && kid <= 10000);
+                if (!kids.length) {
+                    S.history = {};
+                    S.historyFetchedAt = Date.now();
+                    S.historyError = null;
+                    return S.history;
                 }
-
-                // Merge by State ID, then by match date. If a State exists in both
-                // files, records from the later dataset take precedence on duplicates.
-                const merged = {};
-                maps.forEach((map) => {
-                    Object.keys(map || {}).forEach((kid) => {
-                        const records = map[kid];
-                        if (!records || typeof records !== 'object') return;
-                        merged[kid] = Object.assign({}, merged[kid] || {}, records);
+                const results = await Promise.allSettled(kids.map(async (kid) => {
+                    const { data, error } = await client.functions.invoke(CFG.historyFunction, { body: { stateId: kid } });
+                    if (error) throw error;
+                    const payload = data && data.data ? data.data : data;
+                    if (!payload || !Array.isArray(payload.svs)) throw new Error((payload && payload.error) || 'Invalid history response for State ' + kid);
+                    const entry = {};
+                    payload.svs.forEach((match) => {
+                        const rawDate = match.date || (Number(match.ts) ? new Date(Number(match.ts) * 1000).toISOString().slice(0, 10) : '');
+                        if (!rawDate) return;
+                        const date = String(rawDate).slice(0, 10);
+                        entry[date] = {
+                            'won-prep': match.prep === 'won',
+                            'won-castle': match.castle === 'won' || match.castle === 'held',
+                            'had-svs-match': !match.pending,
+                            'opposition-state': Number(match.opponent) || null,
+                            'prep-status': match.prep ?? null,
+                            'castle-status': match.castle ?? null,
+                            'prep-score': match.prep_score ?? null,
+                            'opponent-prep-score': match.opponent_prep_score ?? null,
+                            'season': match.season ?? null
+                        };
                     });
+                    return [String(kid), entry];
+                }));
+                const merged = {};
+                let failed = 0;
+                results.forEach((result) => {
+                    if (result.status === 'fulfilled') merged[result.value[0]] = result.value[1];
+                    else { failed++; console.warn('SvS history state failed:', result.reason); }
                 });
-
                 S.history = merged;
                 S.historyFetchedAt = Date.now();
-                S.historyError = maps.length < CFG.historyUrls.length
-                    ? tr('svs_enemies_record_partial_load', 'Some SvS history datasets could not be loaded')
-                    : null;
-                if (S.historyError) {
-                    console.warn('SvS Enemies history: one or more datasets failed to load', results);
-                }
+                S.historyError = failed ? tr('svs_enemies_record_partial_load', 'Some SvS history datasets could not be loaded') : null;
+                if (failed === kids.length) throw new Error('Could not load SvS history for configured enemy States');
                 return merged;
             } catch (err) {
                 console.error('SvS Enemies history', err);
                 S.historyError = tr('svs_enemies_record_load_failed', 'Could not load SvS Record');
-                // keep stale cache if any
                 if (!S.history) S.history = {};
                 return S.history;
             } finally {
