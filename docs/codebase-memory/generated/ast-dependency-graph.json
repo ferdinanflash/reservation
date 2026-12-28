@@ -7214,7 +7214,7 @@
       "from": "js/app-svs-record.js#closeForm",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 136,
+      "line": 137,
       "confidence": "static-name-match"
     },
     {
@@ -7228,13 +7228,6 @@
       "from": "js/app-svs-record.js#historyStatus",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 54,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-record.js#historyStatus",
-      "to": "js/app-svs-record.js#esc",
-      "kind": "call",
       "line": 55,
       "confidence": "static-name-match"
     },
@@ -7254,9 +7247,9 @@
     },
     {
       "from": "js/app-svs-record.js#historyStatus",
-      "to": "js/app-svs-record.js#tr",
+      "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 54,
+      "line": 58,
       "confidence": "static-name-match"
     },
     {
@@ -7278,40 +7271,40 @@
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
       "line": 57,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#historyStatus",
+      "to": "js/app-svs-record.js#tr",
+      "kind": "call",
+      "line": 58,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#init",
       "to": "js/app-svs-record.js#$",
-      "kind": "call",
-      "line": 145,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-record.js#init",
-      "to": "js/app-svs-record.js#client",
       "kind": "call",
       "line": 146,
       "confidence": "static-name-match"
     },
     {
+      "from": "js/app-svs-record.js#init",
+      "to": "js/app-svs-record.js#client",
+      "kind": "call",
+      "line": 147,
+      "confidence": "static-name-match"
+    },
+    {
       "from": "js/app-svs-record.js#load",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 95,
+      "line": 96,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#load",
       "to": "js/app-svs-record.js#client",
       "kind": "call",
-      "line": 94,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-record.js#load",
-      "to": "js/app-svs-record.js#esc",
-      "kind": "call",
       "line": 95,
       "confidence": "static-name-match"
     },
@@ -7319,83 +7312,76 @@
       "from": "js/app-svs-record.js#load",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 97,
+      "line": 96,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#load",
-      "to": "js/app-svs-record.js#render",
+      "to": "js/app-svs-record.js#esc",
       "kind": "call",
       "line": 98,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#load",
-      "to": "js/app-svs-record.js#tr",
+      "to": "js/app-svs-record.js#render",
       "kind": "call",
-      "line": 95,
+      "line": 99,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#load",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 97,
+      "line": 96,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#load",
+      "to": "js/app-svs-record.js#tr",
+      "kind": "call",
+      "line": 98,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#loadState3475History",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 60,
+      "line": 61,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#loadState3475History",
       "to": "js/app-svs-record.js#client",
       "kind": "call",
-      "line": 63,
+      "line": 64,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#loadState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 61,
+      "line": 62,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#loadState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 70,
+      "line": 71,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#loadState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 70,
+      "line": 71,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#loadState3475History",
       "to": "js/app-svs-record.js#renderState3475History",
       "kind": "call",
-      "line": 69,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-record.js#loadState3475History",
-      "to": "js/app-svs-record.js#tr",
-      "kind": "call",
-      "line": 61,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-record.js#loadState3475History",
-      "to": "js/app-svs-record.js#tr",
-      "kind": "call",
       "line": 70,
       "confidence": "static-name-match"
     },
@@ -7403,14 +7389,21 @@
       "from": "js/app-svs-record.js#loadState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 70,
+      "line": 62,
       "confidence": "static-name-match"
     },
     {
-      "from": "js/app-svs-record.js#openForm",
-      "to": "js/app-svs-record.js#$",
+      "from": "js/app-svs-record.js#loadState3475History",
+      "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 102,
+      "line": 71,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#loadState3475History",
+      "to": "js/app-svs-record.js#tr",
+      "kind": "call",
+      "line": 71,
       "confidence": "static-name-match"
     },
     {
@@ -7499,23 +7492,23 @@
     },
     {
       "from": "js/app-svs-record.js#openForm",
-      "to": "js/app-svs-record.js#tr",
+      "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 102,
+      "line": 115,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#openForm",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 102,
+      "line": 103,
       "confidence": "static-name-match"
     },
     {
-      "from": "js/app-svs-record.js#remove",
-      "to": "js/app-core.js#showToast",
+      "from": "js/app-svs-record.js#openForm",
+      "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 133,
+      "line": 103,
       "confidence": "static-name-match"
     },
     {
@@ -7527,54 +7520,61 @@
     },
     {
       "from": "js/app-svs-record.js#remove",
-      "to": "js/app-svs-record.js#$",
+      "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 131,
+      "line": 135,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#remove",
-      "to": "js/app-svs-record.js#client",
+      "to": "js/app-svs-record.js#$",
       "kind": "call",
       "line": 132,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#remove",
-      "to": "js/app-svs-record.js#closeForm",
-      "kind": "call",
-      "line": 134,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-record.js#remove",
-      "to": "js/app-svs-record.js#load",
-      "kind": "call",
-      "line": 134,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-record.js#remove",
-      "to": "js/app-svs-record.js#tr",
-      "kind": "call",
-      "line": 131,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-record.js#remove",
-      "to": "js/app-svs-record.js#tr",
+      "to": "js/app-svs-record.js#client",
       "kind": "call",
       "line": 133,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#remove",
+      "to": "js/app-svs-record.js#closeForm",
+      "kind": "call",
+      "line": 135,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#remove",
+      "to": "js/app-svs-record.js#load",
+      "kind": "call",
+      "line": 135,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#remove",
+      "to": "js/app-svs-record.js#tr",
+      "kind": "call",
+      "line": 132,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#remove",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
       "line": 134,
       "confidence": "static-name-match"
     },
     {
+      "from": "js/app-svs-record.js#remove",
+      "to": "js/app-svs-record.js#tr",
+      "kind": "call",
+      "line": 135,
+      "confidence": "static-name-match"
+    },
+    {
       "from": "js/app-svs-record.js#render",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
@@ -7605,13 +7605,6 @@
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#$",
-      "kind": "call",
-      "line": 74,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-record.js#renderState3475History",
-      "to": "js/app-svs-record.js#esc",
       "kind": "call",
       "line": 75,
       "confidence": "static-name-match"
@@ -7620,175 +7613,182 @@
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 89,
+      "line": 76,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#esc",
       "kind": "call",
-      "line": 89,
+      "line": 90,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#renderState3475History",
+      "to": "js/app-svs-record.js#esc",
+      "kind": "call",
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 75,
+      "line": 76,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 89,
+      "line": 90,
       "confidence": "static-name-match"
     },
     {
@@ -7802,28 +7802,21 @@
       "from": "js/app-svs-record.js#save",
       "to": "js/app-core.js#setButtonBusy",
       "kind": "call",
-      "line": 122,
+      "line": 123,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#save",
       "to": "js/app-core.js#setButtonBusy",
       "kind": "call",
-      "line": 125,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-record.js#save",
-      "to": "js/app-core.js#showToast",
-      "kind": "call",
-      "line": 121,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-record.js#save",
-      "to": "js/app-core.js#showToast",
-      "kind": "call",
       "line": 126,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#save",
+      "to": "js/app-core.js#showToast",
+      "kind": "call",
+      "line": 122,
       "confidence": "static-name-match"
     },
     {
@@ -7835,9 +7828,9 @@
     },
     {
       "from": "js/app-svs-record.js#save",
-      "to": "js/app-svs-record.js#$",
+      "to": "js/app-core.js#showToast",
       "kind": "call",
-      "line": 119,
+      "line": 128,
       "confidence": "static-name-match"
     },
     {
@@ -7851,91 +7844,91 @@
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 120,
+      "line": 121,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 120,
+      "line": 121,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 120,
+      "line": 121,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 120,
+      "line": 121,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 120,
+      "line": 121,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 120,
+      "line": 121,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 120,
+      "line": 121,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 120,
+      "line": 121,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#$",
       "kind": "call",
-      "line": 122,
+      "line": 121,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#save",
+      "to": "js/app-svs-record.js#$",
+      "kind": "call",
+      "line": 123,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#client",
       "kind": "call",
-      "line": 118,
+      "line": 119,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#closeForm",
       "kind": "call",
-      "line": 127,
+      "line": 128,
       "confidence": "static-name-match"
     },
     {
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#load",
       "kind": "call",
-      "line": 127,
-      "confidence": "static-name-match"
-    },
-    {
-      "from": "js/app-svs-record.js#save",
-      "to": "js/app-svs-record.js#tr",
-      "kind": "call",
-      "line": 121,
+      "line": 128,
       "confidence": "static-name-match"
     },
     {
@@ -7949,7 +7942,7 @@
       "from": "js/app-svs-record.js#save",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
-      "line": 126,
+      "line": 123,
       "confidence": "static-name-match"
     },
     {
@@ -7957,6 +7950,13 @@
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
       "line": 127,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#save",
+      "to": "js/app-svs-record.js#tr",
+      "kind": "call",
+      "line": 128,
       "confidence": "static-name-match"
     },
     {
@@ -12514,7 +12514,7 @@
       "id": "js/app-svs-record.js#closeForm",
       "name": "closeForm",
       "file": "js/app-svs-record.js",
-      "line": 136,
+      "line": 137,
       "kind": "function"
     },
     {
@@ -12556,35 +12556,35 @@
       "id": "js/app-svs-record.js#init",
       "name": "init",
       "file": "js/app-svs-record.js",
-      "line": 144,
+      "line": 145,
       "kind": "function"
     },
     {
       "id": "js/app-svs-record.js#load",
       "name": "load",
       "file": "js/app-svs-record.js",
-      "line": 93,
+      "line": 94,
       "kind": "function"
     },
     {
       "id": "js/app-svs-record.js#loadState3475History",
       "name": "loadState3475History",
       "file": "js/app-svs-record.js",
-      "line": 59,
+      "line": 60,
       "kind": "function"
     },
     {
       "id": "js/app-svs-record.js#openForm",
       "name": "openForm",
       "file": "js/app-svs-record.js",
-      "line": 100,
+      "line": 101,
       "kind": "function"
     },
     {
       "id": "js/app-svs-record.js#remove",
       "name": "remove",
       "file": "js/app-svs-record.js",
-      "line": 129,
+      "line": 130,
       "kind": "function"
     },
     {
@@ -12598,7 +12598,7 @@
       "id": "js/app-svs-record.js#renderState3475History",
       "name": "renderState3475History",
       "file": "js/app-svs-record.js",
-      "line": 73,
+      "line": 74,
       "kind": "function"
     },
     {
@@ -12612,7 +12612,7 @@
       "id": "js/app-svs-record.js#save",
       "name": "save",
       "file": "js/app-svs-record.js",
-      "line": 116,
+      "line": 117,
       "kind": "function"
     },
     {
@@ -13835,7 +13835,7 @@
       "kind": "edge-function",
       "value": "wos-svs-history",
       "function": "js/app-svs-record.js#loadState3475History",
-      "line": 64
+      "line": 65
     },
     {
       "kind": "supabase-table",
@@ -14007,5 +14007,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "7c2e1744efd74747babaf63d4fd1bbf61bde6e6cb0c49c08d24127d67afbfc63"
+  "source_digest": "a8d2cefe0283c367922cb4bbe37cc421bb43732b098b60b2bd46e54b2cb206e1"
 }
