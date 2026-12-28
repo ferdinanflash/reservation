@@ -5,7 +5,7 @@
   "source_files": 34,
   "function_count": 510,
   "import_count": 13,
-  "call_edge_count": 1440,
+  "call_edge_count": 1446,
   "edges": [
     {
       "from": "common.js#<top-level>",
@@ -7681,9 +7681,51 @@
     },
     {
       "from": "js/app-svs-record.js#renderState3475History",
+      "to": "js/app-svs-record.js#esc",
+      "kind": "call",
+      "line": 89,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#renderState3475History",
+      "to": "js/app-svs-record.js#esc",
+      "kind": "call",
+      "line": 89,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#renderState3475History",
+      "to": "js/app-svs-record.js#esc",
+      "kind": "call",
+      "line": 89,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#renderState3475History",
       "to": "js/app-svs-record.js#tr",
       "kind": "call",
       "line": 75,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#renderState3475History",
+      "to": "js/app-svs-record.js#tr",
+      "kind": "call",
+      "line": 89,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#renderState3475History",
+      "to": "js/app-svs-record.js#tr",
+      "kind": "call",
+      "line": 89,
+      "confidence": "static-name-match"
+    },
+    {
+      "from": "js/app-svs-record.js#renderState3475History",
+      "to": "js/app-svs-record.js#tr",
+      "kind": "call",
+      "line": 89,
       "confidence": "static-name-match"
     },
     {
@@ -13965,5 +14007,5 @@
     }
   ],
   "parse_diagnostics": [],
-  "source_digest": "2635ffb6381a5cca409b666bdee7378ac11f23d8113aab36c5db5688afa2d744"
+  "source_digest": "7c2e1744efd74747babaf63d4fd1bbf61bde6e6cb0c49c08d24127d67afbfc63"
 }
