@@ -6641,6 +6641,25 @@ html[lang="fr"] #confirm-message { overflow-wrap: anywhere; }
 }
 .whatsnew-icon { font-size: 1.35rem; line-height: 1.2; flex-shrink: 0; }
 .whatsnew-body { min-width: 0; }
+.whatsnew-item-date {
+    display: inline-flex;
+    align-items: center;
+    margin-left: auto;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    line-height: 1.5;
+    font-weight: 600;
+    color: var(--text-muted, #8b98a5);
+    background: rgba(128, 140, 155, 0.12);
+    white-space: nowrap;
+}
+.whatsnew-item-title {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+}
 .whatsnew-item-title { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-weight: 700; font-size: .95rem; color: var(--t-strong, #fff); }
 .whatsnew-item-desc { margin: 3px 0 0; font-size: .85rem; line-height: 1.4; color: var(--t-secondary, #b6b9c4); }
 .whatsnew-badge { font-size: .62rem; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; }
