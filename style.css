@@ -10207,3 +10207,25 @@ body.newyear-theme .site-footer .footer-section .guild-name.fire-text {
     background: rgba(232,185,103,.15);
     transform: translateY(-1px);
 }
+
+
+/* SvS Guide button and image modal */
+.btn-svs-guide {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin-top: 12px;
+}
+.svs-guide-modal-content {
+    width: min(96vw, 900px);
+    max-width: 900px;
+    max-height: 92vh;
+}
+.svs-guide-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: calc(92vh - 100px);
+    object-fit: contain;
+    border-radius: 8px;
+}
