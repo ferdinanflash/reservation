@@ -10258,6 +10258,26 @@ body.newyear-theme .site-footer .footer-section .guild-name.fire-text {
     .btn-svs-guide { animation: none; transition: box-shadow .2s ease; }
     .btn-svs-guide:hover, .btn-svs-guide:active { translate: none; scale: 1; }
 }
+
+/* Keep SvS Guide's cyan animated border independent of seasonal .btn-apply themes. */
+body.halloween-theme .btn-svs-guide,
+body.christmas-theme .btn-svs-guide,
+body.valentine-theme .btn-svs-guide,
+body.cny-theme .btn-svs-guide,
+body.eid-theme .btn-svs-guide,
+body.midautumn-theme .btn-svs-guide {
+    background:
+        linear-gradient(#171a22, #171a22) padding-box,
+        conic-gradient(from var(--nav-ang),
+            transparent 0deg 215deg,
+            #22d3ee 285deg,
+            #a5f3fc 340deg,
+            #ffffff 358deg,
+            transparent 360deg) border-box,
+        linear-gradient(135deg, rgba(34,211,238,.35), rgba(165,243,252,.2)) border-box !important;
+    border-color: transparent !important;
+    animation: navBorderRun 12s linear infinite !important;
+}
 .svs-guide-modal-content {
     width: min(96vw, 900px);
     max-width: 900px;
