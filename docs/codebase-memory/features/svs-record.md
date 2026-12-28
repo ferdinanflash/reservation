@@ -12,7 +12,8 @@
 
 1. Editable State 3475 record history is stored in `public.svs_records`.
 2. The client loads rows ordered by `played_at DESC`, then `created_at DESC`.
-3. The page also fetches a public history JSON file from `https://data.wosnerds.com/data/svs-history/svs-history-3001-3500.json` for State 3475 history display.
+3. Official State 3475 history is loaded through the `wos-svs-history` Supabase Edge Function. It proxies `GET https://api.whiteoutstats.com/v1/states/3475/svs/history` using the server-side `WOS_STATS_API_KEY` shared with TAL; the browser never receives the provider key.
+4. The API provides season, opponent, prep and castle outcomes, prep scores, daily prep breakdowns, and pending castle results. The proxy uses a short in-memory cache.
 
 ## Database contract in migration
 
@@ -34,7 +35,7 @@ The frontend subscribes to Postgres changes on `public.svs_records` and reloads 
 
 ## Change-impact checklist
 
-- [ ] Preserve the distinction between external public history JSON and editable `svs_records`.
+- [ ] Preserve the distinction between Whiteout Stats official history and editable `svs_records`.
 - [ ] Keep query sort order stable.
 - [ ] Check CRUD validation and confirmation flows.
 - [ ] Check President authorization and database policy; do not rely only on hidden UI controls.
