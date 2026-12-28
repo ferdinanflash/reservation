@@ -43,26 +43,50 @@
         '</article>';
     }).join('');
   }
-  // Official historical SvS results for State 3475 only (same dataset used in SvS Enemies).
-  const HISTORY_URL = 'https://data.wosnerds.com/data/svs-history/svs-history-3001-3500.json';
+  // Official State 3475 history via the same Whiteout Stats API used by TAL.
+  // The API key stays server-side in the wos-svs-history Edge Function.
+  function historyDateLabel(value){
+    if(!value) return '—';
+    const d=new Date(value);
+    return Number.isNaN(d.getTime())?dateLabel(value):d.toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'});
+  }
+  function historyStatus(value){
+    if(value==='won') return '<span class="svs-en-result is-win">'+esc(tr('svsr_win'))+'</span>';
+    if(value==='lost') return '<span class="svs-en-result is-loss">'+esc(tr('svsr_loss'))+'</span>';
+    if(value==='held') return '<span class="svs-en-result is-win">'+esc(tr('svsr_held'))+'</span>';
+    return '<span class="svs-en-result">'+esc(tr('svsr_pending'))+'</span>';
+  }
   async function loadState3475History(){
     const host=$('svs-record-state-history'); if(!host || historyLoading) return;
     historyLoading=true; host.innerHTML='<p class="svs-en-status">'+esc(tr('svsr_state_loading'))+'</p>';
     try{
-      const response=await fetch(HISTORY_URL,{headers:{accept:'application/json, text/plain, */*'},credentials:'omit',mode:'cors'});
-      if(!response.ok) throw new Error('HTTP '+response.status);
-      const json=await response.json(), dataset=(json && json['svs-data-per-state']) || json || {}, own=dataset['3475'] || dataset[3475] || {};
-      state3475History=Object.keys(own).map(date=>{const m=own[date]||{};return {date,opponent:Number(m['opposition-state'])||null,hadMatch:m['had-svs-match']!==false,wonPrep:!!m['won-prep'],wonCastle:!!m['won-castle']};}).filter(r=>r.hadMatch).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);
-      renderState3475History();
+      const c=client(); if(!c) throw new Error('Supabase client unavailable');
+      const {data,error}=await c.functions.invoke('wos-svs-history',{body:{stateId:3475}});
+      if(error) throw error;
+      const payload=data&&data.data?data.data:data;
+      if(!payload||!Array.isArray(payload.svs)) throw new Error((payload&&payload.error)||'Invalid SvS history response');
+      state3475History=payload.svs.slice().sort((a,b)=>(Number(b.ts)||Date.parse(b.date)||0)-(Number(a.ts)||Date.parse(a.date)||0));
+      renderState3475History(payload);
     }catch(error){console.error('State 3475 SvS history:',error);host.innerHTML='<p class="svs-en-status svs-en-error">'+esc(tr('svsr_state_load_failed'))+'</p><button type="button" class="svs-en-retry" onclick="refreshState3475SvSHistory()">'+esc(tr('svsr_retry'))+'</button>';}
     finally{historyLoading=false;}
   }
-  function renderState3475History(){
+  function renderState3475History(payload){
     const host=$('svs-record-state-history');if(!host)return;
     if(!state3475History.length){host.innerHTML='<p class="svs-en-status">'+esc(tr('svsr_state_empty'))+'</p>';return;}
-    const pw=state3475History.filter(r=>r.wonPrep).length,pl=state3475History.length-pw,cw=state3475History.filter(r=>r.wonCastle).length,cl=state3475History.length-cw;
-    const body=state3475History.map(r=>'<tr><td>'+esc(dateLabel(r.date))+'</td><td class="st-num">'+(r.opponent?'S'+esc(r.opponent):'—')+'</td><td><span class="svs-en-result '+(r.wonPrep?'is-win':'is-loss')+'">'+(r.wonPrep?tr('svsr_win'):tr('svsr_loss'))+'</span></td><td><span class="svs-en-result '+(r.wonCastle?'is-win':'is-loss')+'">'+(r.wonCastle?tr('svsr_win'):tr('svsr_loss'))+'</span></td></tr>').join('');
-    host.innerHTML='<div class="svs-en-record-summary"><span>'+esc(tr('svsr_prep'))+': <strong class="svs-en-win-text">'+pw+'</strong>–<strong class="svs-en-loss-text">'+pl+'</strong></span><span>'+esc(tr('svsr_battle'))+': <strong class="svs-en-win-text">'+cw+'</strong>–<strong class="svs-en-loss-text">'+cl+'</strong></span><span>'+esc(tr('svsr_matches'))+': <strong>'+state3475History.length+'</strong></span></div><div class="svs-en-table-wrap"><table class="svs-en-table"><thead><tr><th>'+esc(tr('svsr_date'))+'</th><th class="st-num">'+esc(tr('svsr_opponent'))+'</th><th>'+esc(tr('svsr_prep'))+'</th><th>'+esc(tr('svsr_battle'))+'</th></tr></thead><tbody>'+body+'</tbody></table></div>';
+    const prepW=Number(payload?.prep_won)||state3475History.filter(r=>r.prep==='won').length;
+    const prepL=Number(payload?.prep_lost)||state3475History.filter(r=>r.prep==='lost').length;
+    const castleW=Number(payload?.castle_won)||state3475History.filter(r=>r.castle==='won').length;
+    const castleH=Number(payload?.castle_held)||state3475History.filter(r=>r.castle==='held').length;
+    const castleL=Number(payload?.castle_lost)||state3475History.filter(r=>r.castle==='lost').length;
+    const pending=state3475History.filter(r=>r.pending||r.castle==null).length;
+    const body=state3475History.map(r=>{
+      const days=Array.isArray(r.prep_days)?r.prep_days.map(d=>'D'+esc(d.day)+': '+fmt(d.state_score)+' / '+fmt(d.opponent_score)).join(' · '):'';
+      const score=r.prep_score==null?'—':fmt(r.prep_score);
+      const oppScore=r.opponent_prep_score==null?'—':fmt(r.opponent_prep_score);
+      return '<tr><td>'+esc(r.season==null?'—':r.season)+'</td><td>'+esc(historyDateLabel(r.date))+'</td><td class="st-num">'+(r.opponent?'S'+esc(r.opponent):'—')+'</td><td>'+historyStatus(r.prep)+'<small class="svsr-history-score">'+score+' / '+oppScore+'</small></td><td>'+historyStatus(r.castle)+'</td></tr>'+
+        (days?'<tr class="svsr-history-days"><td colspan="5">'+esc(tr('svsr_day_scores'))+': '+days+'</td></tr>':'');
+    }).join('');
+    host.innerHTML='<div class="svs-en-record-summary"><span>'+esc(tr('svsr_prep'))+': <strong class="svs-en-win-text">'+prepW+'</strong>–<strong class="svs-en-loss-text">'+prepL+'</strong></span><span>'+esc(tr('svsr_battle'))+': <strong class="svs-en-win-text">'+castleW+'</strong> / <strong>'+castleH+'</strong> / <strong class="svs-en-loss-text">'+castleL+'</strong></span><span>'+esc(tr('svsr_matches'))+': <strong>'+state3475History.length+'</strong></span><span>'+esc(tr('svsr_pending'))+': <strong>'+pending+'</strong></span></div><div class="svs-en-table-wrap"><table class="svs-en-table"><thead><tr><th>'+esc(tr('svsr_season'))+'</th><th>'+esc(tr('svsr_date'))+'</th><th class="st-num">'+esc(tr('svsr_opponent'))+'</th><th>'+esc(tr('svsr_prep_score'))+'</th><th>'+esc(tr('svsr_battle'))+'</th></tr></thead><tbody>'+body+'</tbody></table></div>';
   }
   window.refreshState3475SvSHistory=()=>{state3475History=[];loadState3475History();};
 
