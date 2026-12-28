@@ -5450,6 +5450,19 @@
         TRANSLATIONS[language].whatsnew_date = latestWhatsNewDates[language];
     });
 
+    // Whiteout Stats SvS history labels.
+    const svsApiHistoryTranslations = {
+        en: { svsr_season: "Season", svsr_prep_score: "Prep score / Opponent", svsr_held: "Held", svsr_pending: "Pending", svsr_day_scores: "Daily scores" },
+        id: { svsr_season: "Musim", svsr_prep_score: "Skor Prep / Lawan", svsr_held: "Dipertahankan", svsr_pending: "Menunggu", svsr_day_scores: "Skor harian" },
+        cn: { svsr_season: "赛季", svsr_prep_score: "备战分数 / 对手", svsr_held: "守住城堡", svsr_pending: "待定", svsr_day_scores: "每日积分" },
+        ph: { svsr_season: "Season", svsr_prep_score: "Prep score / Kalaban", svsr_held: "Napanatili", svsr_pending: "Naghihintay", svsr_day_scores: "Daily scores" },
+        th: { svsr_season: "ซีซัน", svsr_prep_score: "คะแนนเตรียมรบ / คู่แข่ง", svsr_held: "ป้องกันไว้ได้", svsr_pending: "รอดำเนินการ", svsr_day_scores: "คะแนนรายวัน" },
+        it: { svsr_season: "Stagione", svsr_prep_score: "Punti preparazione / Avversario", svsr_held: "Mantenuto", svsr_pending: "In attesa", svsr_day_scores: "Punteggi giornalieri" },
+        ru: { svsr_season: "Сезон", svsr_prep_score: "Очки подготовки / Противник", svsr_held: "Удержан", svsr_pending: "Ожидание", svsr_day_scores: "Очки по дням" },
+        fr: { svsr_season: "Saison", svsr_prep_score: "Score de préparation / Adversaire", svsr_held: "Défendu", svsr_pending: "En attente", svsr_day_scores: "Scores quotidiens" }
+    };
+    Object.keys(svsApiHistoryTranslations).forEach((language) => Object.assign(TRANSLATIONS[language], svsApiHistoryTranslations[language]));
+
     // Expose globally so app modules / common.js / inline HTML can use them.
     window.t = t;
     window.getLang = getLang;
