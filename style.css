@@ -10181,3 +10181,29 @@ body.newyear-theme .site-footer .footer-section .guild-name.fire-text {
 .ny-countdown.is-done .ny-greeting { display: block; }
 
 .svsr-history-score{display:block;margin-top:4px;font-size:.68rem;color:#9aa9bf;font-variant-numeric:tabular-nums}.svsr-history-days td{font-size:.68rem;color:#9aa9bf;padding-top:2px!important;padding-bottom:8px!important;white-space:normal}
+
+
+/* What's New: keep the three most recent updates visible until expanded. */
+.whatsnew-list > .whatsnew-item:nth-child(n+4) { display: none; }
+.whatsnew-list.expanded > .whatsnew-item:nth-child(n+4) { display: flex; }
+.whatsnew-show-more {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    margin: 10px auto 2px;
+    padding: 7px 18px;
+    border: 1px solid rgba(232,185,103,.42);
+    border-radius: 999px;
+    color: #f2d18f;
+    background: rgba(232,185,103,.08);
+    font-size: .76rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background .18s ease, border-color .18s ease, transform .18s ease;
+}
+.whatsnew-show-more:hover {
+    border-color: rgba(232,185,103,.72);
+    background: rgba(232,185,103,.15);
+    transform: translateY(-1px);
+}
