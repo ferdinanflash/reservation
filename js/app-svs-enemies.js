@@ -58,6 +58,16 @@
     const fmtCompact = (n) => (Number.isFinite(n) ? nfCompact.format(n) : '—');
     const fmtFull = (n) => (Number.isFinite(n) ? nfFull.format(n) : '—');
 
+    // Match TAL's Furnace progression: regular Furnace 1–30, then
+    // Fire Crystal FC1–FC10 with five levels per FC tier.
+    function formatFurnaceLevel(value) {
+        const level = Number(value);
+        if (!Number.isFinite(level) || level <= 0) return '—';
+        if (level <= 30) return String(Math.floor(level));
+        const fc = Math.min(10, Math.floor((Math.floor(level) - 31) / 5) + 1);
+        return 'FC' + fc;
+    }
+
     const S = {
         kids: [],
         menuLabel: 'svs', // 'svs' | 'tal' — main-menu button text only
@@ -1179,14 +1189,7 @@
         const maxPower = power && Number.isFinite(Number(power.max_power))
             ? Number(power.max_power)
             : null;
-        const powerRank = power && Number.isFinite(Number(power.power_rank))
-            ? Number(power.power_rank)
-            : null;
-        const rankedStates = power && Number.isFinite(Number(power.ranked_states))
-            ? Number(power.ranked_states)
-            : null;
-
-        const king = state && state.king ? state.king : null;
+                const king = state && state.king ? state.king : null;
         const kingUid = king && (king.uid || king.playerUid) ? String(king.uid || king.playerUid) : '';
         const kingNick = king ? String(king.nick_name || king.name || '').trim() : '';
         // Prefer nickname; fall back to uid only if name still missing
@@ -1230,7 +1233,7 @@
             const uid = Number(p.uid) || 0;
             const nick = esc(String(p.nick_name || p.uid || ''));
             const pw = Number(p.power) || 0;
-            const stove = Number.isFinite(Number(p.stove_lv)) ? Number(p.stove_lv) : '—';
+            const stove = formatFurnaceLevel(p.stove_lv ?? p.furnace_lv ?? p.hq_level);
             const jumpRaw = Number(p.last_jump_pct);
             const jump = Number.isFinite(jumpRaw)
                 ? ((jumpRaw * 100).toFixed(1) + '%')
@@ -1257,17 +1260,13 @@
                 <button type="button" class="svs-en-retry" data-retry-kid="${kid}">${esc(tr('svs_enemies_retry_btn', 'Retry'))}</button>
                 ${renderSvSRecordSection(kid)}`;
         } else {
-            const rankLabel = powerRank
-                ? (rankedStates ? `#${fmtFull(powerRank)} / ${fmtFull(rankedStates)}` : `#${fmtFull(powerRank)}`)
-                : '—';
             body = `
                 <div class="svs-en-stats">
-                    <div class="svs-en-stat"><span class="svs-en-stat-label">${esc(tr('svs_enemies_stat_rank', 'Power Rank'))}</span><strong>${rankLabel}</strong></div>
                     <div class="svs-en-stat"><span class="svs-en-stat-label">${esc(tr('svs_enemies_stat_players', 'Players'))}</span><strong title="${fmtFull(players)}">${fmtFull(players)}</strong></div>
                     <div class="svs-en-stat"><span class="svs-en-stat-label">${esc(tr('svs_enemies_stat_total', 'Total Power'))}</span><strong title="${fmtFull(totalPower)}">${fmtCompact(totalPower)}</strong></div>
                     <div class="svs-en-stat"><span class="svs-en-stat-label">${esc(tr('svs_enemies_stat_median', 'Median'))}</span><strong title="${fmtFull(medianPower)}">${fmtCompact(medianPower)}</strong></div>
                     <div class="svs-en-stat"><span class="svs-en-stat-label">${esc(tr('svs_enemies_stat_max', 'Max Power'))}</span><strong title="${fmtFull(maxPower)}">${fmtCompact(maxPower)}</strong></div>
-                    ${kingDisplay ? `<div class="svs-en-stat"><span class="svs-en-stat-label">${esc(tr('svs_enemies_stat_king', 'President'))}</span><strong data-no-i18n>${esc(kingDisplay)}</strong></div>` : ''}
+                    ${kingDisplay ? `<div class="svs-en-stat"><span class="svs-en-stat-label">${esc(tr('svs_enemies_stat_president', 'President'))}</span><strong data-no-i18n>${esc(kingDisplay)}</strong></div>` : ''}
                 </div>
                 ${error ? `<p class="svs-en-status svs-en-warn">${esc(error)}</p>` : ''}
                 ${data && data.cachedAt ? `<p class="svs-en-status svs-en-cached">${esc(tr('svs_enemies_data_as_of', 'Data as of {{when}}').replace('{{when}}', new Date(data.cachedAt).toLocaleString()))}</p>` : ''}
@@ -1722,7 +1721,7 @@
                 const nick = esc(String(m.nick_name || m.nickname || m.name || m.uid || ''));
                 const uid = Number(m.uid || m.playerUid) || 0;
                 const pw = Number(m.power || m.total_power) || 0;
-                const stove = Number.isFinite(Number(m.stove_lv || m.stoveLv)) ? Number(m.stove_lv || m.stoveLv) : '—';
+                const stove = formatFurnaceLevel(m.stove_lv ?? m.stoveLv ?? m.furnace_lv ?? m.hq_level);
                 return `<tr>
                     <td class="st-num">${i + 1}</td>
                     <td data-no-i18n>${nick}${uid ? ` <span class="svs-en-uid">#${uid}</span>` : ''}</td>
